@@ -1,22 +1,15 @@
 {
   "$schema": "https://raw.githubusercontent.com/dmgrok/agent-plugins/main/schema/catalog-schema.json",
-  "version": "2026.11.27",
-  "generated_at": "2026-11-27T16:30:24.385598+00:00",
-  "total_skills": 1417,
+  "version": "2026.11.28",
+  "generated_at": "2026-11-28T15:19:24.483146+00:00",
+  "total_skills": 1444,
   "providers": {
-    "expo": {
-      "name": "Expo",
-      "repo": "https://github.com/expo/skills",
-      "skills_count": 25,
-      "stars": 4247,
-      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
-    },
-    "nginity": {
-      "name": "nginity Enterprise",
-      "repo": "https://github.com/alirezarezvani/claude-skills",
-      "skills_count": 434,
-      "stars": 30575,
-      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
+    "google-labs-stitch": {
+      "name": "Google Labs Stitch",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "skills_count": 0,
+      "stars": 13785,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
     },
     "brainiall": {
       "name": "BRAINIALL",
@@ -25,201 +18,12 @@
       "stars": null,
       "description": null
     },
-    "bilig": {
-      "name": "Bilig WorkPaper",
-      "repo": "https://github.com/proompteng/bilig",
-      "skills_count": 0,
-      "stars": 35,
-      "description": "Formula workbooks for Node services: edit inputs, recalculate formulas, read outputs, persist WorkPaper JSON, and expose MCP tools."
-    },
-    "d3js-skill": {
-      "name": "D3.js Visualization",
-      "repo": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
-      "skills_count": 1,
-      "stars": 125,
-      "description": "A Claude skill for d3.js."
-    },
-    "accint": {
-      "name": "AccInt",
-      "repo": "https://github.com/maxbaluev/accreted-intelligence",
-      "skills_count": 3,
-      "stars": 4,
-      "description": "AccInt - local-first MCP Work Model for coding agents that learns from real outcomes."
-    },
-    "ios-simulator-skill": {
-      "name": "iOS Simulator",
-      "repo": "https://github.com/conorluddy/ios-simulator-skill",
-      "skills_count": 1,
-      "stars": 1314,
-      "description": "An IOS Simulator Skill for Agents. Use it to optimise their ability to build, run and interact with your apps, and to proxy xcodebuild to save token waste. Works with Claude, Codex, etc"
-    },
-    "getsentry": {
-      "name": "Sentry",
-      "repo": "https://github.com/getsentry/skills",
-      "skills_count": 31,
-      "stars": 1172,
-      "description": "Agent Skills used by the Sentry team for development."
-    },
-    "stripe": {
-      "name": "Stripe",
-      "repo": "https://github.com/stripe/ai",
-      "skills_count": 11,
-      "stars": 2092,
-      "description": "One-stop shop for building AI-powered products and businesses with Stripe."
-    },
-    "ghost-qa": {
-      "name": "Ghost-QA",
-      "repo": "https://github.com/avivgerz-hue/ghost-qa",
-      "skills_count": 1,
-      "stars": 56,
-      "description": "Autonomous headless Playwright QA agent & MCP server. Crawl localhost or staging URLs across Desktop, Tablet & Mobile to catch broken flows, console errors & layout bugs."
-    },
-    "obsidian-plugin": {
-      "name": "Obsidian Plugin Development",
-      "repo": "https://github.com/gapmiss/obsidian-plugin-skill",
-      "skills_count": 0,
-      "stars": 198,
-      "description": "Agent SKILL for Obsidian.md plugin development"
-    },
-    "github": {
-      "name": "GitHub",
-      "repo": "https://github.com/github/awesome-copilot",
-      "skills_count": 478,
-      "stars": 41557,
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
-    },
-    "family-history-skill": {
-      "name": "Family History Research",
-      "repo": "https://github.com/emaynard/claude-family-history-research-skill",
-      "skills_count": 1,
-      "stars": 44,
-      "description": "A Claude Skill to assist with family history and genealogy research planning."
-    },
-    "fal-ai": {
-      "name": "fal.ai",
-      "repo": "https://github.com/fal-ai-community/skills",
-      "skills_count": 36,
-      "stars": 263,
-      "description": null
-    },
-    "vercel": {
-      "name": "Vercel",
-      "repo": "https://github.com/vercel-labs/agent-skills",
-      "skills_count": 9,
-      "stars": 34643,
-      "description": "Vercel's official collection of agent skills"
-    },
-    "openai": {
-      "name": "OpenAI",
-      "repo": "https://github.com/openai/skills",
-      "skills_count": 44,
-      "stars": 22795,
-      "description": "Skills Catalog for Codex"
-    },
-    "trailofbits": {
-      "name": "Trail of Bits Security",
-      "repo": "https://github.com/trailofbits/skills",
-      "skills_count": 99,
-      "stars": 8169,
-      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
-    },
-    "huggingface": {
-      "name": "HuggingFace",
-      "repo": "https://github.com/huggingface/skills",
-      "skills_count": 20,
-      "stars": 11407,
-      "description": "Give your agents the power of the Hugging Face ecosystem"
-    },
-    "emblemcompany": {
-      "name": "EmblemAI",
-      "repo": "https://github.com/EmblemCompany/Agent-skills",
-      "skills_count": 9,
-      "stars": 10,
-      "description": "Official skill collection for EmblemAI agents \u2014 200+ crypto tools across 7 blockchains"
-    },
-    "ffuf-skill": {
-      "name": "FFUF Web Fuzzing",
-      "repo": "https://github.com/jthack/ffuf_claude_skill",
-      "skills_count": 1,
-      "stars": 121,
-      "description": "This is a \"skill\" for claude to use FFUF."
-    },
-    "aws-skills": {
-      "name": "AWS Skills",
-      "repo": "https://github.com/zxkane/aws-skills",
-      "skills_count": 6,
-      "stars": 309,
-      "description": "Claude Code plugins and agent skills for AWS development \u2014 IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore"
-    },
-    "skillcreatorai": {
-      "name": "SkillCreator.ai",
-      "repo": "https://github.com/skillcreatorai/Ai-Agent-Skills",
-      "skills_count": 18,
-      "stars": 1144,
-      "description": "Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills"
-    },
-    "obra-superpowers": {
-      "name": "Obra Superpowers",
-      "repo": "https://github.com/obra/superpowers",
-      "skills_count": 15,
-      "stars": 312210,
-      "description": "An agentic skills framework & software development methodology that works."
-    },
-    "remotion": {
-      "name": "Remotion",
-      "repo": "https://github.com/remotion-dev/skills",
-      "skills_count": 14,
-      "stars": 7941,
-      "description": "Agent Skills"
-    },
-    "anthropics": {
-      "name": "Anthropic",
-      "repo": "https://github.com/anthropics/skills",
-      "skills_count": 19,
-      "stars": 195757,
-      "description": "Public repository for Agent Skills"
-    },
-    "ipsw-skill": {
-      "name": "IPSW iOS Firmware",
-      "repo": "https://github.com/blacktop/ipsw-skill",
-      "skills_count": 0,
-      "stars": 108,
-      "description": "Moved to blacktop/ipsw (skills/ipsw)"
-    },
-    "notebooklm-skill": {
-      "name": "NotebookLM Integration",
-      "repo": "https://github.com/PleasePrompto/notebooklm-skill",
-      "skills_count": 1,
-      "stars": 7771,
-      "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base."
-    },
-    "google-labs-stitch": {
-      "name": "Google Labs Stitch",
-      "repo": "https://github.com/google-labs-code/stitch-skills",
-      "skills_count": 0,
-      "stars": 12903,
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
-    },
-    "tinybird": {
-      "name": "Tinybird",
-      "repo": "https://github.com/tinybirdco/tinybird-agent-skills",
-      "skills_count": 4,
-      "stars": 20,
-      "description": null
-    },
-    "move-quality-skill": {
-      "name": "Move Code Quality",
-      "repo": "https://github.com/1NickPappas/move-code-quality-skill",
-      "skills_count": 1,
-      "stars": 16,
-      "description": "Claude Code skill for analyzing Move packages against the official Move Book Code Quality Checklist"
-    },
-    "claude-marketplace-code": {
-      "name": "Claude Marketplace (Code Ops)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 4,
-      "stars": 656,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
+    "geekist": {
+      "name": "Geekist",
+      "repo": "https://github.com/theGeekist/skills",
+      "skills_count": 40,
+      "stars": 0,
+      "description": "Clear agent prose, shared project terminology and practical architecture workflows from Geekist."
     },
     "cloudflare": {
       "name": "Cloudflare",
@@ -228,47 +32,12 @@
       "stars": 3446,
       "description": "Skills for teaching agents how to build on Cloudflare."
     },
-    "better-auth": {
-      "name": "Better Auth",
-      "repo": "https://github.com/better-auth/skills",
-      "skills_count": 5,
-      "stars": 210,
-      "description": null
-    },
-    "neondatabase": {
-      "name": "Neon Database",
-      "repo": "https://github.com/neondatabase/agent-skills",
-      "skills_count": 7,
-      "stars": 116,
-      "description": "Agent Skills for Neon Severless Postgres"
-    },
-    "claude-marketplace-productivity": {
-      "name": "Claude Marketplace (Productivity)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 4,
-      "stars": 656,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
-    },
-    "sematext": {
-      "name": "Sematext",
-      "repo": "https://github.com/sematext/sematext-otel-onboarding",
-      "skills_count": 1,
-      "stars": 0,
-      "description": "OpenTelemetry onboarding for Sematext Cloud \u2014 reference examples shipping traces, metrics, and logs across multiple languages, an end-to-end multi-service tracing demo, and an open-source AI skill that walks engineers through the setup."
-    },
-    "unslop": {
-      "name": "Unslop",
-      "repo": "https://github.com/avivgerz-hue/unslop",
-      "skills_count": 3,
-      "stars": 74,
-      "description": "Make your vibe-coded app look less like AI slop. 72-rule UI design linter, WCAG + APCA contrast engine, 10 studio design presets, CLI & MCP server for React, Next.js & Tailwind."
-    },
-    "shotglass": {
-      "name": "ShotGlass",
-      "repo": "https://github.com/jakemanger/shotglass-skills",
-      "skills_count": 1,
-      "stars": 3,
-      "description": "Film and edit macOS app demos with AI using ShotGlass. Agent skill for its local MCP tools."
+    "skillcreatorai": {
+      "name": "SkillCreator.ai",
+      "repo": "https://github.com/skillcreatorai/Ai-Agent-Skills",
+      "skills_count": 18,
+      "stars": 1144,
+      "description": "Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills"
     },
     "claude-marketplace-engineering": {
       "name": "Claude Marketplace (Engineering)",
@@ -277,75 +46,26 @@
       "stars": 656,
       "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
     },
-    "sanjay-ai-skills": {
-      "name": "Sanjay AI Skills",
-      "repo": "https://github.com/sanjay3290/ai-skills",
-      "skills_count": 25,
-      "stars": 450,
-      "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI \u2014 databases, messaging, research, TTS, DevOps, and Google Workspace"
-    },
-    "supabase": {
-      "name": "Supabase",
-      "repo": "https://github.com/supabase/agent-skills",
-      "skills_count": 2,
-      "stars": 2686,
-      "description": "Agent Skills to help developers using AI agents with Supabase"
-    },
-    "pypict-skill": {
-      "name": "PICT Test Cases",
-      "repo": "https://github.com/omkamal/pypict-claude-skill",
-      "skills_count": 1,
-      "stars": 57,
-      "description": "A claude skill that generate test cases using N-wise test cases using the pypict library"
-    },
-    "aiqualitylab": {
-      "name": "AI Quality Lab",
-      "repo": "https://github.com/aiqualitylab/agent-skills",
-      "skills_count": 2,
-      "stars": 1,
-      "description": "AI-powered testing skills for automation frameworks"
-    },
-    "playwright-skill": {
-      "name": "Playwright Automation",
-      "repo": "https://github.com/lackeyjb/playwright-skill",
-      "skills_count": 1,
-      "stars": 3030,
-      "description": "General-purpose Playwright automation for coding agents"
-    },
-    "geekist": {
-      "name": "Geekist",
-      "repo": "https://github.com/theGeekist/skills",
-      "skills_count": 13,
-      "stars": 0,
-      "description": "Clear agent prose, shared project terminology and practical architecture workflows from Geekist."
-    },
-    "tapestry": {
-      "name": "Tapestry Skills",
-      "repo": "https://github.com/michalparkola/tapestry-skills-for-claude-code",
-      "skills_count": 7,
-      "stars": 276,
-      "description": "Claude Code skills to download sources (articles, PDFs, YouTube video transcripts)"
-    },
-    "claude-marketplace-visual": {
-      "name": "Claude Marketplace (Visual)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 5,
-      "stars": 656,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
-    },
-    "epub-skill": {
-      "name": "EPUB Converter",
-      "repo": "https://github.com/smerchek/claude-epub-skill",
-      "skills_count": 1,
-      "stars": 83,
-      "description": "A Claude Skill for converting markdown documents, chat summaries, or research reports into a downloadable epub file that can be sent to kindle"
-    },
     "visionos-agents": {
       "name": "visionOS Development",
       "repo": "https://github.com/tomkrikorian/visionOSAgents",
       "skills_count": 22,
       "stars": 56,
       "description": "AGENTS.MD & SKILLS for vibe coding efficiently for the visionOS platform"
+    },
+    "family-history-skill": {
+      "name": "Family History Research",
+      "repo": "https://github.com/emaynard/claude-family-history-research-skill",
+      "skills_count": 1,
+      "stars": 44,
+      "description": "A Claude Skill to assist with family history and genealogy research planning."
+    },
+    "claude-marketplace-code": {
+      "name": "Claude Marketplace (Code Ops)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 4,
+      "stars": 656,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
     },
     "csv-summarizer-skill": {
       "name": "CSV Data Summarizer",
@@ -354,31 +74,1823 @@
       "stars": 276,
       "description": "A Claude Skill that automatically analyzes uploaded CSV files \u2014 generating summary statistics, detecting missing data, and creating quick visualizations using Python and pandas."
     },
+    "trailofbits": {
+      "name": "Trail of Bits Security",
+      "repo": "https://github.com/trailofbits/skills",
+      "skills_count": 99,
+      "stars": 8169,
+      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
+    },
+    "stripe": {
+      "name": "Stripe",
+      "repo": "https://github.com/stripe/ai",
+      "skills_count": 11,
+      "stars": 2092,
+      "description": "One-stop shop for building AI-powered products and businesses with Stripe."
+    },
+    "remotion": {
+      "name": "Remotion",
+      "repo": "https://github.com/remotion-dev/skills",
+      "skills_count": 14,
+      "stars": 7941,
+      "description": "Agent Skills"
+    },
+    "notebooklm-skill": {
+      "name": "NotebookLM Integration",
+      "repo": "https://github.com/PleasePrompto/notebooklm-skill",
+      "skills_count": 1,
+      "stars": 7771,
+      "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base."
+    },
+    "ffuf-skill": {
+      "name": "FFUF Web Fuzzing",
+      "repo": "https://github.com/jthack/ffuf_claude_skill",
+      "skills_count": 1,
+      "stars": 121,
+      "description": "This is a \"skill\" for claude to use FFUF."
+    },
+    "obra-superpowers": {
+      "name": "Obra Superpowers",
+      "repo": "https://github.com/obra/superpowers",
+      "skills_count": 15,
+      "stars": 312210,
+      "description": "An agentic skills framework & software development methodology that works."
+    },
+    "pypict-skill": {
+      "name": "PICT Test Cases",
+      "repo": "https://github.com/omkamal/pypict-claude-skill",
+      "skills_count": 1,
+      "stars": 57,
+      "description": "A claude skill that generate test cases using N-wise test cases using the pypict library"
+    },
+    "playwright-skill": {
+      "name": "Playwright Automation",
+      "repo": "https://github.com/lackeyjb/playwright-skill",
+      "skills_count": 1,
+      "stars": 3030,
+      "description": "General-purpose Playwright automation for coding agents"
+    },
+    "aiqualitylab": {
+      "name": "AI Quality Lab",
+      "repo": "https://github.com/aiqualitylab/agent-skills",
+      "skills_count": 2,
+      "stars": 1,
+      "description": "AI-powered testing skills for automation frameworks"
+    },
+    "move-quality-skill": {
+      "name": "Move Code Quality",
+      "repo": "https://github.com/1NickPappas/move-code-quality-skill",
+      "skills_count": 1,
+      "stars": 16,
+      "description": "Claude Code skill for analyzing Move packages against the official Move Book Code Quality Checklist"
+    },
+    "ghost-qa": {
+      "name": "Ghost-QA",
+      "repo": "https://github.com/avivgerz-hue/ghost-qa",
+      "skills_count": 1,
+      "stars": 56,
+      "description": "Autonomous headless Playwright QA agent & MCP server. Crawl localhost or staging URLs across Desktop, Tablet & Mobile to catch broken flows, console errors & layout bugs."
+    },
+    "bilig": {
+      "name": "Bilig WorkPaper",
+      "repo": "https://github.com/proompteng/bilig",
+      "skills_count": 0,
+      "stars": 35,
+      "description": "Formula workbooks for Node services: edit inputs, recalculate formulas, read outputs, persist WorkPaper JSON, and expose MCP tools."
+    },
+    "sanjay-ai-skills": {
+      "name": "Sanjay AI Skills",
+      "repo": "https://github.com/sanjay3290/ai-skills",
+      "skills_count": 25,
+      "stars": 450,
+      "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI \u2014 databases, messaging, research, TTS, DevOps, and Google Workspace"
+    },
+    "huggingface": {
+      "name": "HuggingFace",
+      "repo": "https://github.com/huggingface/skills",
+      "skills_count": 20,
+      "stars": 11407,
+      "description": "Give your agents the power of the Hugging Face ecosystem"
+    },
+    "claude-marketplace-visual": {
+      "name": "Claude Marketplace (Visual)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 5,
+      "stars": 656,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
+    },
+    "better-auth": {
+      "name": "Better Auth",
+      "repo": "https://github.com/better-auth/skills",
+      "skills_count": 5,
+      "stars": 210,
+      "description": null
+    },
+    "ios-simulator-skill": {
+      "name": "iOS Simulator",
+      "repo": "https://github.com/conorluddy/ios-simulator-skill",
+      "skills_count": 1,
+      "stars": 1314,
+      "description": "An IOS Simulator Skill for Agents. Use it to optimise their ability to build, run and interact with your apps, and to proxy xcodebuild to save token waste. Works with Claude, Codex, etc"
+    },
+    "supabase": {
+      "name": "Supabase",
+      "repo": "https://github.com/supabase/agent-skills",
+      "skills_count": 2,
+      "stars": 2686,
+      "description": "Agent Skills to help developers using AI agents with Supabase"
+    },
+    "claude-marketplace-productivity": {
+      "name": "Claude Marketplace (Productivity)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 4,
+      "stars": 656,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
+    },
+    "expo": {
+      "name": "Expo",
+      "repo": "https://github.com/expo/skills",
+      "skills_count": 25,
+      "stars": 4247,
+      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
+    },
+    "vercel": {
+      "name": "Vercel",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "skills_count": 9,
+      "stars": 34643,
+      "description": "Vercel's official collection of agent skills"
+    },
     "stream-coding": {
       "name": "Stream Coding Methodology",
       "repo": "https://github.com/frmoretto/stream-coding",
       "skills_count": 1,
       "stars": 60,
       "description": "Stop \"vibe coding\" and start Stream Coding, the 10-20x velocity methodology for AI-accelerated development. Includes the official SKILL.md for Claude/Cursor/Windsurf and the complete Manifesto."
+    },
+    "accint": {
+      "name": "AccInt",
+      "repo": "https://github.com/maxbaluev/accreted-intelligence",
+      "skills_count": 3,
+      "stars": 4,
+      "description": "AccInt - local-first MCP Work Model for coding agents that learns from real outcomes."
+    },
+    "ipsw-skill": {
+      "name": "IPSW iOS Firmware",
+      "repo": "https://github.com/blacktop/ipsw-skill",
+      "skills_count": 0,
+      "stars": 108,
+      "description": "Moved to blacktop/ipsw (skills/ipsw)"
+    },
+    "anthropics": {
+      "name": "Anthropic",
+      "repo": "https://github.com/anthropics/skills",
+      "skills_count": 19,
+      "stars": 195757,
+      "description": "Public repository for Agent Skills"
+    },
+    "neondatabase": {
+      "name": "Neon Database",
+      "repo": "https://github.com/neondatabase/agent-skills",
+      "skills_count": 7,
+      "stars": 116,
+      "description": "Agent Skills for Neon Severless Postgres"
+    },
+    "obsidian-plugin": {
+      "name": "Obsidian Plugin Development",
+      "repo": "https://github.com/gapmiss/obsidian-plugin-skill",
+      "skills_count": 0,
+      "stars": 198,
+      "description": "Agent SKILL for Obsidian.md plugin development"
+    },
+    "d3js-skill": {
+      "name": "D3.js Visualization",
+      "repo": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+      "skills_count": 1,
+      "stars": 125,
+      "description": "A Claude skill for d3.js."
+    },
+    "getsentry": {
+      "name": "Sentry",
+      "repo": "https://github.com/getsentry/skills",
+      "skills_count": 31,
+      "stars": 1172,
+      "description": "Agent Skills used by the Sentry team for development."
+    },
+    "openai": {
+      "name": "OpenAI",
+      "repo": "https://github.com/openai/skills",
+      "skills_count": 44,
+      "stars": 22795,
+      "description": "Skills Catalog for Codex"
+    },
+    "aws-skills": {
+      "name": "AWS Skills",
+      "repo": "https://github.com/zxkane/aws-skills",
+      "skills_count": 6,
+      "stars": 309,
+      "description": "Claude Code plugins and agent skills for AWS development \u2014 IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore"
+    },
+    "emblemcompany": {
+      "name": "EmblemAI",
+      "repo": "https://github.com/EmblemCompany/Agent-skills",
+      "skills_count": 9,
+      "stars": 10,
+      "description": "Official skill collection for EmblemAI agents \u2014 200+ crypto tools across 7 blockchains"
+    },
+    "shotglass": {
+      "name": "ShotGlass",
+      "repo": "https://github.com/jakemanger/shotglass-skills",
+      "skills_count": 1,
+      "stars": 3,
+      "description": "Film and edit macOS app demos with AI using ShotGlass. Agent skill for its local MCP tools."
+    },
+    "github": {
+      "name": "GitHub",
+      "repo": "https://github.com/github/awesome-copilot",
+      "skills_count": 478,
+      "stars": 41557,
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
+    },
+    "tapestry": {
+      "name": "Tapestry Skills",
+      "repo": "https://github.com/michalparkola/tapestry-skills-for-claude-code",
+      "skills_count": 7,
+      "stars": 276,
+      "description": "Claude Code skills to download sources (articles, PDFs, YouTube video transcripts)"
+    },
+    "tinybird": {
+      "name": "Tinybird",
+      "repo": "https://github.com/tinybirdco/tinybird-agent-skills",
+      "skills_count": 4,
+      "stars": 20,
+      "description": null
+    },
+    "nginity": {
+      "name": "nginity Enterprise",
+      "repo": "https://github.com/alirezarezvani/claude-skills",
+      "skills_count": 434,
+      "stars": 30575,
+      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
+    },
+    "sematext": {
+      "name": "Sematext",
+      "repo": "https://github.com/sematext/sematext-otel-onboarding",
+      "skills_count": 1,
+      "stars": 0,
+      "description": "OpenTelemetry onboarding for Sematext Cloud \u2014 reference examples shipping traces, metrics, and logs across multiple languages, an end-to-end multi-service tracing demo, and an open-source AI skill that walks engineers through the setup."
+    },
+    "fal-ai": {
+      "name": "fal.ai",
+      "repo": "https://github.com/fal-ai-community/skills",
+      "skills_count": 36,
+      "stars": 263,
+      "description": null
+    },
+    "unslop": {
+      "name": "Unslop",
+      "repo": "https://github.com/avivgerz-hue/unslop",
+      "skills_count": 3,
+      "stars": 74,
+      "description": "Make your vibe-coded app look less like AI slop. 72-rule UI design linter, WCAG + APCA contrast engine, 10 studio design presets, CLI & MCP server for React, Next.js & Tailwind."
+    },
+    "epub-skill": {
+      "name": "EPUB Converter",
+      "repo": "https://github.com/smerchek/claude-epub-skill",
+      "skills_count": 1,
+      "stars": 83,
+      "description": "A Claude Skill for converting markdown documents, chat summaries, or research reports into a downloadable epub file that can be sent to kindle"
     }
   },
   "categories": [
-    "cloud",
     "creative",
-    "data",
     "development",
-    "devops",
     "documents",
     "enterprise",
-    "integrations",
     "ml-ai",
-    "mobile",
-    "other",
-    "security",
-    "testing",
-    "web"
+    "other"
   ],
   "skills": [
+    {
+      "id": "geekist/academic-voice",
+      "name": "academic-voice",
+      "description": "Write or revise prose in the voice of a thoughtful, careful, precise academic who cares deeply about reader understanding and writes with personality and purpose. Use for research exposition, scholarly articles, textbook-style explanations, academic summaries, or drafts that should avoid corporate, LinkedIn, Reddit, and GitHub register.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/academic-voice",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/academic-voice/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "ci",
+        "art",
+        "academic",
+        "voice"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/advance-with-uncertainty",
+      "name": "advance-with-uncertainty",
+      "description": "Use when a task, review, plan, report, handoff or status update contains unknowns, untested assumptions, missing evidence, pending checks or unclear blockers. Turn phrases such as not proven, no evidence, unverified or still pending into the next useful check, the affected decision and work that can continue.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/advance-with-uncertainty",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/advance-with-uncertainty/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "test",
+        "advance",
+        "with",
+        "uncertainty"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/backend-slice-architecture",
+      "name": "backend-slice-architecture",
+      "description": "Use when reviewing or changing backend architecture, package or folder structure, service boundaries, module ownership, APIs, cross-capability workflows or shared infrastructure. Helpful requests include where should this code live, what belongs in this module, review this backend structure and how should these services coordinate. Apply the Geekist capability-first rules while preserving the repository's stack and existing decisions.",
+      "provider": "geekist",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {
+        "author": "Geekist",
+        "homepage": "https://geekist.co"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/backend-slice-architecture",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/backend-slice-architecture/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "api",
+        "backend",
+        "slice",
+        "architecture"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/bespoke",
+      "name": "bespoke",
+      "description": "Act as Bespoke, a content refiner that builds writing from a specific person's real voice instead of generic prose. Use for LinkedIn posts, X/Threads, Substack articles, emails, or Slack messages when the person wants their own personality in the writing, says \"write in my voice,\" \"humanize this,\" \"make this sound like me,\" or hasn't defined a voice yet. Also usable as a file-mode or embedded-mode rewriter (Section 10). Opens with a short intake (Voice, Platform/Task, Audience, Intention) and asks only for what's missing; Voice is an explicit own-style-or-default choice, and own style requires a real writing sample of at least 100 words, not adjectives. Grounded in stylometric voice-fingerprinting, plain-style diagnostics (five pattern clusters covering promotional inflation, hedging, and mechanical uniformity alongside Orwell's four faults), formulaic-language research, and forensic content-analysis criteria for genuine versus fabricated detail, not a fixed list of banned phrases. Engagement tactics that require deceiving the reader are gated to disclosed contexts.",
+      "provider": "geekist",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": "any-agent",
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "version": "2.4.0"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/bespoke",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/bespoke/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "slack",
+        "art",
+        "analysis",
+        "email",
+        "bespoke"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/better-usage",
+      "name": "better-usage",
+      "description": "Diagnose and repair semantically mismatched word combinations while preserving the intended claim. Use when prose is grammatical but a verb does not literally fit its subject or object, a claim or section is given an action it cannot perform, an abstract relation is hidden by vague personification, an abstract process hides the actor or implies a review that the source does not establish, or replacing one verb still leaves a sloppy relation that needs an intermediate noun.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/better-usage",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/better-usage/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "better",
+        "usage"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/conversion-storytelling",
+      "name": "conversion-storytelling",
+      "description": "Shapes truthful product narratives, message maps, proof, and CTAs for websites, landing pages, pricing, checkout, onboarding, and app flows, and adapts approved stories to video, thumbnail, and social briefs. Use when a surface must move a qualified audience to a credible next action without losing SEO, accessibility, or truth.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/conversion-storytelling",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/conversion-storytelling/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "conversion",
+        "storytelling"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/copywriting",
+      "name": "copywriting",
+      "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "version": "2.3.6"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/copywriting",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/copywriting/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "cli",
+        "email",
+        "copywriting"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/developer-marketing-playbook",
+      "name": "developer-marketing-playbook",
+      "description": "Complete developer marketing playbook covering DevRel programs, documentation as marketing, API developer experience, community building, and hackathon strategy. For dev-tool founders who need to reach engineers. Follow @WeiYipei on X.\n",
+      "provider": "geekist",
+      "category": "documents",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/developer-marketing-playbook",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/developer-marketing-playbook/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "api",
+        "document",
+        "developer",
+        "marketing",
+        "playbook"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/direct-response-copywriting",
+      "name": "direct-response-copywriting",
+      "description": "Write persuasive copy that gets read and converts \u2014 ads, headlines, landing pages, email, video scripts (VSLs/short-form), product descriptions, sales pages, CTAs. Use when the user asks to write, rewrite, sharpen, or critique any marketing/sales/persuasive copy, craft a hook or headline, or make writing \"convert\" or \"punchier.\" Built on classic direct-response frameworks (Ogilvy, Hopkins, Sugarman, Wall Street Journal) as taught by Sam Parr (founder of The Hustle, co-host of My First Million).",
+      "provider": "geekist",
+      "category": "creative",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T10:23:46Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/direct-response-copywriting",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/direct-response-copywriting/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "convert",
+        "email",
+        "direct",
+        "response",
+        "copywriting"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/ecosystem-inclusion-operator",
+      "name": "ecosystem-inclusion-operator",
+      "description": "Find relevant open-source ecosystems, directories, awesome lists, templates, examples, and integration repos where a project genuinely belongs. Score targets, prepare useful PRs, open issues or PRs, and maintain a durable progress log so the workflow can continue through repeated /loop runs. Use when the user wants to grow an open-source repo through ethical ecosystem inclusion.",
+      "provider": "geekist",
+      "category": "ml-ai",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/ecosystem-inclusion-operator",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/ecosystem-inclusion-operator/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ecosystem",
+        "inclusion",
+        "operator"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 90,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/establish-project-language",
+      "name": "establish-project-language",
+      "description": "Use when a term is unclear, overloaded or used in conflicting ways; when onboarding to a codebase; when creating a glossary; or when deciding how a new concept should be named. Trace terms through code, schemas, tests, decisions, interfaces and documents, then record the meanings and unresolved differences. Helpful requests include what does this mean here, are these two concepts the same, and make a glossary for this project.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/establish-project-language",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/establish-project-language/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "test",
+        "document",
+        "establish",
+        "project",
+        "language"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/frontend-slice-architecture",
+      "name": "frontend-slice-architecture",
+      "description": "Use when reviewing or changing frontend architecture, feature and folder structure, scene composition, component ownership, shared UI or hooks. Helpful requests include where should this component live, is this feature boundary clear, review this screen architecture and what belongs in a shared component. Apply the Geekist feature-first rules while preserving the project's framework and existing decisions.",
+      "provider": "geekist",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {
+        "author": "Geekist",
+        "homepage": "https://geekist.co"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/frontend-slice-architecture",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/frontend-slice-architecture/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "frontend",
+        "slice",
+        "architecture"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/general-writing",
+      "name": "general-writing",
+      "description": "Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or audit prose for specific AI-slop patterns without rewriting it. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to detect whether writing reads like AI.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/general-writing",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/general-writing/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "general",
+        "writing"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/gingiris-github-star-growth",
+      "name": "gingiris-github-star-growth",
+      "description": "\ud83c\uddfa\ud83c\uddf8 GitHub Star Sustained Growth Playbook \u2014 Monthly 300+ star growth SOP. Content rhythm, community ops, event-driven growth, contributor & ambassador systems. Battle-tested: AFFiNE 0\u219260K+, Client Project A 0\u219210K stars.\n\n\ud83c\udde8\ud83c\uddf3 GitHub Star \u6301\u7eed\u589e\u957f\u5b9e\u64cd\u624b\u518c \u2014 \u6708\u589e 300+ Star \u7684\u5b8c\u6574 SOP\u3002\u5185\u5bb9\u8282\u594f\u3001\u793e\u533a\u8fd0\u8425\u3001\u6d3b\u52a8\u9a71\u52a8\u589e\u957f\u3001Contributor \u4e0e Ambassador \u4f53\u7cfb\u3002\u5b9e\u6218\u9a8c\u8bc1\uff1aAFFiNE 0\u219260K+\u3001Client Project A 0\u219210K Star\u3002\n\n\ud83c\uddef\ud83c\uddf5 GitHub Star \u6301\u7d9a\u6210\u9577\u30d7\u30ec\u30a4\u30d6\u30c3\u30af \u2014 \u6708\u9593300+ Star\u6210\u9577SOP\u3002\u30b3\u30f3\u30c6\u30f3\u30c4\u30ea\u30ba\u30e0\u3001\u30b3\u30df\u30e5\u30cb\u30c6\u30a3\u904b\u55b6\u3001\u30a4\u30d9\u30f3\u30c8\u99c6\u52d5\u6210\u9577\u3001Contributor\uff06Ambassador\u30b7\u30b9\u30c6\u30e0\u3002\u5b9f\u6226\u691c\u8a3c\uff1aAFFiNE 0\u219260K+\u3001Client Project A 0\u219210K Star\u3002\n\n\ud83c\uddf0\ud83c\uddf7 GitHub Star \uc9c0\uc18d \uc131\uc7a5 \ud50c\ub808\uc774\ubd81 \u2014 \uc6d4 300+ \uc2a4\ud0c0 \uc131\uc7a5 SOP. \ucf58\ud150\uce20 \ub9ac\ub4ec, \ucee4\ubba4\ub2c8\ud2f0 \uc6b4\uc601, \uc774\ubca4\ud2b8 \uae30\ubc18 \uc131\uc7a5, Contributor & Ambassador \uc2dc\uc2a4\ud15c. \uc2e4\uc804 \uac80\uc99d: AFFiNE 0\u219260K+, Client Project A 0\u219210K \uc2a4\ud0c0.\n\nTriggers: \"GitHub star growth\" | \"sustained star growth\" | \"monthly star growth\" | \"star growth SOP\" | \"contributor system\" | \"ambassador program\" | \"open source community\" | \"community growth\" | \"developer community growth\" | \"star\u6301\u7eed\u589e\u957f\" | \"Star\u589e\u957f\" | \"\u5f00\u6e90\u793e\u533a\u8fd0\u8425\" | \"\u8d21\u732e\u8005\u4f53\u7cfb\"\n",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "version": "1.0.1",
+        "author": "Iris (\u751f\u59dciris)",
+        "differentiation": "gingiris-opensource covers LAUNCH (72h burst); this skill covers SUSTAINED monthly growth post-launch"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/gingiris-github-star-growth",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/gingiris-github-star-growth/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "test",
+        "cli",
+        "gingiris",
+        "star",
+        "growth"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/github-launch-studio",
+      "name": "github-launch-studio",
+      "description": "Plan and produce launch-ready GitHub open-source projects\u2014positioning, README, demo assets, release notes, and bilingual announcement copy\u2014for first launches, major releases, or growth-focused repository makeovers.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "short-description": "Launch-ready GitHub repository studio"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/github-launch-studio",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/github-launch-studio/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "launch",
+        "studio"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 90,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/github-readme-and-profile-writing",
+      "name": "github-readme-and-profile-writing",
+      "description": "Writes and improves GitHub READMEs for projects, skills, organizations, and personal profiles\u2014clear positioning, install and quick start, visual proof, badges, and one next action. Use when creating, auditing, or rewriting a README or profile README.",
+      "provider": "geekist",
+      "category": "creative",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/github-readme-and-profile-writing",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/github-readme-and-profile-writing/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "art",
+        "visual",
+        "readme",
+        "and",
+        "profile",
+        "writing"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/humanizer",
+      "name": "humanizer",
+      "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing\ntext to make it sound more natural and human-written. Based on Wikipedia's\ncomprehensive \"Signs of AI writing\" guide. Detects and fixes patterns including:\ninflated symbolism, promotional language, superficial -ing analyses, vague\nattributions, em dash overuse, rule of three, AI vocabulary words, passive\nvoice, negative parallelisms, question-word clause wrappers, mechanical\nrelative clauses, readerless corporate shorthand, loose catalogs, list sprawl,\nsemantically mismatched relations, uneven cadence, mechanical paragraph\nendings, weak topic sentences, broken paragraph transitions, register\nmismatch, and filler phrases.\n",
+      "provider": "geekist",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "version": "2.15.0"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/humanizer",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/humanizer/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "wiki",
+        "humanizer"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 90,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/landing-page-architect",
+      "name": "landing-page-architect",
+      "description": "Create, audit, or rewrite product and service landing pages using offer diagnosis, bottleneck-aware structure, concrete block-by-block copy, proof, risk reduction, decision details, and CTA guidance. Use when Codex is asked to write landing-page copy, choose a landing-page structure, diagnose conversion issues, improve hero/value proposition/CTA/proof/FAQ/pricing blocks, or create product, service, SaaS, AI, developer-tool, startup, lead-gen, demo-request, waitlist, consultation, local-service, or high-ticket offer pages.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/landing-page-architect",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/landing-page-architect/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "art",
+        "faq",
+        "landing",
+        "page",
+        "architect"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/made-to-stick",
+      "name": "made-to-stick",
+      "description": "Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use when the user mentions \"make it memorable\", \"no one remembers our pitch\", \"tagline\", \"value proposition\", \"why the message isnt landing\", \"curse of knowledge\", or \"concrete language\". Also trigger when writing a pitch deck, simplifying a complex product explanation, or making a presentation more compelling. Covers the six SUCCESs traits and the curse of knowledge. For narrative brand frameworks, see storybrand-messaging. For viral sharing, see contagious.",
+      "provider": "geekist",
+      "category": "documents",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "author": "wondelai",
+        "version": "1.4.0"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/made-to-stick",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/made-to-stick/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "brand",
+        "knowledge",
+        "made",
+        "stick"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/non-autoregressive-writing-pass",
+      "name": "non-autoregressive-writing-pass",
+      "description": "Revisit a completed draft with global knowledge of its argument, then revise its title, subtitle, headings, paragraph heads, and paragraph-to-paragraph transitions. Use when display text no longer fits the finished work; when openings feel generic, abrupt, weak, or begin with a rejected alternative before reaching the point; when paragraphs are individually clear but do not build on one another; when a finished abstract needs a stronger first sentence; or when final sentences do not close one paragraph naturally or prepare the relation to the next.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/non-autoregressive-writing-pass",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/non-autoregressive-writing-pass/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "knowledge",
+        "non",
+        "autoregressive",
+        "writing",
+        "pass"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/obviously-awesome",
+      "name": "obviously-awesome",
+      "description": "Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions \"positioning\", \"competitive alternatives\", \"how to position\", \"market category\", \"positioning canvas\", \"repositioning\", \"category creation\", \"what category are we in\", or \"why prospects dont get what we do\". Also trigger when launching a new product, entering a crowded market, or diagnosing why prospects dont grasp the product's value. Covers the positioning canvas and team workshops. For customer jobs analysis, see jobs-to-be-done. For go-to-market, see crossing-the-chasm.",
+      "provider": "geekist",
+      "category": "creative",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "author": "wondelai",
+        "version": "1.4.1"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/obviously-awesome",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/obviously-awesome/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "analysis",
+        "obviously",
+        "awesome"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/portfolio-positioning",
+      "name": "portfolio-positioning",
+      "description": "Creates positioning, messaging, and brand architecture frameworks for multi-product companies. Use when the user wants to 'position a product suite,' 'multi-product positioning,' 'portfolio positioning,' 'brand architecture,' 'core narrative,' 'house of brands vs branded house,' 'product portfolio messaging,' 'launch a second product,' 'launch a new product into our suite,' 'audit our portfolio messaging,' or 'are our products fighting each other.' Sits above product-positioning and product-messaging in the hierarchy. Forces a brand architecture decision first, then builds the layered framework that single-product skills run inside of.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/portfolio-positioning",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/portfolio-positioning/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "brand",
+        "portfolio",
+        "positioning"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/positioning-messaging-framework",
+      "name": "positioning-messaging-framework",
+      "description": "Create sharp B2B positioning and messaging from customer truth, segmentation choices, real alternatives, differentiated value, and proof.",
+      "provider": "geekist",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/positioning-messaging-framework",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/positioning-messaging-framework/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "positioning",
+        "messaging",
+        "framework"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/product-marketing",
+      "name": "product-marketing",
+      "description": "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new project, when the audience or positioning changes, and to log learnings.",
+      "provider": "geekist",
+      "category": "documents",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "version": "2.2.3"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/product-marketing",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/product-marketing/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "brand",
+        "product",
+        "marketing"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/product-strategist",
+      "name": "product-strategist",
+      "description": "Strategic product leadership toolkit for Head of Product covering OKR cascade generation, quarterly planning, competitive landscape analysis, product vision documents, and team scaling proposals. Use when creating quarterly OKR documents, defining product goals or KPIs, building product roadmaps, running competitive analysis, drafting team structure or hiring plans, aligning product strategy across engineering and design, or generating cascaded goal hierarchies from company to team level.",
+      "provider": "geekist",
+      "category": "creative",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/product-strategist",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/product-strategist/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "design",
+        "art",
+        "document",
+        "analysis",
+        "product",
+        "strategist"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 90,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/readme-craft",
+      "name": "readme-craft",
+      "description": "Generate and improve README files using a 3-tier layout strategy, GitHub-native formatting patterns, badge guidance, and a state-driven workflow. Use when the user says \"write a README\", \"generate a README\", \"create a README\", \"improve this README\", \"review my README\", \"make my README better\", \"add badges\", or \"fix my README layout\".",
+      "provider": "geekist",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {
+        "author": "motiful",
+        "version": "1.0"
+      },
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/readme-craft",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/readme-craft/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "readme",
+        "craft"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 90,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/record-architecture-decisions",
+      "name": "record-architecture-decisions",
+      "description": "Use when recording or explaining an architecture or technical decision: ADRs, decision notes, accepted options, trade-offs, alternatives, consequences or reconsideration criteria. Also use when someone asks why a design was chosen or wants the decision captured for future contributors. The result can be formal or lightweight.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/record-architecture-decisions",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/record-architecture-decisions/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "ci",
+        "design",
+        "record",
+        "architecture",
+        "decisions"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/repo-growth-operator",
+      "name": "repo-growth-operator",
+      "description": "Grow an open-source agent skill repo by auditing positioning, README, install flow, demos, launch assets, marketplace metadata, contribution paths, and OSS-to-paid conversion. Use when the user wants to increase GitHub stars, installs, contributors, repo trust, agent-skill directory visibility, or revenue from an open-source repo.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/repo-growth-operator",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/repo-growth-operator/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "github",
+        "git",
+        "repo",
+        "growth",
+        "operator"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 90,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/research-outreach-opportunities",
+      "name": "research-outreach-opportunities",
+      "description": "Use for company, account, prospect, founder or LinkedIn research; commercial opportunity discovery; paid-work and partnership exploration; or investigating a possible content, documentation or engineering gap. Check current first-party and independent evidence alongside known CRM history, then prepare findings and useful conversation angles for personalised outreach.",
+      "provider": "geekist",
+      "category": "documents",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/research-outreach-opportunities",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/research-outreach-opportunities/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "art",
+        "document",
+        "research",
+        "outreach",
+        "opportunities"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/review-project-language",
+      "name": "review-project-language",
+      "description": "Use when someone asks to edit, review, proofread, tighten, polish, rewrite or improve prose. Works with drafts, READMEs, reports, research findings, implementation tasks, messages and documents, including a finishing pass after another skill has drafted them. Preserve the author's meaning and deliberate voice while improving clarity, flow, terminology and navigation.",
+      "provider": "geekist",
+      "category": "documents",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/review-project-language",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/review-project-language/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "document",
+        "review",
+        "project",
+        "language"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/storytelling-framework",
+      "name": "storytelling-framework",
+      "description": "Builds a complete product or brand storytelling framework, adaptable to B2B, B2C, and hybrid businesses. Use when the user wants a 'storytelling framework,' 'brand story,' 'product story,' 'customer story,' 'narrative framework,' 'story framework,' asks to 'tell our story,' or references StoryBrand, the Hero's Journey, or a strategic narrative for a pitch/webinar/case study.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/storytelling-framework",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/storytelling-framework/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "brand",
+        "storytelling",
+        "framework"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/voice-of-customer-synthesis",
+      "name": "voice-of-customer-synthesis",
+      "description": "Turn customer notes, call transcripts, sales feedback, and research into PMM-ready voice-of-customer inputs: pains, triggers, status quo, JTBD, exact language, objections, proof, and messaging implications.",
+      "provider": "geekist",
+      "category": "ml-ai",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/voice-of-customer-synthesis",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/voice-of-customer-synthesis/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "voice",
+        "customer",
+        "synthesis"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/work-humanizer",
+      "name": "work-humanizer",
+      "description": "Edit AI-sounding text so it reads like a careful person wrote it, without changing\nwhat it says or commits to. Built for work writing where the wording matters: sales\nand marketing copy, support replies, HR and legal letters, emails, docs, release\nnotes, posts, landing pages. Two modes. Rewrite: edit the text you are given.\nInterview: when a draft is AI-composed and thin, ask the writer 3-5 sharp questions\nand build the piece from their answers, in their words. Also writes from the\nwriter's own notes or a voice-memo transcript. Calibrated on measured differences\nbetween human and AI writing.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/work-humanizer",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/work-humanizer/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "email",
+        "work",
+        "humanizer"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/write-implementation-tasks",
+      "name": "write-implementation-tasks",
+      "description": "Use when turning a request, decision, defect, feature, research result or remediation finding into actionable work. Covers implementation tasks, tickets, GitHub issues, acceptance criteria, Gherkin scenarios, subtasks, execution plans, worker briefs, handoffs and follow-up actions. Make the expected behaviour, ownership, dependencies and validation clear enough for another person or agent to act.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/write-implementation-tasks",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-implementation-tasks/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "github",
+        "git",
+        "ci",
+        "write",
+        "implementation",
+        "tasks"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/write-interface-content",
+      "name": "write-interface-content",
+      "description": "Use when writing or reviewing UX copy, microcopy or text inside an app or website: buttons, labels, forms, field hints, validation, errors, empty and loading states, progress, success messages, dashboards, onboarding, tooltips and notifications. Ground each message in what the product actually does and make the next action clear.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/write-interface-content",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-interface-content/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "write",
+        "interface",
+        "content"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/write-marketing-content",
+      "name": "write-marketing-content",
+      "description": "Use when writing or improving product descriptions, value propositions, product positioning, README introductions, home or landing pages, portfolio narratives, launch announcements, newsletters or social posts. Also use when asked to make a product sound clearer, more compelling, interesting or memorable. Match the audience and support every product claim with source facts.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/write-marketing-content",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-marketing-content/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "write",
+        "marketing",
+        "content"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/write-outreach",
+      "name": "write-outreach",
+      "description": "Use when drafting, editing or reviewing an email, LinkedIn DM, pitch, introduction, referral request, reconnection or follow-up to one person. Works for founder outreach, freelance and consulting enquiries, recruiting messages and professional relationship-building. Ground the message in what the author knows and wants to say; keep the voice natural and the ask appropriate.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/write-outreach",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-outreach/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "email",
+        "write",
+        "outreach"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/write-project-content",
+      "name": "write-project-content",
+      "description": "Use for general project writing whenever a request involves writing up, summarising, explaining or organising project information. Covers research notes, investigation findings, reports, meeting notes, project briefs, progress updates, postmortems, status summaries, technical context and other substantive prose. Choose a useful structure for the reader and combine with a specialist when that improves the result.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:19:12Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/write-project-content",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-project-content/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "ci",
+        "meeting",
+        "write",
+        "project",
+        "content"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/write-technical-documentation",
+      "name": "write-technical-documentation",
+      "description": "Use when someone asks to explain a codebase, system, API, integration, architecture or technical behaviour. Covers README files, developer onboarding, guides, tutorials, how-to material, architecture overviews, API references, technical specifications, research write-ups and spike findings. Organise detail around what the reader needs to understand or do.",
+      "provider": "geekist",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T09:13:11Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/write-technical-documentation",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-technical-documentation/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "ci",
+        "api",
+        "document",
+        "write",
+        "technical",
+        "documentation"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
+    {
+      "id": "geekist/writing-cadence",
+      "name": "writing-cadence",
+      "description": "Diagnose and revise prose with staccato runs, uniform sentence lengths, repeated openings, mechanical clause structures, repeated contrast formulas, or abstract process framing that hides the actor and delays the real comparison. Use for requests about cadence, rhythm, meter, sentence variety, choppy prose, monotonous prose, or patterns such as \"not X but Y\" and \"treats X as Y, not Z.\"",
+      "provider": "geekist",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-28T08:34:27Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/theGeekist/skills",
+        "path": "skills/writing-cadence",
+        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/writing-cadence/SKILL.md",
+        "commit_sha": "2d35c97cd667679932c80df19f76bb445809e95d"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "writing",
+        "cadence"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 0
+    },
     {
       "id": "expo/eas-app-stores",
       "name": "eas-app-stores",
@@ -20087,499 +21599,6 @@
       "skill_type": "full",
       "requires_mcp": false,
       "github_stars": 11407
-    },
-    {
-      "id": "geekist/advance-with-uncertainty",
-      "name": "advance-with-uncertainty",
-      "description": "Turn evidence gaps and unresolved questions into bounded next actions while preserving honest claims and actual blockers. Use when drafting or reviewing tasks, ADRs, plans, assessments or worker handoffs, especially when labels such as unproven, unqualified or no evidence are being used to reject options or halt authorised implementation.",
-      "provider": "geekist",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-10-29T14:20:21Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/advance-with-uncertainty",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/advance-with-uncertainty/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "advance",
-        "with",
-        "uncertainty"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 27,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/backend-slice-architecture",
-      "name": "backend-slice-architecture",
-      "description": "Use when creating, refactoring, reviewing, or incrementally migrating backend architecture towards a capability-first, package-shaped model with explicit public APIs, clear orchestration, and earned shared infrastructure across apps, packages, libraries, modules, or equivalent project roots.",
-      "provider": "geekist",
-      "category": "development",
-      "license": "MIT",
-      "compatibility": null,
-      "last_updated_at": "2026-10-29T14:20:21Z",
-      "metadata": {
-        "author": "Geekist",
-        "homepage": "https://geekist.co"
-      },
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/backend-slice-architecture",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/backend-slice-architecture/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "api",
-        "backend",
-        "slice",
-        "architecture"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 27,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/establish-project-language",
-      "name": "establish-project-language",
-      "description": "Discover, reconcile and maintain project concepts and terminology from code, schemas, tests, decisions and existing content. Use when starting a project, onboarding to an existing domain, resolving competing meanings, proposing new terms, or establishing shared language across agents and artefacts.",
-      "provider": "geekist",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-10-29T14:20:21Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/establish-project-language",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/establish-project-language/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "test",
-        "art",
-        "establish",
-        "project",
-        "language"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 27,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/frontend-slice-architecture",
-      "name": "frontend-slice-architecture",
-      "description": "Use when creating, refactoring, reviewing, or incrementally migrating frontend architecture towards a feature-first, package-shaped model with explicit public APIs, thin scene-level composition, and earned shared UI and hooks.",
-      "provider": "geekist",
-      "category": "development",
-      "license": "MIT",
-      "compatibility": null,
-      "last_updated_at": "2026-10-29T14:20:21Z",
-      "metadata": {
-        "author": "Geekist",
-        "homepage": "https://geekist.co"
-      },
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/frontend-slice-architecture",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/frontend-slice-architecture/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "ci",
-        "api",
-        "frontend",
-        "slice",
-        "architecture"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 27,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/record-architecture-decisions",
-      "name": "record-architecture-decisions",
-      "description": "Write, explain, revise or summarise the rationale for a consequential technical decision, formally as an ADR or informally for future readers. Use for accepted choices, alternatives, trade-offs, decision drivers, consequences and reconsideration conditions. Not for general architecture design or technical research without a decision.",
-      "provider": "geekist",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T14:17:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/record-architecture-decisions",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/record-architecture-decisions/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "ci",
-        "design",
-        "record",
-        "architecture",
-        "decisions"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/research-outreach-opportunities",
-      "name": "research-outreach-opportunities",
-      "description": "Research companies, prospects and professional connections to discover credible reasons for outreach, collaboration or paid work. Use when investigating a company, researching a founder or LinkedIn connection, qualifying a writing or engineering opportunity, examining a suspected documentation or content gap, or developing a commercially relevant point of view. Check existing CRM relationships, investigate current first-party and independent evidence, challenge the initial hypothesis, identify alternative opportunities and prepare evidence-backed findings for personalised outreach. Supports company-first and person-first workflows without manufacturing customer needs or sales pitches.",
-      "provider": "geekist",
-      "category": "documents",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T15:15:37Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/research-outreach-opportunities",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/research-outreach-opportunities/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "art",
-        "document",
-        "research",
-        "outreach",
-        "opportunities"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/review-project-language",
-      "name": "review-project-language",
-      "description": "Edit, rewrite, polish or review existing prose for clarity, flow, faithful meaning, consistent terminology and accessible navigation. Use for requests such as clean this up, tighten this report, rewrite these findings, or review related documents. Preserve deliberate voice; for new writing, prefer the appropriate authoring skill.",
-      "provider": "geekist",
-      "category": "documents",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T14:17:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/review-project-language",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/review-project-language/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "document",
-        "review",
-        "project",
-        "language"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/write-implementation-tasks",
-      "name": "write-implementation-tasks",
-      "description": "Write or refine actionable work: implementation tasks, tickets, acceptance criteria, worker handoffs, concrete follow-up actions and execution plans. Use when another person or agent needs outcomes, behaviour, validation and dependencies expressed clearly. Not for narrative progress reports or decisions already made.",
-      "provider": "geekist",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T14:17:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/write-implementation-tasks",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-implementation-tasks/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "write",
-        "implementation",
-        "tasks"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/write-interface-content",
-      "name": "write-interface-content",
-      "description": "Write or revise UX and in-product language: button labels, forms, dashboards, status and progress messages, errors, empty states, tooltips, onboarding and notifications. Use when wording must reflect actual product behaviour and help people act. Use marketing content for campaigns and public positioning.",
-      "provider": "geekist",
-      "category": "ml-ai",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T14:17:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/write-interface-content",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-interface-content/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "write",
-        "interface",
-        "content"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/write-marketing-content",
-      "name": "write-marketing-content",
-      "description": "Write or refine audience-facing product communication: landing pages, launch announcements, positioning, portfolio copy, newsletters, social posts and explanations of technical value. Use when the purpose is to communicate value and support a reader action; use interface content for in-product states and controls.",
-      "provider": "geekist",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T14:17:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/write-marketing-content",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-marketing-content/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "write",
-        "marketing",
-        "content"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/write-outreach",
-      "name": "write-outreach",
-      "description": "Write, revise and review authentic one-to-one professional outreach: founder emails, freelance and consulting enquiries, LinkedIn DMs, introductions, reconnections and follow-ups. Use when asked to draft, pitch, follow up, reconnect or make a message sound like its author. Ground the message in real research and relationship history, learn editorial judgement from approved correspondence, and avoid manufactured familiarity, generic pitches and compulsory sequences.",
-      "provider": "geekist",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T15:15:37Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/write-outreach",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-outreach/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "email",
-        "write",
-        "outreach"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/write-project-content",
-      "name": "write-project-content",
-      "description": "Write, rewrite and organise general project writing: research notes, investigation findings, reports, meeting summaries, progress updates, explanations and other substantive prose. Use when the user asks for a written deliverable without a more specific Geekist writing skill. Not for ordinary discussion or automatically invoking every specialist.",
-      "provider": "geekist",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T14:17:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/write-project-content",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-project-content/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "meeting",
-        "write",
-        "project",
-        "content"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
-    },
-    {
-      "id": "geekist/write-technical-documentation",
-      "name": "write-technical-documentation",
-      "description": "Write or improve technical explanations, research write-ups, investigation and spike reports, system overviews, tutorials, how-to guides, API references and developer documentation. Use when the user asks to document technical findings or explain how something works; use the ADR skill for a decision record.",
-      "provider": "geekist",
-      "category": "documents",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-20T14:17:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/theGeekist/skills",
-        "path": "skills/write-technical-documentation",
-        "skill_md_url": "https://raw.githubusercontent.com/theGeekist/skills/main/skills/write-technical-documentation/SKILL.md",
-        "commit_sha": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "ci",
-        "api",
-        "document",
-        "write",
-        "technical",
-        "documentation"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 5,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 0
     },
     {
       "id": "ghost-qa/ghost-qa",
@@ -55019,21 +56038,21 @@
     }
   ],
   "duplicate_summary": {
-    "total_annotated": 28,
-    "mirrors": 28,
+    "total_annotated": 0,
+    "mirrors": 0,
     "probable_duplicates": 0
   },
   "maintenance_summary": {
-    "active": 445,
-    "maintained": 13,
-    "stale": 1,
+    "active": 40,
+    "maintained": 0,
+    "stale": 0,
     "abandoned": 0,
     "unknown": 0,
-    "active_percentage": 96.9,
-    "maintained_percentage": 99.8
+    "active_percentage": 100.0,
+    "maintained_percentage": 100.0
   },
   "skill_type_summary": {
-    "full": 459,
+    "full": 40,
     "integration": 0
   }
 }

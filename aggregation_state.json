@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-27T16:30:24.544830+00:00",
+  "last_run": "2026-11-28T15:19:24.633362+00:00",
   "provider_commits": {
     "anthropics": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
@@ -32,7 +32,7 @@
     "expo": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
     "getsentry": "a582c51ee29d0f35e6ac321340796f77d43da733",
     "supabase": "c9be0e931b7930f7d02126d04774d904c381e7d7",
-    "google-labs-stitch": "75f4696f162000fb69fca6a31489b5b21d47a506",
+    "google-labs-stitch": "c78718b7f0515a201daf495753bc31e096b4c463",
     "better-auth": "20c9e88a5c007461a703f1c213572b073196113e",
     "tinybird": "19a3ec18b2270fb82cc3489eabf122da0706e6a0",
     "neondatabase": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
@@ -50,8 +50,8 @@
     "shotglass": "2a75999bd1d754255ef733ceec75296c1c974c76",
     "ghost-qa": "19cc3ab24eeb1fd40c4f9ddab5f009ef5cc7d149",
     "unslop": "ca9a3969233e83f768d2d0975fcd805099b7c6cb",
-    "geekist": "5a897079ed9b5e230c4b268fa1652cf5b2cae605"
+    "geekist": "2d35c97cd667679932c80df19f76bb445809e95d"
   },
-  "skills_count": 1417,
-  "version": "2026.11.27"
+  "skills_count": 1444,
+  "version": "2026.11.28"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Agent Skills Directory - Ecosystem Exports",
-  "version": "2026.12.03",
-  "generated_at": "2026-12-03T06:58:51.681809+00:00",
+  "version": "2026.12.04",
+  "generated_at": "2026-12-04T14:42:50.955652+00:00",
   "description": "Pre-filtered skill catalogs for different ecosystems and use cases",
   "exports": {
     "claude-skills.json": {

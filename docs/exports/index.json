@@ -1,7 +1,7 @@
 {
   "name": "Agent Skills Directory - Ecosystem Exports",
-  "version": "2026.12.04",
-  "generated_at": "2026-12-04T14:42:50.955652+00:00",
+  "version": "2026.12.05",
+  "generated_at": "2026-12-05T15:26:14.703532+00:00",
   "description": "Pre-filtered skill catalogs for different ecosystems and use cases",
   "exports": {
     "claude-skills.json": {
@@ -16,7 +16,7 @@
     },
     "mcp-compatible.json": {
       "description": "MCP-compatible skills",
-      "total": 81,
+      "total": 82,
       "cdn": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/exports/mcp-compatible.json"
     },
     "premium-skills.json": {

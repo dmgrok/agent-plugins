@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-06T15:28:19.950281+00:00",
+  "last_run": "2026-12-07T19:01:11.177503+00:00",
   "provider_commits": {
     "anthropics": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
-    "github": "43a11657b19afaa96568f4736a14f80583b8f583",
+    "github": "8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e",
     "vercel": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-    "huggingface": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+    "huggingface": "8ab9f63527603e0422cbc81aa275a1c11dcffa64",
     "skillcreatorai": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
     "obra-superpowers": "22f0b463e7a5e579904dd6211a520321035526f7",
     "tapestry": "80e1dc56df74d1cb849ad649c7ead9756e7929bb",
@@ -29,15 +29,15 @@
     "stripe": "6a71a48307fbae89b1b8dc414c2e040a9e633606",
     "cloudflare": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
     "trailofbits": "149d7b21f4067765b82e67029730b42d228ef4b4",
-    "expo": "1223b9b2e3e2081f6728369472601990515d9c58",
+    "expo": "73052129b6d06f19b5687235cda582ab8d085cf3",
     "getsentry": "a582c51ee29d0f35e6ac321340796f77d43da733",
     "supabase": "c9be0e931b7930f7d02126d04774d904c381e7d7",
     "google-labs-stitch": "7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a",
     "better-auth": "20c9e88a5c007461a703f1c213572b073196113e",
     "tinybird": "19a3ec18b2270fb82cc3489eabf122da0706e6a0",
-    "neondatabase": "c8a07aa24151d9bfec2013702360e84607be50e0",
+    "neondatabase": "13b4b84e425757c261eff578f414f3479c8505df",
     "fal-ai": "e3419a0ee8942cdd178dcb3aebee9b24e5f34a3f",
-    "remotion": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+    "remotion": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
     "nginity": "40b19f35dbeb989f87fae219f700cbc7af635a61",
     "obsidian-plugin": "1cd4466f9a88d89457a72f136eb77a217bc758f1",
     "stream-coding": "42a7cb5ceec5611040d6f2764ee7943e4984345d",
@@ -51,6 +51,6 @@
     "unslop": "ca9a3969233e83f768d2d0975fcd805099b7c6cb",
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43"
   },
-  "skills_count": 1441,
-  "version": "2026.12.06"
+  "skills_count": 1444,
+  "version": "2026.12.07"
 }

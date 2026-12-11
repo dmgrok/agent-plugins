@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-10T22:20:02.838188+00:00",
+  "last_run": "2026-12-11T23:12:12.431028+00:00",
   "provider_commits": {
     "anthropics": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
-    "github": "fd7ed59cc7f06e827716d93460fd830fab64a4ac",
-    "vercel": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-    "huggingface": "6da9c9fd73dc7845dc809caafba3afd7c9282afb",
+    "github": "661f6a79af554bc8dde726805b757a35b3a6224a",
+    "vercel": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "huggingface": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
     "skillcreatorai": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
     "obra-superpowers": "22f0b463e7a5e579904dd6211a520321035526f7",
     "tapestry": "80e1dc56df74d1cb849ad649c7ead9756e7929bb",
@@ -29,13 +29,13 @@
     "stripe": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
     "cloudflare": "a1a43d22585ad23bc4e51dc45dd70be030315939",
     "trailofbits": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
-    "expo": "612db15b0997d15eb5632e768a85fd5c10d6e25f",
-    "getsentry": "a582c51ee29d0f35e6ac321340796f77d43da733",
+    "expo": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "getsentry": "c6bfe453920f579a497019f3b03e8adbf182c32d",
     "supabase": "c9be0e931b7930f7d02126d04774d904c381e7d7",
     "google-labs-stitch": "953d8f86cb1d19517afc93350e376b56778ee73e",
     "better-auth": "20c9e88a5c007461a703f1c213572b073196113e",
     "tinybird": "19a3ec18b2270fb82cc3489eabf122da0706e6a0",
-    "neondatabase": "5ed0daff794fe892366f7c1dc34b8202341ffb5a",
+    "neondatabase": "974866428f5ac6b479f35e6e8f876a067ae991b9",
     "fal-ai": "e3419a0ee8942cdd178dcb3aebee9b24e5f34a3f",
     "remotion": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
     "nginity": "40b19f35dbeb989f87fae219f700cbc7af635a61",
@@ -52,5 +52,5 @@
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43"
   },
   "skills_count": 1448,
-  "version": "2026.12.10"
+  "version": "2026.12.11"
 }

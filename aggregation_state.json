@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T23:12:12.431028+00:00",
+  "last_run": "2026-12-12T21:53:26.132403+00:00",
   "provider_commits": {
     "anthropics": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
@@ -7,7 +7,7 @@
     "vercel": "18e8440f8e9eebe072fe1617bf19af957e942a97",
     "huggingface": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
     "skillcreatorai": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
-    "obra-superpowers": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "obra-superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "tapestry": "80e1dc56df74d1cb849ad649c7ead9756e7929bb",
     "sanjay-ai-skills": "c84255839a1bfaa06d681aa528f9b50d70002afb",
     "aws-skills": "68530c6f296ccd2f5e99c79782f3e0fbf962c51a",
@@ -52,5 +52,5 @@
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43"
   },
   "skills_count": 1448,
-  "version": "2026.12.11"
+  "version": "2026.12.12"
 }

@@ -1,13 +1,51 @@
 {
   "name": "MCP-Compatible Skills",
   "description": "Skills with MCP integration support, filtered from Agent Skills Directory",
-  "version": "2026.12.16",
-  "generated_at": "2026-12-16T16:59:37.057900+00:00",
+  "version": "2026.12.17",
+  "generated_at": "2026-12-17T12:47:55.288483+00:00",
   "source": "https://github.com/dmgrok/agent-plugins",
   "catalog_url": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/catalog.json",
   "website": "https://dmgrok.github.io/agent-plugins/",
   "total_skills": 85,
   "skills": [
+    {
+      "id": "expo/eas-observe",
+      "name": "eas-observe",
+      "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, `Observe.logEvent` events, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crashes, source map and iOS dSYM upload for symbolication, network traces, and config such as sampleRate, errorSampleRate and networkTraces), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:traces`, `observe:trace`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the results (cold/warm launch, TTR, TTI, navigation TTR, update download, and the TTI frameRate/device/network params for slow startups), or shipping an Observe integration inside a third-party package.",
+      "provider": "expo",
+      "category": "creative",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-26T22:18:48Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/expo/skills",
+        "path": "plugins/expo/skills/eas-observe",
+        "skill_md_url": "https://raw.githubusercontent.com/expo/skills/main/plugins/expo/skills/eas-observe/SKILL.md",
+        "commit_sha": "c97d6a84c8aac50ce6ba7a61749bccdacfdbfe60"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "mcp",
+        "cli",
+        "art",
+        "eas",
+        "observe"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 20,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 4415
+    },
     {
       "id": "github/adobe-after-effects-integrations",
       "name": "adobe-after-effects-integrations",
@@ -22,7 +60,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/adobe-after-effects-integrations",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/adobe-after-effects-integrations/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -41,12 +79,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/adobe-after-effects-scripting",
@@ -62,7 +100,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/adobe-after-effects-scripting",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/adobe-after-effects-scripting/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -80,12 +118,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/adobe-illustrator-integrations",
@@ -101,7 +139,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/adobe-illustrator-integrations",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/adobe-illustrator-integrations/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -117,12 +155,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 4,
+      "days_since_update": 5,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/aspire",
@@ -138,7 +176,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/aspire",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/aspire/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -154,12 +192,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 310,
+      "days_since_update": 311,
       "maintenance_status": "stale",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/chrome-devtools",
@@ -175,7 +213,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/chrome-devtools",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/chrome-devtools/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -191,12 +229,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 327,
+      "days_since_update": 328,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/cli-mastery",
@@ -214,7 +252,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/cli-mastery",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/cli-mastery/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -231,12 +269,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 282,
+      "days_since_update": 283,
       "maintenance_status": "stale",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/codebase-memory-mcp",
@@ -252,7 +290,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/codebase-memory-mcp",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/codebase-memory-mcp/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -268,12 +306,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 8,
+      "days_since_update": 9,
       "maintenance_status": "active",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/copilot-sdk",
@@ -289,7 +327,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/copilot-sdk",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/copilot-sdk/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -306,12 +344,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 47,
+      "days_since_update": 48,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/copilot-studio-agent-review",
@@ -330,7 +368,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/copilot-studio-agent-review",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/copilot-studio-agent-review/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": true,
       "has_references": true,
@@ -351,12 +389,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 9,
+      "days_since_update": 10,
       "maintenance_status": "active",
       "quality_score": 90,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/dependabot",
@@ -372,7 +410,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/dependabot",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/dependabot/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -389,12 +427,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 41,
+      "days_since_update": 42,
       "maintenance_status": "maintained",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/dotnet-mcp-builder",
@@ -410,7 +448,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/dotnet-mcp-builder",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/dotnet-mcp-builder/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -427,12 +465,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 138,
+      "days_since_update": 139,
       "maintenance_status": "maintained",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-apps-canvas-edit",
@@ -448,7 +486,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-apps-canvas-edit",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-apps-canvas-edit/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -466,12 +504,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 26,
+      "days_since_update": 27,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-apps-canvas-mcp",
@@ -487,7 +525,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-apps-canvas-mcp",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-apps-canvas-mcp/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -503,12 +541,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 24,
+      "days_since_update": 25,
       "maintenance_status": "active",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-apps-canvas-read",
@@ -524,7 +562,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-apps-canvas-read",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-apps-canvas-read/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -541,12 +579,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 26,
+      "days_since_update": 27,
       "maintenance_status": "active",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-apps-canvas-ship",
@@ -562,7 +600,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-apps-canvas-ship",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-apps-canvas-ship/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -579,12 +617,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 24,
+      "days_since_update": 25,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-automate-build",
@@ -600,7 +638,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-automate-build",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-automate-build/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -618,12 +656,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 26,
+      "days_since_update": 27,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-automate-debug",
@@ -639,7 +677,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-automate-debug",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-automate-debug/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -657,12 +695,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 24,
+      "days_since_update": 25,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-automate-governance",
@@ -678,7 +716,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-automate-governance",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-automate-governance/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -696,12 +734,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 24,
+      "days_since_update": 25,
       "maintenance_status": "active",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-automate-mcp",
@@ -717,7 +755,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-automate-mcp",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-automate-mcp/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -734,12 +772,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 24,
+      "days_since_update": 25,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/flowstudio-power-automate-monitoring",
@@ -755,7 +793,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/flowstudio-power-automate-monitoring",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/flowstudio-power-automate-monitoring/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -772,12 +810,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 24,
+      "days_since_update": 25,
       "maintenance_status": "active",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/github-issues",
@@ -793,7 +831,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/github-issues",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/github-issues/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -811,12 +849,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 107,
+      "days_since_update": 108,
       "maintenance_status": "maintained",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/go-mcp-server-generator",
@@ -832,7 +870,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/go-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/go-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -850,12 +888,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/integrate-context-matic",
@@ -871,7 +909,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/integrate-context-matic",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/integrate-context-matic/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -889,12 +927,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 243,
+      "days_since_update": 244,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/java-mcp-server-generator",
@@ -910,7 +948,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/java-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/java-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -936,7 +974,7 @@
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/kotlin-mcp-server-generator",
@@ -952,7 +990,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/kotlin-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/kotlin-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -969,12 +1007,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-cli",
@@ -990,7 +1028,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-cli",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-cli/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1005,12 +1043,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 327,
+      "days_since_update": 328,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-copilot-studio-server-generator",
@@ -1026,7 +1064,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-copilot-studio-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-copilot-studio-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1043,12 +1081,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-create-adaptive-cards",
@@ -1064,7 +1102,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-create-adaptive-cards",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-create-adaptive-cards/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1081,12 +1119,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-create-declarative-agent",
@@ -1102,7 +1140,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-create-declarative-agent",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-create-declarative-agent/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1119,12 +1157,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-deploy-manage-agents",
@@ -1140,7 +1178,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-deploy-manage-agents",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-deploy-manage-agents/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1157,12 +1195,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-implementation-security-review",
@@ -1178,7 +1216,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-implementation-security-review",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-implementation-security-review/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1196,12 +1234,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 159,
+      "days_since_update": 160,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-release-qa",
@@ -1217,7 +1255,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-release-qa",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-release-qa/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1234,12 +1272,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 131,
+      "days_since_update": 132,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/mcp-security-audit",
@@ -1255,7 +1293,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/mcp-security-audit",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/mcp-security-audit/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1273,12 +1311,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 49,
+      "days_since_update": 50,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/microsoft-docs",
@@ -1294,7 +1332,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/microsoft-docs",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/microsoft-docs/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1312,12 +1350,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 275,
+      "days_since_update": 276,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/microsoft-skill-creator",
@@ -1333,7 +1371,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/microsoft-skill-creator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/microsoft-skill-creator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -1349,12 +1387,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 275,
+      "days_since_update": 276,
       "maintenance_status": "stale",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/onboard-context-matic",
@@ -1370,7 +1408,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/onboard-context-matic",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/onboard-context-matic/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1387,12 +1425,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 243,
+      "days_since_update": 244,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/penpot-uiux-design",
@@ -1408,7 +1446,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/penpot-uiux-design",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/penpot-uiux-design/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -1424,12 +1462,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 316,
+      "days_since_update": 317,
       "maintenance_status": "stale",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/php-mcp-server-generator",
@@ -1445,7 +1483,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/php-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/php-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1463,12 +1501,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/playwright-automation-fill-in-form",
@@ -1484,7 +1522,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/playwright-automation-fill-in-form",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/playwright-automation-fill-in-form/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1500,12 +1538,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/playwright-explore-website",
@@ -1521,7 +1559,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/playwright-explore-website",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/playwright-explore-website/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1537,12 +1575,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/playwright-generate-test",
@@ -1558,7 +1596,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/playwright-generate-test",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/playwright-generate-test/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1573,12 +1611,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/power-platform-mcp-connector-suite",
@@ -1594,7 +1632,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/power-platform-mcp-connector-suite",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/power-platform-mcp-connector-suite/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1610,12 +1648,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/powerbi-modeling",
@@ -1631,7 +1669,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/powerbi-modeling",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/powerbi-modeling/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -1648,12 +1686,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 316,
+      "days_since_update": 317,
       "maintenance_status": "stale",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/python-mcp-server-generator",
@@ -1669,7 +1707,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/python-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/python-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -1688,12 +1726,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 68,
+      "days_since_update": 69,
       "maintenance_status": "maintained",
       "quality_score": 70,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/ruby-mcp-server-generator",
@@ -1709,7 +1747,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/ruby-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/ruby-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1726,12 +1764,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 131,
+      "days_since_update": 132,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/rust-mcp-server-generator",
@@ -1747,7 +1785,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/rust-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/rust-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1765,12 +1803,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/secret-scanning",
@@ -1786,7 +1824,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/secret-scanning",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/secret-scanning/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -1803,12 +1841,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 266,
+      "days_since_update": 267,
       "maintenance_status": "stale",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/swift-mcp-server-generator",
@@ -1824,7 +1862,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/swift-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/swift-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1841,12 +1879,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/tldr-prompt",
@@ -1862,7 +1900,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/tldr-prompt",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/tldr-prompt/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1880,12 +1918,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 300,
+      "days_since_update": 301,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/typescript-mcp-server-generator",
@@ -1901,7 +1939,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/typescript-mcp-server-generator",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/typescript-mcp-server-generator/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": true,
@@ -1925,7 +1963,7 @@
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/webmcpify",
@@ -1941,7 +1979,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/webmcpify",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/webmcpify/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": true,
       "has_references": true,
@@ -1955,12 +1993,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 54,
+      "days_since_update": 55,
       "maintenance_status": "maintained",
       "quality_score": 90,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/workiq-copilot",
@@ -1976,7 +2014,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/workiq-copilot",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/workiq-copilot/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -1993,12 +2031,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 324,
+      "days_since_update": 325,
       "maintenance_status": "stale",
       "quality_score": 40,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "github/x-twitter-scraper",
@@ -2014,7 +2052,7 @@
         "repo": "https://github.com/github/awesome-copilot",
         "path": "skills/x-twitter-scraper",
         "skill_md_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/x-twitter-scraper/SKILL.md",
-        "commit_sha": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4"
+        "commit_sha": "66ba5f9707b703ba5e699f5361e29ec86040b580"
       },
       "has_scripts": false,
       "has_references": false,
@@ -2031,12 +2069,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 112,
+      "days_since_update": 113,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 42176
+      "github_stars": 42205
     },
     {
       "id": "neondatabase/neon",
@@ -2046,7 +2084,7 @@
       "category": "development",
       "license": null,
       "compatibility": null,
-      "last_updated_at": "2026-12-14T20:32:01Z",
+      "last_updated_at": "2026-12-17T00:23:31Z",
       "metadata": {
         "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon"
       },
@@ -2054,7 +2092,7 @@
         "repo": "https://github.com/neondatabase/agent-skills",
         "path": "skills/neon",
         "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon/SKILL.md",
-        "commit_sha": "7217773818d557fbff9d20f5fbcef2acf789a6e8"
+        "commit_sha": "fdfb165d94f335650a9624e8d914b1d8f46bebd5"
       },
       "has_scripts": false,
       "has_references": true,
@@ -2072,22 +2110,22 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 1,
+      "days_since_update": 0,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 125
+      "github_stars": 126
     },
     {
       "id": "neondatabase/neon-auth",
       "name": "neon-auth",
-      "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, OAuth server for MCP or third-party OAuth clients, passkeys, MFA, trusted domains, invalid domain, and @neon/auth. No existing identity: default to Managed Better Auth. Keep working Better Auth, Clerk, Supabase Auth, or another IdP. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth on a Neon Function or the existing app host. Also use for auth APIs in @neon/neon-js.",
+      "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, OAuth server for MCP or third-party OAuth clients, passkeys, MFA, trusted domains, invalid domain, and @neon/auth. No existing identity: default to Managed Better Auth. Keep working Better Auth, Clerk, Supabase Auth, or another IdP. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth on a Neon Function or the existing app host. Also use for auth APIs in @neon/neon-js. Don't use for setting up or debugging non-Neon auth providers.",
       "provider": "neondatabase",
       "category": "integrations",
       "license": null,
       "compatibility": null,
-      "last_updated_at": "2026-11-14T01:38:24Z",
+      "last_updated_at": "2026-12-16T19:02:51Z",
       "metadata": {
         "parent": "neon",
         "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-auth"
@@ -2096,12 +2134,13 @@
         "repo": "https://github.com/neondatabase/agent-skills",
         "path": "skills/neon-auth",
         "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-auth/SKILL.md",
-        "commit_sha": "7217773818d557fbff9d20f5fbcef2acf789a6e8"
+        "commit_sha": "fdfb165d94f335650a9624e8d914b1d8f46bebd5"
       },
       "has_scripts": false,
       "has_references": true,
       "has_assets": false,
       "tags": [
+        "pr",
         "api",
         "mcp",
         "cli",
@@ -2114,22 +2153,22 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 32,
-      "maintenance_status": "maintained",
-      "quality_score": 70,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 125
+      "github_stars": 126
     },
     {
       "id": "neondatabase/neon-functions",
       "name": "neon-functions",
-      "description": "Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL injected automatically and compute that runs next to your data. Use when a user wants to host an API, an AI agent with long streaming responses, a WebSocket or server-sent-events (SSE) server, a webhook handler, a Discord bot, an MCP server, or any request/response workload that risks timing out on short, lambda-style serverless functions \u2014 and wants it to branch with their database. Also use for Function Triggers: a cron or an object-storage event that POSTs to a function. Triggers include \"serverless function\", \"deploy an API\", \"long-running function\", \"streaming agent\", \"SSE server\", \"WebSocket server\", \"webhook handler\", \"MCP server\", \"cron\", \"scheduled function\", \"object storage trigger\", \"on upload\", \"function that won't time out\", \"function logs\", \"Neon Functions\", \"Neon Compute\", \"DDoS protection\", \"rate limiting\", and \"production hardening\". For live UIs over database rows, use neon-realtime.",
+      "description": "Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL injected automatically and compute that runs next to your data. Use when a user wants to host an API, an AI agent with long streaming responses, a WebSocket or server-sent-events (SSE) server, a webhook handler, a Discord bot, an MCP server, or any request/response workload that risks timing out on short, lambda-style serverless functions \u2014 and wants it to branch with their database. Also use for Function Triggers: a cron or an object-storage event that POSTs to a function. Triggers include \"serverless function\", \"deploy an API\", \"long-running function\", \"streaming agent\", \"SSE server\", \"WebSocket server\", \"webhook handler\", \"MCP server\", \"cron\", \"scheduled function\", \"object storage trigger\", \"on upload\", \"function that won't time out\", \"function logs\", \"Neon Functions\", \"Neon Compute\", \"DDoS protection\", \"rate limiting\", and \"production hardening\". Don't use for live UIs over database rows; use neon-realtime.",
       "provider": "neondatabase",
       "category": "integrations",
       "license": null,
       "compatibility": null,
-      "last_updated_at": "2026-12-10T22:48:56Z",
+      "last_updated_at": "2026-12-17T00:23:31Z",
       "metadata": {
         "parent": "neon",
         "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-functions"
@@ -2138,7 +2177,7 @@
         "repo": "https://github.com/neondatabase/agent-skills",
         "path": "skills/neon-functions",
         "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-functions/SKILL.md",
-        "commit_sha": "7217773818d557fbff9d20f5fbcef2acf789a6e8"
+        "commit_sha": "fdfb165d94f335650a9624e8d914b1d8f46bebd5"
       },
       "has_scripts": false,
       "has_references": true,
@@ -2154,12 +2193,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 5,
+      "days_since_update": 0,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 125
+      "github_stars": 126
     },
     {
       "id": "stripe/stripe-bfcm-dashboard",
@@ -2175,7 +2214,7 @@
         "repo": "https://github.com/stripe/ai",
         "path": "skills/stripe-bfcm-dashboard",
         "skill_md_url": "https://raw.githubusercontent.com/stripe/ai/main/skills/stripe-bfcm-dashboard/SKILL.md",
-        "commit_sha": "43ac9d1a33de484379ccd7fd9700fc38060667b4"
+        "commit_sha": "3154ef8f493aabeb51b0a056ae5b4e27fa119eff"
       },
       "has_scripts": false,
       "has_references": true,
@@ -2191,12 +2230,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 20,
+      "days_since_update": 22,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": true,
-      "github_stars": 2136
+      "github_stars": 2138
     },
     {
       "id": "stripe/stripe-projects",
@@ -2206,13 +2245,13 @@
       "category": "ml-ai",
       "license": null,
       "compatibility": null,
-      "last_updated_at": "2026-12-10T18:17:35Z",
+      "last_updated_at": "2026-12-16T21:11:10Z",
       "metadata": {},
       "source": {
         "repo": "https://github.com/stripe/ai",
         "path": "skills/stripe-projects",
         "skill_md_url": "https://raw.githubusercontent.com/stripe/ai/main/skills/stripe-projects/SKILL.md",
-        "commit_sha": "43ac9d1a33de484379ccd7fd9700fc38060667b4"
+        "commit_sha": "3154ef8f493aabeb51b0a056ae5b4e27fa119eff"
       },
       "has_scripts": false,
       "has_references": true,
@@ -2231,50 +2270,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 5,
+      "days_since_update": 0,
       "maintenance_status": "active",
       "quality_score": 80,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 2136
-    },
-    {
-      "id": "expo/eas-observe",
-      "name": "eas-observe",
-      "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, `Observe.logEvent` events, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crashes, source map and iOS dSYM upload for symbolication, network traces, and config such as sampleRate, errorSampleRate and networkTraces), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:traces`, `observe:trace`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the results (cold/warm launch, TTR, TTI, navigation TTR, update download, and the TTI frameRate/device/network params for slow startups), or shipping an Observe integration inside a third-party package.",
-      "provider": "expo",
-      "category": "creative",
-      "license": "MIT",
-      "compatibility": null,
-      "last_updated_at": "2026-11-26T22:18:48Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/expo/skills",
-        "path": "plugins/expo/skills/eas-observe",
-        "skill_md_url": "https://raw.githubusercontent.com/expo/skills/main/plugins/expo/skills/eas-observe/SKILL.md",
-        "commit_sha": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "mcp",
-        "cli",
-        "art",
-        "eas",
-        "observe"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 15,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 4401
+      "github_stars": 2138
     },
     {
       "id": "trailofbits/chrome-mcp-troubleshooting",

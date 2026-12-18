@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-17T12:47:55.452514+00:00",
+  "last_run": "2026-12-18T12:25:54.188164+00:00",
   "provider_commits": {
     "anthropics": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
-    "github": "66ba5f9707b703ba5e699f5361e29ec86040b580",
+    "github": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172",
     "vercel": "18e8440f8e9eebe072fe1617bf19af957e942a97",
-    "huggingface": "9f90ad98fa0fdf1a5086af084146cc79bffc9220",
+    "huggingface": "a36995947892afcd42e27f168c9d9962f54ff273",
     "skillcreatorai": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
     "obra-superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "tapestry": "80e1dc56df74d1cb849ad649c7ead9756e7929bb",
@@ -26,17 +26,17 @@
     "family-history-skill": "7334d3d400740fda3de1c54c90e186307f8f1176",
     "notebooklm-skill": "c80722d3f27d65e06b6579add201bf69b99101d0",
     "aiqualitylab": "0321527eebbb39ed4ae7673c2917c6032cf2a050",
-    "stripe": "3154ef8f493aabeb51b0a056ae5b4e27fa119eff",
-    "cloudflare": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96",
+    "stripe": "c7a0580169add3913fded64b9aeb6c43e87ca794",
+    "cloudflare": "632f781b4a1f889050af7dbf70e83375135ba1ad",
     "trailofbits": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
-    "expo": "c97d6a84c8aac50ce6ba7a61749bccdacfdbfe60",
+    "expo": "759923e0f388dbdab41d014a47fbf87a74bf6621",
     "getsentry": "c6bfe453920f579a497019f3b03e8adbf182c32d",
     "supabase": "c9be0e931b7930f7d02126d04774d904c381e7d7",
     "google-labs-stitch": "10b1e077b1f59054af29a3bce87988741f4784e3",
     "better-auth": "20c9e88a5c007461a703f1c213572b073196113e",
     "tinybird": "19a3ec18b2270fb82cc3489eabf122da0706e6a0",
-    "neondatabase": "fdfb165d94f335650a9624e8d914b1d8f46bebd5",
-    "fal-ai": "e3419a0ee8942cdd178dcb3aebee9b24e5f34a3f",
+    "neondatabase": "3d0a32483da3565d03749e7c62d2adfcaa8925ae",
+    "fal-ai": "d002845b98ab6c19757cab9d73f5865407baa940",
     "remotion": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
     "nginity": "40b19f35dbeb989f87fae219f700cbc7af635a61",
     "obsidian-plugin": "1cd4466f9a88d89457a72f136eb77a217bc758f1",
@@ -51,6 +51,6 @@
     "unslop": "1528b4384b98dd126e54b8a897cda8cdbced2c63",
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43"
   },
-  "skills_count": 1450,
-  "version": "2026.12.17"
+  "skills_count": 1451,
+  "version": "2026.12.18"
 }

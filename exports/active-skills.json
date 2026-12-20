@@ -1,8 +1,8 @@
 {
   "name": "Active Skills",
   "description": "Recently maintained skills from Agent Skills Directory (updated within 6 months)",
-  "version": "2026.12.19",
-  "generated_at": "2026-12-19T11:48:28.976393+00:00",
+  "version": "2026.12.20",
+  "generated_at": "2026-12-20T11:52:53.035206+00:00",
   "source": "https://github.com/dmgrok/agent-plugins",
   "catalog_url": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/catalog.json",
   "website": "https://dmgrok.github.io/agent-plugins/",

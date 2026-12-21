@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-20T11:52:53.250212+00:00",
+  "last_run": "2026-12-21T14:49:01.078828+00:00",
   "provider_commits": {
     "anthropics": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
-    "github": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+    "github": "ff621dadd3b03a0494ee6cc1ed6a51972288839f",
     "vercel": "18e8440f8e9eebe072fe1617bf19af957e942a97",
     "huggingface": "a36995947892afcd42e27f168c9d9962f54ff273",
     "skillcreatorai": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
@@ -43,7 +43,7 @@
     "stream-coding": "42a7cb5ceec5611040d6f2764ee7943e4984345d",
     "ipsw-skill": "360889c17184d2ad7bd2a70d6bf05f524f333d38",
     "visionos-agents": "c359c3a99ffe9ad9a46f1de2d4fbb7f16d4db2dc",
-    "sematext": "e26a7dc093db93516e02e987cb40c6ca790ebbc5",
+    "sematext": "d6c03a5dcbf1e313af90960832a9f1918080f120",
     "accint": "03ed61f278b37f9a9e4c5b23932626989da4fd67",
     "bilig": "49db26b4bcaabf80484e305573b17098d163babd",
     "shotglass": "2a75999bd1d754255ef733ceec75296c1c974c76",
@@ -51,6 +51,6 @@
     "unslop": "1528b4384b98dd126e54b8a897cda8cdbced2c63",
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43"
   },
-  "skills_count": 1451,
-  "version": "2026.12.20"
+  "skills_count": 1452,
+  "version": "2026.12.21"
 }

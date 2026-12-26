@@ -41,3 +41,6 @@ jobs:
 
       - name: Run tests
         run: python -m pytest -q
+
+      - name: Validate Claude Code marketplace
+        run: npm exec --yes --package=@anthropic-ai/claude-code@2.1.358 -- claude plugin validate .

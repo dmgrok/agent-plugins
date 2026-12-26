@@ -1,0 +1,28 @@
+name: Close inactive source submissions
+
+on:
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  stale-submissions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          only-issue-labels: new-source
+          days-before-issue-stale: 30
+          days-before-issue-close: 14
+          days-before-pr-stale: -1
+          days-before-pr-close: -1
+          stale-issue-message: >-
+            This source submission has had no activity for 30 days. Please comment
+            with an update to keep it open; otherwise it will close in 14 days.
+          close-issue-message: >-
+            This submission was closed after 14 more days without activity.
+            Comment with an update to ask a maintainer to reopen it, or submit
+            a new source issue linking back to this one.

@@ -574,7 +574,19 @@ def calculate_quality_score(
     return min(score, 100)  # Cap at 100
 
 
-def calculate_maintenance_status(last_updated_at: Optional[str]) -> tuple[Optional[int], Optional[str]]:
+def maintenance_status_for_age(days_since: int, provider: str) -> str:
+    if days_since < 30:
+        return "active"
+    if days_since < 180:
+        return "maintained"
+    if days_since < 365 or provider == "anthropics":
+        return "stale"
+    return "abandoned"
+
+
+def calculate_maintenance_status(
+    last_updated_at: Optional[str], provider: str = ""
+) -> tuple[Optional[int], Optional[str]]:
     """
     Calculate maintenance KPIs based on last update date.
     
@@ -584,8 +596,8 @@ def calculate_maintenance_status(last_updated_at: Optional[str]) -> tuple[Option
     Status definitions:
         - active: Updated within 30 days
         - maintained: Updated within 6 months
-        - stale: Updated within 1 year
-        - abandoned: No update in over 1 year
+        - stale: Updated within 1 year, or an older Anthropic skill
+        - abandoned: No update in over 1 year for other providers
     """
     if not last_updated_at:
         return None, None
@@ -595,18 +607,37 @@ def calculate_maintenance_status(last_updated_at: Optional[str]) -> tuple[Option
         now = datetime.now(timezone.utc)
         days_since = (now - last_update).days
         
-        if days_since < 30:
-            status = "active"
-        elif days_since < 180:  # 6 months
-            status = "maintained"
-        elif days_since < 365:  # 1 year
-            status = "stale"
-        else:
-            status = "abandoned"
-        
-        return days_since, status
-    except (ValueError, AttributeError):
+        return days_since, maintenance_status_for_age(days_since, provider)
+    except (ValueError, AttributeError, TypeError):
         return None, None
+
+
+def summarize_maintenance(skills: list[dict]) -> dict:
+    counts = dict.fromkeys(("active", "maintained", "stale", "abandoned", "unknown"), 0)
+    for skill in skills:
+        status = skill.get("maintenance_status")
+        counts[status if status in counts else "unknown"] += 1
+    dated = len(skills) - counts["unknown"]
+    return {
+        **counts,
+        "active_percentage": round(100 * counts["active"] / dated, 1) if dated else 0,
+        "maintained_percentage": round(100 * (counts["active"] + counts["maintained"]) / dated, 1) if dated else 0,
+    }
+
+
+def refresh_catalog_maintenance(catalog: dict) -> None:
+    skills = catalog["skills"]
+    for skill in skills:
+        days = skill.get("days_since_update")
+        if days is None:
+            continue
+        status = maintenance_status_for_age(days, skill["provider"])
+        if skill.get("maintenance_status") != status:
+            skill["maintenance_status"] = status
+            skill["quality_score"] = calculate_quality_score(
+                status, skill["has_scripts"], skill["has_references"], skill["has_assets"], skill["provider"]
+            )
+    catalog["maintenance_summary"] = summarize_maintenance(skills)
 
 
 def compute_content_hash(text: str) -> str:
@@ -1040,7 +1071,7 @@ def fetch_provider_skills(provider_id: str, config: dict) -> list:
             last_updated_at = fetch_last_updated_at(owner_repo[0], owner_repo[1], sf["path"])
         
         # Calculate maintenance KPIs
-        days_since_update, maintenance_status = calculate_maintenance_status(last_updated_at)
+        days_since_update, maintenance_status = calculate_maintenance_status(last_updated_at, provider_id)
         
         # Calculate quality score
         quality_score = calculate_quality_score(
@@ -1182,29 +1213,11 @@ def build_catalog() -> dict:
     # Get unique categories
     categories = sorted(set(s.category for s in all_skills))
     
-    # Calculate maintenance statistics (count all skills, including those with None status)
-    maintenance_stats = {
-        "active": len([s for s in all_skills if s.maintenance_status == "active"]),
-        "maintained": len([s for s in all_skills if s.maintenance_status == "maintained"]),
-        "stale": len([s for s in all_skills if s.maintenance_status == "stale"]),
-        "abandoned": len([s for s in all_skills if s.maintenance_status == "abandoned"]),
-        "unknown": len([s for s in all_skills if s.maintenance_status is None])
-    }
-    
     # Skill type summary
     skill_type_stats = {
         "full": len([s for s in all_skills if s.skill_type == "full"]),
         "integration": len([s for s in all_skills if s.skill_type == "integration"]),
     }
-    
-    # Calculate percentages
-    total_with_dates = len(all_skills) - maintenance_stats["unknown"]
-    if total_with_dates > 0:
-        maintenance_stats["active_percentage"] = round((maintenance_stats["active"] / total_with_dates) * 100, 1)
-        maintenance_stats["maintained_percentage"] = round(((maintenance_stats["active"] + maintenance_stats["maintained"]) / total_with_dates) * 100, 1)
-    else:
-        maintenance_stats["active_percentage"] = 0
-        maintenance_stats["maintained_percentage"] = 0
     
     # Build catalog
     now = datetime.now(timezone.utc)
@@ -1221,7 +1234,6 @@ def build_catalog() -> dict:
             "mirrors": len([r for r in duplicate_metadata if r["status"] == "mirror"]),
             "probable_duplicates": len([r for r in duplicate_metadata if r["status"] == "probable_duplicate"])
         },
-        "maintenance_summary": maintenance_stats,
         "skill_type_summary": skill_type_stats
     }
     
@@ -1469,166 +1481,209 @@ def generate_ecosystem_exports(catalog: dict, output_dir: Path) -> None:
     print(f"✓ Exports index: {exports_dir / 'index.json'}")
 
 
-def update_readme(catalog: dict, output_dir: Path) -> None:
-    """
-    Auto-generate a full skills listing table in README.md.
+def generate_marketplace(catalog: dict, output_dir: Path) -> None:
+    """Generate the Claude Code marketplace from the existing skill sources."""
+    plugins = {}
+    used_names = set()
+    for skill in sorted(catalog["skills"], key=lambda s: (s["id"], s["source"]["skill_md_url"])):
+        source = skill["source"]
+        repo_url = urlsplit(source["repo"])
+        repo = repo_url.path.strip("/")
+        path = source["path"]
+        if (
+            repo_url.scheme != "https" or repo_url.netloc.lower() != "github.com"
+            or not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", repo)
+            or repo.split("/")[1] in (".", "..")
+            or (path and any(part in ("", ".", "..") for part in path.split("/")))
+            or "\\" in path
+        ):
+            raise ValueError(f"Invalid marketplace source for {skill['id']}")
 
-    The table is inserted (and replaced on subsequent runs) between the markers:
-        <!-- AUTO-GENERATED SKILLS TABLE START -->
-        <!-- AUTO-GENERATED SKILLS TABLE END -->
-    
-    Columns: Skill (linked), Provider, Compatibility, Checks (5 icons), Features (S/R/A), Quality, Status
-    """
+        key = (repo.lower(), path)
+        if key in plugins:
+            continue
+
+        base_name = re.sub(r"[^a-z0-9]+", "-", skill["id"].lower()).strip("-")
+        base_name = re.sub(r"\b(?:claude|anthropics?|cc-plugin)\b", "agent", base_name)
+        name = base_name
+        suffix = 2
+        while name in used_names:
+            name = f"{base_name}-{suffix}"
+            suffix += 1
+        if not name:
+            raise ValueError(f"Invalid marketplace name for {skill['id']}")
+        used_names.add(name)
+
+        if path:
+            plugin_source = {"source": "git-subdir", "url": f"https://github.com/{repo}.git", "path": path}
+        else:
+            plugin_source = {"source": "github", "repo": repo}
+
+        raw_prefix = f"https://raw.githubusercontent.com/{repo}/"
+        raw_suffix = f"/{path}/SKILL.md" if path else "/SKILL.md"
+        raw_url = source["skill_md_url"]
+        if raw_url.startswith(raw_prefix) and raw_url.endswith(raw_suffix):
+            plugin_source["ref"] = raw_url[len(raw_prefix):-len(raw_suffix)]
+
+        plugins[key] = {
+            "name": name,
+            "description": skill.get("description") or skill["name"],
+            "source": plugin_source,
+            "skills": ["./"],
+            "category": skill["category"],
+            "tags": skill.get("tags") or [],
+        }
+
+    marketplace = {
+        "name": "agent-plugins",
+        "owner": {"name": "dmgrok", "url": "https://github.com/dmgrok/agent-plugins"},
+        "metadata": {"description": "Installable agent skills from the Agent Plugins catalog.", "version": catalog["version"]},
+        "plugins": list(plugins.values()),
+    }
+    marketplace_dir = output_dir / ".claude-plugin"
+    marketplace_dir.mkdir(exist_ok=True)
+    (marketplace_dir / "marketplace.json").write_text(
+        json.dumps(marketplace, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+
+
+def update_readme(catalog: dict, output_dir: Path) -> None:
+    """Replace the generated README section with a catalog snapshot."""
     readme_path = output_dir / "README.md"
     if not readme_path.exists():
         print("⚠️  README.md not found, skipping update")
         return
 
-    skills = catalog["skills"]
-    providers = catalog["providers"]
-    total = catalog["total_skills"]
-    version = catalog["version"]
-
-    # --- Compatibility inference (mirrors docs/app.js getAgentCompatibility) ---
-    claude_providers = {
-        "anthropics", "claude-marketplace-engineering", "claude-marketplace-visual",
-        "claude-marketplace-code", "claude-marketplace-productivity"
-    }
-
-    def get_compat(skill: dict) -> str:
-        provider = skill.get("provider", "")
-        tags = [t.lower() for t in (skill.get("tags") or [])]
-        has_claude  = "claude" in tags or "claude-code" in tags
-        has_copilot = "copilot" in tags or "github-copilot" in tags
-        if has_claude and not has_copilot:
-            return "Claude"
-        if has_copilot and not has_claude:
-            return "Copilot"
-        if provider in claude_providers:
-            return "Claude+Universal"
-        if provider == "github":
-            return "Copilot+Universal"
-        return "Universal"
-
-    # --- Check icons (same logic as renderSkillsList in app.js) ---
-    def check_icon(passed: bool) -> str:
-        return "✅" if passed else "⬜"
-
-    # --- Maintenance status emoji ---
-    status_emoji = {
-        "active":      "🟢 active",
-        "maintained":  "🟡 maintained",
-        "stale":       "🟠 stale",
-        "abandoned":   "🔴 abandoned",
-    }
-
-    # --- Sort: by quality_score desc, then name ---
-    sorted_skills = sorted(
-        skills,
-        key=lambda s: (-(s.get("quality_score") or 0), s.get("name", "").lower())
-    )
-
-    # Build table rows
-    rows = []
-    for skill in sorted_skills:
-        sid        = skill.get("id", "")
-        name       = skill.get("name", sid)
-        provider   = skill.get("provider", "")
-        q          = skill.get("quality_score") or 0
-        maint      = skill.get("maintenance_status") or "unknown"
-        skill_type = skill.get("skill_type", "full")
-        dup_status = skill.get("duplicate_status")
-        is_dup     = dup_status in ("mirror", "probable_duplicate")
-        dup_of     = skill.get("duplicate_of", "")
-        dup_sim    = skill.get("duplicate_similarity")
-        h_scripts  = skill.get("has_scripts", False)
-        h_refs     = skill.get("has_references", False)
-        h_assets   = skill.get("has_assets", False)
-
-        # Source URL for linking
-        skill_md_url = (skill.get("source") or {}).get("skill_md_url", "")
-        skill_link = f"[{name}]({skill_md_url})" if skill_md_url else name
-
-        compat = get_compat(skill)
-
-        # Validation check proxies
-        secrets_pass   = q >= 50
-        inject_pass    = q >= 40
-        content_pass   = q >= 30
-        dup_pass       = not is_dup
-        full_pass      = skill_type == "full"
-
-        feat_s = "✅" if h_scripts   else "⬜"
-        feat_r = "✅" if h_refs      else "⬜"
-        feat_a = "✅" if h_assets    else "⬜"
-
-        status_str = status_emoji.get(maint, f"⚪ {maint}")
-
-        # Duplicate column info
-        if dup_status == "mirror":
-            dup_info = f"🔄 → {dup_of}" if dup_of else "🔄 mirror"
-        elif dup_status == "probable_duplicate":
-            sim_pct = f"{int(dup_sim * 100)}%" if dup_sim else "?"
-            dup_info = f"⚠️ ~{sim_pct} → {dup_of}" if dup_of else f"⚠️ ~{sim_pct}"
-        else:
-            dup_info = ""
-
-        rows.append(
-            f"| {skill_link} | {provider} | {compat} "
-            f"| {check_icon(secrets_pass)} "
-            f"| {check_icon(inject_pass)} "
-            f"| {check_icon(content_pass)} "
-            f"| {check_icon(dup_pass)} "
-            f"| {check_icon(full_pass)} "
-            f"| {feat_s} | {feat_r} | {feat_a} "
-            f"| {q}/100 | {status_str} | {dup_info} |"
-        )
-
-    header_lines = [
-        f"<!-- AUTO-GENERATED SKILLS TABLE START -->",
-        f"## 📋 All Skills — {total} skills across {len(providers)} providers · v{version}",
-        f"",
-        f"> Auto-generated daily · [Browse interactively →](https://dmgrok.github.io/agent-plugins/)  ",
-        f"> Legend: 🔒 Secrets scan · 🛡️ Injection check · 📝 Content · 🔄 No duplicate · ✅ Full skill · S=Scripts · R=References · A=Assets",
-        f"",
-        f"| Skill | Provider | Compat | 🔒 | 🛡️ | 📝 | 🔄 | ✅ | S | R | A | Quality | Status | Dup |",
-        f"|-------|----------|--------|----|----|----|----|---|---|---|---|---------|--------|-----|" ,
-    ]
-    footer_lines = [
-        f"",
-        f"<!-- AUTO-GENERATED SKILLS TABLE END -->",
-    ]
-
-    new_section = "\n".join(header_lines + rows + footer_lines)
-
-    # Replace existing section between markers
-    readme_text = readme_path.read_text(encoding="utf-8")
     start_marker = "<!-- AUTO-GENERATED SKILLS TABLE START -->"
-    end_marker   = "<!-- AUTO-GENERATED SKILLS TABLE END -->"
-
+    end_marker = "<!-- AUTO-GENERATED SKILLS TABLE END -->"
+    readme_text = readme_path.read_text(encoding="utf-8")
     start_idx = readme_text.find(start_marker)
-    end_idx   = readme_text.find(end_marker)
-
-    if start_idx == -1 or end_idx == -1:
+    end_idx = readme_text.find(end_marker)
+    if start_idx == -1 or end_idx < start_idx:
         print("⚠️  README.md missing AUTO-GENERATED markers, skipping skills table update")
         return
 
-    # Replace the entire block including both markers
+    skills = catalog["skills"]
+    maintenance = summarize_maintenance(skills)
+    ranked = sorted(skills, key=lambda s: (-(s.get("quality_score") or 0), s["name"].lower(), s["id"]))
+    featured = [s for s in ranked if s.get("duplicate_status") not in ("mirror", "probable_duplicate")][:30]
+    provider_count = len(catalog["providers"])
+    lines = [
+        start_marker,
+        f"**{len(skills)} skills across {provider_count} providers · v{catalog['version']}**",
+        "",
+        "[Browse the full catalog →](https://dmgrok.github.io/agent-plugins/)",
+        "",
+        "**Maintenance:** " + " · ".join(
+            f"{maintenance[status]} {status}" for status in ("active", "maintained", "stale", "abandoned", "unknown")
+        ),
+        "",
+    ]
+    if featured:
+        lines.extend([
+            f"### Featured skills (top {len(featured)} by quality score)",
+            "",
+            "| Skill | Provider | Quality | Maintenance |",
+            "|-------|----------|---------|-------------|",
+        ])
+        for skill in featured:
+            name = skill["name"].replace("|", "&#124;")
+            url = (skill.get("source") or {}).get("skill_md_url")
+            link = f"[{name}]({url})" if url else name
+            status = skill.get("maintenance_status") or "unknown"
+            lines.append(f"| {link} | {skill['provider']} | {skill.get('quality_score') or 0}/100 | {status} |")
+    else:
+        lines.append("No skills to feature yet.")
+    lines.extend(["", end_marker])
+
+    new_section = "\n".join(lines)
     new_text = readme_text[:start_idx] + new_section + readme_text[end_idx + len(end_marker):]
     readme_path.write_text(new_text, encoding="utf-8")
-    print(f"✓ README.md skills table updated ({total} skills)")
+    print(f"✓ README.md skills summary updated ({len(skills)} skills)")
+
+
+def write_catalog_outputs(catalog: dict, output_dir: Path) -> None:
+    refresh_catalog_maintenance(catalog)
+    catalog_json = output_dir / "catalog.json"
+    catalog_min_json = output_dir / "catalog.min.json"
+
+    # Write pretty JSON
+    with open(catalog_json, "w") as f:
+        json.dump(catalog, f, indent=2, cls=CatalogEncoder)
+    print(f"\n✓ Written: {catalog_json}")
+
+    # Write minified JSON (stripped of verbose fields for lightweight consumption)
+    min_catalog = {
+        "version": catalog["version"],
+        "generated_at": catalog["generated_at"],
+        "total_skills": catalog["total_skills"],
+        "categories": catalog["categories"],
+        "providers": {
+            pid: {"name": p["name"], "skills_count": p["skills_count"], "stars": p.get("stars", 0)}
+            for pid, p in catalog["providers"].items()
+        },
+        "skills": [],
+    }
+    for skill in catalog["skills"]:
+        min_skill = {
+            "id": skill["id"],
+            "name": skill["name"],
+            "description": skill["description"],
+            "provider": skill["provider"],
+            "category": skill["category"],
+            "tags": skill.get("tags", []),
+            "quality_score": skill.get("quality_score"),
+            "maintenance_status": skill.get("maintenance_status"),
+            "days_since_update": skill.get("days_since_update"),
+            "skill_type": skill.get("skill_type", "full"),
+            "requires_mcp": skill.get("requires_mcp", False),
+            "github_stars": skill.get("github_stars"),
+            "has_scripts": skill.get("has_scripts", False),
+            "has_references": skill.get("has_references", False),
+            "has_assets": skill.get("has_assets", False),
+            "source": {
+                "repo": skill["source"]["repo"],
+                "skill_md_url": skill["source"]["skill_md_url"],
+            },
+        }
+        min_catalog["skills"].append(min_skill)
+    with open(catalog_min_json, "w") as f:
+        json.dump(min_catalog, f, separators=(",", ":"), cls=CatalogEncoder)
+    print(f"✓ Written: {catalog_min_json}")
+
+    # Generate ecosystem-specific exports
+    generate_ecosystem_exports(catalog, output_dir)
+    generate_marketplace(catalog, output_dir)
+
+    # Update README.md with the catalog summary
+    update_readme(catalog, output_dir)
 
 
 def main():
     global PROVIDERS  # Declare at top for potential modification in incremental mode
     
     parser = argparse.ArgumentParser(description="Aggregate skills from multiple providers")
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "--incremental",
         action="store_true",
         help="Only fetch from providers with changes since last run (saves API requests)"
     )
+    mode.add_argument(
+        "--marketplace-only", action="store_true", help="Generate the marketplace from catalog.json without fetching"
+    )
+    mode.add_argument(
+        "--refresh-outputs", action="store_true", help="Rebuild catalog outputs from the local catalog.json without fetching"
+    )
     args = parser.parse_args()
+    output_dir = Path(__file__).resolve().parents[1]
+    if args.marketplace_only or args.refresh_outputs:
+        catalog = json.loads((output_dir / "catalog.json").read_text(encoding="utf-8"))
+        if args.marketplace_only:
+            generate_marketplace(catalog, output_dir)
+        else:
+            write_catalog_outputs(catalog, output_dir)
+        return
     
     print("=" * 50)
     print("Agent Skills Directory Aggregator")
@@ -1650,7 +1705,6 @@ def main():
         print("\nChecking providers for changes...")
         
         # Load previous catalog to merge unchanged provider skills
-        output_dir = Path(__file__).parent.parent
         catalog_json = output_dir / "catalog.json"
         if catalog_json.exists():
             with open(catalog_json, 'r') as f:
@@ -1728,60 +1782,7 @@ def main():
             if current_commit:
                 provider_commits[provider_id] = current_commit
     
-    # Output paths
-    output_dir = Path(__file__).parent.parent
-    catalog_json = output_dir / "catalog.json"
-    catalog_min_json = output_dir / "catalog.min.json"
-    
-    # Write pretty JSON
-    with open(catalog_json, "w") as f:
-        json.dump(catalog, f, indent=2, cls=CatalogEncoder)
-    print(f"\n✓ Written: {catalog_json}")
-    
-    # Write minified JSON (stripped of verbose fields for lightweight consumption)
-    min_catalog = {
-        "version": catalog["version"],
-        "generated_at": catalog["generated_at"],
-        "total_skills": catalog["total_skills"],
-        "categories": catalog["categories"],
-        "providers": {
-            pid: {"name": p["name"], "skills_count": p["skills_count"], "stars": p.get("stars", 0)}
-            for pid, p in catalog["providers"].items()
-        },
-        "skills": [],
-    }
-    for skill in catalog["skills"]:
-        min_skill = {
-            "id": skill["id"],
-            "name": skill["name"],
-            "description": skill["description"],
-            "provider": skill["provider"],
-            "category": skill["category"],
-            "tags": skill.get("tags", []),
-            "quality_score": skill.get("quality_score"),
-            "maintenance_status": skill.get("maintenance_status"),
-            "days_since_update": skill.get("days_since_update"),
-            "skill_type": skill.get("skill_type", "full"),
-            "requires_mcp": skill.get("requires_mcp", False),
-            "github_stars": skill.get("github_stars"),
-            "has_scripts": skill.get("has_scripts", False),
-            "has_references": skill.get("has_references", False),
-            "has_assets": skill.get("has_assets", False),
-            "source": {
-                "repo": skill["source"]["repo"],
-                "skill_md_url": skill["source"]["skill_md_url"],
-            },
-        }
-        min_catalog["skills"].append(min_skill)
-    with open(catalog_min_json, "w") as f:
-        json.dump(min_catalog, f, separators=(",", ":"), cls=CatalogEncoder)
-    print(f"✓ Written: {catalog_min_json}")
-    
-    # Generate ecosystem-specific exports
-    generate_ecosystem_exports(catalog, output_dir)
-
-    # Update README.md with auto-generated skills table
-    update_readme(catalog, output_dir)
+    write_catalog_outputs(catalog, output_dir)
     
     # Save state for next incremental run
     save_state(catalog, provider_commits)
@@ -1799,7 +1800,7 @@ def main():
         print(f"\nMaintenance Status:")
         print(f"  🟢 Active (<30 days): {maint.get('active', 0)} ({maint.get('active_percentage', 0)}%)")
         print(f"  🟡 Maintained (<6 mo): {maint.get('maintained', 0)}")
-        print(f"  🟠 Stale (<1 year): {maint.get('stale', 0)}")
+        print(f"  🟠 Stale (<1 year or older Anthropic skills): {maint.get('stale', 0)}")
         print(f"  🔴 Abandoned (>1 year): {maint.get('abandoned', 0)}")
         print(f"  Overall: {maint.get('maintained_percentage', 0)}% actively maintained")
     

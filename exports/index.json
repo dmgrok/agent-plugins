@@ -6,12 +6,12 @@
   "exports": {
     "claude-skills.json": {
       "description": "Skills for Claude Code",
-      "total": 1202,
+      "total": 1205,
       "cdn": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/exports/claude-skills.json"
     },
     "copilot-skills.json": {
       "description": "Skills for GitHub Copilot",
-      "total": 1202,
+      "total": 1205,
       "cdn": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/exports/copilot-skills.json"
     },
     "mcp-compatible.json": {

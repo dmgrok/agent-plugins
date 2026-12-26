@@ -69,11 +69,6 @@ jobs:
     if: startsWith(github.ref, 'refs/tags/v')
     
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-        with:
-          ref: main  # Checkout main branch, not the tag
-
       - name: Download all artifacts
         uses: actions/download-artifact@v4
         with:
@@ -90,74 +85,3 @@ jobs:
           tag_name: ${{ github.ref_name }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Update Homebrew Formula SHA256
-        run: |
-          # Calculate SHA256 for each binary
-          ARM64_SHA=$(sha256sum binaries/skillsdir-macos-arm64/skillsdir-macos-arm64 | cut -d' ' -f1)
-          LINUX_SHA=$(sha256sum binaries/skillsdir-linux-x64/skillsdir-linux-x64 | cut -d' ' -f1)
-          
-          # Extract version from tag
-          VERSION=${GITHUB_REF#refs/tags/v}
-          
-          # Create updated formula
-          # Note: Intel Macs use ARM binary via Rosetta 2 (macOS-13 runners retired)
-          cat > homebrew-tap/Formula/skillsdir.rb << EOF
-          # Homebrew formula for Agent Skills CLI
-          class Skillsdir < Formula
-            desc "The package manager for AI agent skills"
-            homepage "https://github.com/dmgrok/agent-plugins"
-            version "$VERSION"
-            license "MIT"
-
-            on_macos do
-              # ARM64 binary works on both ARM and Intel (via Rosetta 2)
-              url "https://github.com/dmgrok/agent-plugins/releases/download/v$VERSION/skillsdir-macos-arm64"
-              sha256 "$ARM64_SHA"
-            end
-
-            on_linux do
-              url "https://github.com/dmgrok/agent-plugins/releases/download/v$VERSION/skillsdir-linux-x64"
-              sha256 "$LINUX_SHA"
-            end
-
-            def install
-              if OS.mac?
-                bin.install "skillsdir-macos-arm64" => "skillsdir"
-              else
-                bin.install "skillsdir-linux-x64" => "skillsdir"
-              end
-            end
-
-            test do
-              assert_match "skillsdir", shell_output("#{bin}/skillsdir --version")
-            end
-          end
-          EOF
-          
-          echo "Updated Formula/skillsdir.rb with version $VERSION"
-          cat homebrew-tap/Formula/skillsdir.rb
-
-      - name: Commit Formula Update to Main Repo
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: update Homebrew formula for ${{ github.ref_name }}"
-          file_pattern: homebrew-tap/Formula/skillsdir.rb
-
-      - name: Push Formula to Tap Repository
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          # Clone the tap repository
-          git clone https://x-access-token:${GITHUB_TOKEN}@github.com/dmgrok/homebrew-tap.git tap-repo
-          
-          # Copy the updated formula
-          cp homebrew-tap/Formula/skillsdir.rb tap-repo/Formula/skillsdir.rb
-          
-          # Commit and push
-          cd tap-repo
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Formula/skills.rb
-          git commit -m "chore: update formula for ${{ github.ref_name }}" || echo "No changes to commit"
-          git push origin main

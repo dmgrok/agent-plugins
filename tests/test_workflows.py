@@ -91,6 +91,20 @@ def test_tests_workflow_runs_pytest_with_read_only_token():
     assert "pytest" in runs
 
 
+def test_stale_workflow_only_closes_inactive_source_submissions():
+    workflow = load(WORKFLOWS / "stale-issues.yml")
+    assert set(workflow["on"]) == {"schedule", "workflow_dispatch"}
+    assert workflow["permissions"] == {"issues": "write"}
+    (step,) = workflow["jobs"]["stale-submissions"]["steps"]
+    assert step["uses"] == "actions/stale@v9"
+    settings = step["with"]
+    assert settings["only-issue-labels"] == "new-source"
+    assert settings["days-before-issue-stale"] == 30
+    assert settings["days-before-issue-close"] == 14
+    assert settings["days-before-pr-stale"] == settings["days-before-pr-close"] == -1
+    assert "reopen" in settings["close-issue-message"]
+
+
 def test_gitleaks_scan_fails_when_leaks_are_found():
     steps = load(INTAKE)["jobs"]["validate-provider"]["steps"]
     scan = next(s for s in steps if "gitleaks detect" in s.get("run", ""))

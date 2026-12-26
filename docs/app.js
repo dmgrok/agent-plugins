@@ -16,6 +16,7 @@
     const BUNDLES_URL = BASE + 'bundles.json';
     const USE_CASES_URL = BASE + 'use_cases.json';
     const REVIEWS_URL = BASE + 'reviews.json';
+    const MARKETPLACE_URL = CDN_BASE + '.claude-plugin/marketplace.json';
 
     const PAGE_SIZE = 24;
 
@@ -46,6 +47,7 @@
     // ========== STATE ==========
     let state = {
         plugins: [],
+        marketplaceNames: new Map(),
         bundles: [],
         taxonomy: null,
         gapData: null,
@@ -86,14 +88,15 @@
         state.loading = true;
         render();
 
-        const [pluginsData, catalogData, taxonomyData, gapData, bundlesData, useCasesData, reviewsData] = await Promise.all([
+        const [pluginsData, catalogData, taxonomyData, gapData, bundlesData, useCasesData, reviewsData, marketplaceData] = await Promise.all([
             loadJSON(PLUGINS_URL),
             loadJSON(CATALOG_URL),
             loadJSON(TAXONOMY_URL),
             loadJSON(GAP_URL),
             loadJSON(BUNDLES_URL),
             loadJSON(USE_CASES_URL),
-            loadJSON(REVIEWS_URL)
+            loadJSON(REVIEWS_URL),
+            isLocal ? loadJSON('../.claude-plugin/marketplace.json', MARKETPLACE_URL) : loadJSON(MARKETPLACE_URL)
         ]);
 
         // Use plugins.json if available, otherwise fall back to catalog.json
@@ -110,6 +113,9 @@
         state.bundles = bundlesData ? bundlesData.bundles || [] : [];
         state.useCases = useCasesData ? useCasesData.use_cases || [] : [];
         state.reviews = reviewsData ? reviewsData.reviews || {} : {};
+        state.marketplaceNames = new Map((marketplaceData?.plugins || []).map(({ name, source }) => [
+            sourceKey(source.repo || source.url, source.path), name
+        ]));
 
         // Derive compatibility for plugins based on provider and skill type
         state.plugins = state.plugins.map(p => {
@@ -719,11 +725,16 @@
         }
     }
 
-    const MARKETPLACE_URL = 'https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/catalog.json';
-    const MARKETPLACE_ADD_CMD = `claude plugin marketplace add ${MARKETPLACE_URL}`;
+    const MARKETPLACE_ADD_CMD = 'claude plugin marketplace add dmgrok/agent-plugins';
+
+    function sourceKey(repo, path = '') {
+        return `${repo.replace(/^https:\/\/github\.com\//i, '').replace(/\.git$/, '').toLowerCase()}/${path}`;
+    }
 
     function getInstallCommand(plugin) {
-        return `claude plugin install ${plugin.id.split('/').pop()}`;
+        const source = plugin.source;
+        const name = source?.repo && state.marketplaceNames.get(sourceKey(source.repo, source.path));
+        return name ? `claude plugin install ${name}@agent-plugins` : '';
     }
 
     function renderModalContent(plugin) {
@@ -736,11 +747,12 @@
 
             <div class="modal-section">
                 <div class="modal-section-title">Install</div>
-                <div class="modal-install">
+                ${installCmd ? `<div class="modal-install">
                     <code class="modal-install-code">${escapeHtml(installCmd)}</code>
                     <button class="btn-copy" data-copy="${escapeHtml(installCmd)}">Copy</button>
                 </div>
-                <div class="modal-marketplace-hint">Requires marketplace: <code>${escapeHtml(MARKETPLACE_ADD_CMD)}</code></div>
+                <div class="modal-marketplace-hint">Requires marketplace: <code>${escapeHtml(MARKETPLACE_ADD_CMD)}</code></div>` :
+                    '<div class="modal-marketplace-hint">No Claude marketplace install command available. See the source for installation instructions.</div>'}
                 ${plugin.source && plugin.source.repo ? `<a class="modal-source-link" href="${escapeHtml(plugin.source.repo)}" target="_blank" rel="noopener">View source →</a>` : ''}
             </div>
 
@@ -1004,14 +1016,19 @@
     }
 
     function buildStackScript(plugins) {
-        const lines = [MARKETPLACE_ADD_CMD, ...plugins.map(p => getInstallCommand(p))];
+        const commands = plugins.map(getInstallCommand).filter(Boolean);
+        if (!commands.length) return '';
+        const lines = [MARKETPLACE_ADD_CMD, ...new Set(commands)];
+        if (commands.length < plugins.length) {
+            lines.push('# Some selected skills were not found in the Claude marketplace; see their sources for installation.');
+        }
         return lines.join('\n');
     }
 
     function exportStack() {
         const plugins = state.plugins.filter(p => state.selectedStack.has(p.id));
-        if (plugins.length === 0) return;
         const script = buildStackScript(plugins);
+        if (!script) return;
         navigator.clipboard.writeText(script).then(() => {
             const btn = document.getElementById('btn-export-stack');
             if (!btn) return;
@@ -1024,11 +1041,12 @@
         const footer = document.getElementById('stack-drawer-footer');
         if (!footer) return;
         const plugins = state.plugins.filter(p => state.selectedStack.has(p.id));
-        if (plugins.length === 0) {
-            footer.innerHTML = '';
+        const script = buildStackScript(plugins);
+        document.getElementById('btn-export-stack').disabled = !script;
+        if (!script) {
+            footer.textContent = plugins.length ? 'No selected skills were found in the Claude marketplace.' : '';
             return;
         }
-        const script = buildStackScript(plugins);
         footer.innerHTML = `
             <div class="stack-script-box">
                 <div class="stack-script-label">Install script</div>

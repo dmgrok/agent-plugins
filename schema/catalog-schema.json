@@ -158,7 +158,7 @@
         "maintenance_status": {
           "type": ["string", "null"],
           "enum": ["active", "maintained", "stale", "abandoned", null],
-          "description": "Maintenance status based on last update: active (<30d), maintained (<6mo), stale (<1yr), abandoned (>1yr)"
+          "description": "Maintenance status based on last update: active (<30d), maintained (<6mo), stale (6mo–1yr or older Anthropic skills), abandoned (at least 1yr for other providers)"
         },
         "quality_score": {
           "type": ["integer", "null"],

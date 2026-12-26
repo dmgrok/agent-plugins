@@ -409,6 +409,34 @@ PROVIDERS = {
         "raw_base": "https://raw.githubusercontent.com/theGeekist/skills/main",
         "skills_path_prefix": "skills/",
     },
+    "akii-seo-ai-search-optimizer": {
+        "name": "Akii SEO & AI Search Optimizer",
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "api_tree_url": "https://api.github.com/repos/akii-technologies-ltd/akii-seo-ai-search-optimizer/git/trees/main?recursive=1",
+        "raw_base": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main",
+        "skills_path_prefix": "skills/",
+    },
+    "justhandledlabs": {
+        "name": "JustHandled Labs",
+        "repo": "https://github.com/justhandledlabs/skills",
+        "api_tree_url": "https://api.github.com/repos/justhandledlabs/skills/git/trees/main?recursive=1",
+        "raw_base": "https://raw.githubusercontent.com/justhandledlabs/skills/main",
+        "skills_path_prefix": "skills/",
+    },
+    "famulor": {
+        "name": "Famulor",
+        "repo": "https://github.com/bekservice/Famulor-Skill",
+        "api_tree_url": "https://api.github.com/repos/bekservice/Famulor-Skill/git/trees/main?recursive=1",
+        "raw_base": "https://raw.githubusercontent.com/bekservice/Famulor-Skill/main",
+        "skills_path_prefix": "skills/",
+    },
+    "markstream": {
+        "name": "Markstream",
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "api_tree_url": "https://api.github.com/repos/Simon-He95/markstream-vue/git/trees/main?recursive=1",
+        "raw_base": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main",
+        "skills_path_prefix": ".agents/skills/",
+    },
 }
 
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")

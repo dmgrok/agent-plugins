@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T13:25:55.264574+00:00",
+  "last_run": "2026-12-26T12:44:13.148398+00:00",
   "provider_commits": {
     "anthropics": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
@@ -18,7 +18,7 @@
     "epub-skill": "7c0723087b9f6ec2352b42b73f61d224b542e059",
     "d3js-skill": "e198c87d03f1c9811acbff681886fac24baee53d",
     "ffuf-skill": "50fd4af4d8bd60cfc48fd84eda1720fbd718857d",
-    "ios-simulator-skill": "86fb9ba90a438bd2ee7ab640165bd77da396d941",
+    "ios-simulator-skill": "56b48ba2dd44d06b35b717033dfabc1aa91b1ad3",
     "move-quality-skill": "6813ac55cb3bfcaa35c349da7dd5f9eae745009d",
     "playwright-skill": "dd47a6a023e249eb1b36e9e943eab89d0900865d",
     "pypict-skill": "fbda212bca79dfa7611be12527b102c89cc8faeb",
@@ -52,5 +52,5 @@
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43"
   },
   "skills_count": 1462,
-  "version": "2026.12.25"
+  "version": "2026.12.26"
 }

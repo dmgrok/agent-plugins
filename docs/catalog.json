@@ -1,16 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/dmgrok/agent-plugins/main/schema/catalog-schema.json",
   "version": "2026.12.26",
-  "generated_at": "2026-12-26T12:44:12.970061+00:00",
-  "total_skills": 1462,
+  "generated_at": "2026-12-26T18:04:17.962506+00:00",
+  "total_skills": 1501,
   "providers": {
-    "ios-simulator-skill": {
-      "name": "iOS Simulator",
-      "repo": "https://github.com/conorluddy/ios-simulator-skill",
-      "skills_count": 1,
-      "stars": 1377,
-      "description": "XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support."
-    },
     "emblemcompany": {
       "name": "EmblemAI",
       "repo": "https://github.com/EmblemCompany/Agent-skills",
@@ -25,54 +18,47 @@
       "stars": null,
       "description": null
     },
-    "anthropics": {
-      "name": "Anthropic",
-      "repo": "https://github.com/anthropics/skills",
-      "skills_count": 19,
-      "stars": 211147,
-      "description": "Public repository for Agent Skills"
+    "akii-seo-ai-search-optimizer": {
+      "name": "Akii SEO & AI Search Optimizer",
+      "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "skills_count": 12,
+      "stars": 87,
+      "description": "Akii: SEO & AI Search Optimizer. Free MIT-licensed Claude Code plugin for SEO, AEO and GEO. Audit websites, plan content, generate schema and check links. Includes 12 skills, 5 agents and 3 commands."
     },
-    "family-history-skill": {
-      "name": "Family History Research",
-      "repo": "https://github.com/emaynard/claude-family-history-research-skill",
-      "skills_count": 1,
-      "stars": 44,
-      "description": "A Claude Skill to assist with family history and genealogy research planning."
-    },
-    "claude-marketplace-visual": {
-      "name": "Claude Marketplace (Visual)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 5,
-      "stars": 702,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
-    },
-    "huggingface": {
-      "name": "HuggingFace",
-      "repo": "https://github.com/huggingface/skills",
-      "skills_count": 18,
-      "stars": 11528,
-      "description": "Give your agents the power of the Hugging Face ecosystem"
-    },
-    "ghost-qa": {
-      "name": "Ghost-QA",
-      "repo": "https://github.com/avivgerz-hue/ghost-qa",
-      "skills_count": 1,
-      "stars": 60,
-      "description": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
-    },
-    "remotion": {
-      "name": "Remotion",
-      "repo": "https://github.com/remotion-dev/skills",
+    "justhandledlabs": {
+      "name": "JustHandled Labs",
+      "repo": "https://github.com/justhandledlabs/skills",
       "skills_count": 14,
-      "stars": 9996,
-      "description": "Agent Skills"
+      "stars": 1,
+      "description": "Free agent skills for Claude Code and SKILL.md agents. Add with: /plugin marketplace add justhandledlabs/skills. Focused tools by JustHandled Labs; full catalog at justhandledlabs.com."
     },
-    "stream-coding": {
-      "name": "Stream Coding Methodology",
-      "repo": "https://github.com/frmoretto/stream-coding",
+    "famulor": {
+      "name": "Famulor",
+      "repo": "https://github.com/bekservice/Famulor-Skill",
       "skills_count": 1,
-      "stars": 60,
-      "description": "Stop \"vibe coding\" and start Stream Coding, the 10-20x velocity methodology for AI-accelerated development. Includes the official SKILL.md for Claude/Cursor/Windsurf and the complete Manifesto."
+      "stars": 2,
+      "description": "Agent skill for Famulor voice, WhatsApp and webchat AI assistants. Channel-specific prompting, complete MCP/API guidance, CLI and TypeScript workflows."
+    },
+    "markstream": {
+      "name": "Markstream",
+      "repo": "https://github.com/Simon-He95/markstream-vue",
+      "skills_count": 12,
+      "stars": 3071,
+      "description": "Multi-framework streaming Markdown renderers for AI apps: Vue/Nuxt, React/Next.js, Octane, SolidJS, Svelte, Angular, and Vue 2. Mermaid, KaTeX, streaming code blocks, SSR, and virtualized histories."
+    },
+    "neondatabase": {
+      "name": "Neon Database",
+      "repo": "https://github.com/neondatabase/agent-skills",
+      "skills_count": 7,
+      "stars": 131,
+      "description": "Agent Skills for Neon Severless Postgres"
+    },
+    "d3js-skill": {
+      "name": "D3.js Visualization",
+      "repo": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+      "skills_count": 1,
+      "stars": 125,
+      "description": "A Claude skill for d3.js."
     },
     "accint": {
       "name": "AccInt",
@@ -81,26 +67,12 @@
       "stars": 4,
       "description": "AccInt - local-first MCP Work Model for coding agents that learns from real outcomes."
     },
-    "fal-ai": {
-      "name": "fal.ai",
-      "repo": "https://github.com/fal-ai-community/skills",
-      "skills_count": 36,
-      "stars": 298,
+    "tinybird": {
+      "name": "Tinybird",
+      "repo": "https://github.com/tinybirdco/tinybird-agent-skills",
+      "skills_count": 4,
+      "stars": 20,
       "description": null
-    },
-    "shotglass": {
-      "name": "ShotGlass",
-      "repo": "https://github.com/jakemanger/shotglass-skills",
-      "skills_count": 1,
-      "stars": 3,
-      "description": "Film and edit macOS app demos with AI using ShotGlass. Agent skill for its local MCP tools."
-    },
-    "epub-skill": {
-      "name": "EPUB Converter",
-      "repo": "https://github.com/smerchek/claude-epub-skill",
-      "skills_count": 1,
-      "stars": 83,
-      "description": "A Claude Skill for converting markdown documents, chat summaries, or research reports into a downloadable epub file that can be sent to kindle"
     },
     "skillcreatorai": {
       "name": "SkillCreator.ai",
@@ -109,61 +81,12 @@
       "stars": 1174,
       "description": "Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills"
     },
-    "sanjay-ai-skills": {
-      "name": "Sanjay AI Skills",
-      "repo": "https://github.com/sanjay3290/ai-skills",
-      "skills_count": 25,
-      "stars": 450,
-      "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI \u2014 databases, messaging, research, TTS, DevOps, and Google Workspace"
-    },
-    "pypict-skill": {
-      "name": "PICT Test Cases",
-      "repo": "https://github.com/omkamal/pypict-claude-skill",
-      "skills_count": 1,
-      "stars": 57,
-      "description": "A claude skill that generate test cases using N-wise test cases using the pypict library"
-    },
-    "expo": {
-      "name": "Expo",
-      "repo": "https://github.com/expo/skills",
-      "skills_count": 25,
-      "stars": 4422,
-      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
-    },
-    "playwright-skill": {
-      "name": "Playwright Automation",
-      "repo": "https://github.com/lackeyjb/playwright-skill",
-      "skills_count": 1,
-      "stars": 3030,
-      "description": "General-purpose Playwright automation for coding agents"
-    },
-    "stripe": {
-      "name": "Stripe",
-      "repo": "https://github.com/stripe/ai",
-      "skills_count": 11,
-      "stars": 2166,
-      "description": "One-stop shop for building AI-powered products and businesses with Stripe."
-    },
-    "nginity": {
-      "name": "nginity Enterprise",
-      "repo": "https://github.com/alirezarezvani/claude-skills",
-      "skills_count": 435,
-      "stars": 30840,
-      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
-    },
-    "sematext": {
-      "name": "Sematext",
-      "repo": "https://github.com/sematext/sematext-otel-onboarding",
-      "skills_count": 1,
-      "stars": 0,
-      "description": "OpenTelemetry onboarding for Sematext Cloud \u2014 reference examples shipping traces, metrics, and logs across multiple languages, an end-to-end multi-service tracing demo, and an open-source AI skill that walks engineers through the setup."
-    },
-    "obsidian-plugin": {
-      "name": "Obsidian Plugin Development",
-      "repo": "https://github.com/gapmiss/obsidian-plugin-skill",
-      "skills_count": 0,
-      "stars": 198,
-      "description": "Agent SKILL for Obsidian.md plugin development"
+    "aiqualitylab": {
+      "name": "AI Quality Lab",
+      "repo": "https://github.com/aiqualitylab/agent-skills",
+      "skills_count": 2,
+      "stars": 1,
+      "description": "AI-powered testing skills for automation frameworks"
     },
     "obra-superpowers": {
       "name": "Obra Superpowers",
@@ -172,15 +95,190 @@
       "stars": 336835,
       "description": "An agentic skills framework & software development methodology that works."
     },
-    "claude-marketplace-code": {
-      "name": "Claude Marketplace (Code Ops)",
+    "aws-skills": {
+      "name": "AWS Skills",
+      "repo": "https://github.com/zxkane/aws-skills",
+      "skills_count": 6,
+      "stars": 309,
+      "description": "Claude Code plugins and agent skills for AWS development \u2014 IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore"
+    },
+    "unslop": {
+      "name": "Unslop",
+      "repo": "https://github.com/avivgerz-hue/unslop",
+      "skills_count": 3,
+      "stars": 86,
+      "description": "UI design linter for React, Next.js and Tailwind. Audit contrast and layout with 72 rules, then apply one of 10 design presets. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
+    },
+    "epub-skill": {
+      "name": "EPUB Converter",
+      "repo": "https://github.com/smerchek/claude-epub-skill",
+      "skills_count": 1,
+      "stars": 83,
+      "description": "A Claude Skill for converting markdown documents, chat summaries, or research reports into a downloadable epub file that can be sent to kindle"
+    },
+    "huggingface": {
+      "name": "HuggingFace",
+      "repo": "https://github.com/huggingface/skills",
+      "skills_count": 18,
+      "stars": 11528,
+      "description": "Give your agents the power of the Hugging Face ecosystem"
+    },
+    "bilig": {
+      "name": "Bilig WorkPaper",
+      "repo": "https://github.com/proompteng/bilig",
+      "skills_count": 0,
+      "stars": 35,
+      "description": "Formula workbooks for Node services: edit inputs, recalculate formulas, read outputs, persist WorkPaper JSON, and expose MCP tools."
+    },
+    "better-auth": {
+      "name": "Better Auth",
+      "repo": "https://github.com/better-auth/skills",
+      "skills_count": 5,
+      "stars": 210,
+      "description": null
+    },
+    "github": {
+      "name": "GitHub",
+      "repo": "https://github.com/github/awesome-copilot",
+      "skills_count": 502,
+      "stars": 42382,
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
+    },
+    "csv-summarizer-skill": {
+      "name": "CSV Data Summarizer",
+      "repo": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+      "skills_count": 1,
+      "stars": 276,
+      "description": "A Claude Skill that automatically analyzes uploaded CSV files \u2014 generating summary statistics, detecting missing data, and creating quick visualizations using Python and pandas."
+    },
+    "supabase": {
+      "name": "Supabase",
+      "repo": "https://github.com/supabase/agent-skills",
+      "skills_count": 2,
+      "stars": 2686,
+      "description": "Agent Skills to help developers using AI agents with Supabase"
+    },
+    "shotglass": {
+      "name": "ShotGlass",
+      "repo": "https://github.com/jakemanger/shotglass-skills",
+      "skills_count": 1,
+      "stars": 3,
+      "description": "Film and edit macOS app demos with AI using ShotGlass. Agent skill for its local MCP tools."
+    },
+    "notebooklm-skill": {
+      "name": "NotebookLM Integration",
+      "repo": "https://github.com/PleasePrompto/notebooklm-skill",
+      "skills_count": 1,
+      "stars": 7771,
+      "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base."
+    },
+    "obsidian-plugin": {
+      "name": "Obsidian Plugin Development",
+      "repo": "https://github.com/gapmiss/obsidian-plugin-skill",
+      "skills_count": 0,
+      "stars": 198,
+      "description": "Agent SKILL for Obsidian.md plugin development"
+    },
+    "playwright-skill": {
+      "name": "Playwright Automation",
+      "repo": "https://github.com/lackeyjb/playwright-skill",
+      "skills_count": 1,
+      "stars": 3030,
+      "description": "General-purpose Playwright automation for coding agents"
+    },
+    "ffuf-skill": {
+      "name": "FFUF Web Fuzzing",
+      "repo": "https://github.com/jthack/ffuf_claude_skill",
+      "skills_count": 1,
+      "stars": 121,
+      "description": "This is a \"skill\" for claude to use FFUF."
+    },
+    "family-history-skill": {
+      "name": "Family History Research",
+      "repo": "https://github.com/emaynard/claude-family-history-research-skill",
+      "skills_count": 1,
+      "stars": 44,
+      "description": "A Claude Skill to assist with family history and genealogy research planning."
+    },
+    "ios-simulator-skill": {
+      "name": "iOS Simulator",
+      "repo": "https://github.com/conorluddy/ios-simulator-skill",
+      "skills_count": 1,
+      "stars": 1377,
+      "description": "XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support."
+    },
+    "claude-marketplace-productivity": {
+      "name": "Claude Marketplace (Productivity)",
       "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
       "skills_count": 4,
       "stars": 702,
       "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
     },
-    "claude-marketplace-engineering": {
-      "name": "Claude Marketplace (Engineering)",
+    "vercel": {
+      "name": "Vercel",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "skills_count": 9,
+      "stars": 35822,
+      "description": "Vercel's official collection of agent skills"
+    },
+    "visionos-agents": {
+      "name": "visionOS Development",
+      "repo": "https://github.com/tomkrikorian/visionOSAgents",
+      "skills_count": 22,
+      "stars": 56,
+      "description": "AGENTS.MD & SKILLS for vibe coding efficiently for the visionOS platform"
+    },
+    "cloudflare": {
+      "name": "Cloudflare",
+      "repo": "https://github.com/cloudflare/skills",
+      "skills_count": 25,
+      "stars": 3731,
+      "description": "Skills for teaching agents how to build on Cloudflare."
+    },
+    "expo": {
+      "name": "Expo",
+      "repo": "https://github.com/expo/skills",
+      "skills_count": 25,
+      "stars": 4422,
+      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
+    },
+    "google-labs-stitch": {
+      "name": "Google Labs Stitch",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "skills_count": 0,
+      "stars": 18702,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+    },
+    "openai": {
+      "name": "OpenAI",
+      "repo": "https://github.com/openai/skills",
+      "skills_count": 44,
+      "stars": 22795,
+      "description": "Skills Catalog for Codex"
+    },
+    "anthropics": {
+      "name": "Anthropic",
+      "repo": "https://github.com/anthropics/skills",
+      "skills_count": 19,
+      "stars": 211147,
+      "description": "Public repository for Agent Skills"
+    },
+    "stripe": {
+      "name": "Stripe",
+      "repo": "https://github.com/stripe/ai",
+      "skills_count": 11,
+      "stars": 2166,
+      "description": "One-stop shop for building AI-powered products and businesses with Stripe."
+    },
+    "ghost-qa": {
+      "name": "Ghost-QA",
+      "repo": "https://github.com/avivgerz-hue/ghost-qa",
+      "skills_count": 1,
+      "stars": 60,
+      "description": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
+    },
+    "claude-marketplace-visual": {
+      "name": "Claude Marketplace (Visual)",
       "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
       "skills_count": 5,
       "stars": 702,
@@ -193,111 +291,6 @@
       "stars": 0,
       "description": "Clear agent prose, shared project terminology and practical architecture workflows from Geekist."
     },
-    "better-auth": {
-      "name": "Better Auth",
-      "repo": "https://github.com/better-auth/skills",
-      "skills_count": 5,
-      "stars": 210,
-      "description": null
-    },
-    "openai": {
-      "name": "OpenAI",
-      "repo": "https://github.com/openai/skills",
-      "skills_count": 44,
-      "stars": 22795,
-      "description": "Skills Catalog for Codex"
-    },
-    "ipsw-skill": {
-      "name": "IPSW iOS Firmware",
-      "repo": "https://github.com/blacktop/ipsw-skill",
-      "skills_count": 0,
-      "stars": 108,
-      "description": "Moved to blacktop/ipsw (skills/ipsw)"
-    },
-    "aws-skills": {
-      "name": "AWS Skills",
-      "repo": "https://github.com/zxkane/aws-skills",
-      "skills_count": 6,
-      "stars": 309,
-      "description": "Claude Code plugins and agent skills for AWS development \u2014 IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore"
-    },
-    "vercel": {
-      "name": "Vercel",
-      "repo": "https://github.com/vercel-labs/agent-skills",
-      "skills_count": 9,
-      "stars": 35822,
-      "description": "Vercel's official collection of agent skills"
-    },
-    "move-quality-skill": {
-      "name": "Move Code Quality",
-      "repo": "https://github.com/1NickPappas/move-code-quality-skill",
-      "skills_count": 1,
-      "stars": 16,
-      "description": "Claude Code skill for analyzing Move packages against the official Move Book Code Quality Checklist"
-    },
-    "neondatabase": {
-      "name": "Neon Database",
-      "repo": "https://github.com/neondatabase/agent-skills",
-      "skills_count": 7,
-      "stars": 131,
-      "description": "Agent Skills for Neon Severless Postgres"
-    },
-    "ffuf-skill": {
-      "name": "FFUF Web Fuzzing",
-      "repo": "https://github.com/jthack/ffuf_claude_skill",
-      "skills_count": 1,
-      "stars": 121,
-      "description": "This is a \"skill\" for claude to use FFUF."
-    },
-    "cloudflare": {
-      "name": "Cloudflare",
-      "repo": "https://github.com/cloudflare/skills",
-      "skills_count": 25,
-      "stars": 3731,
-      "description": "Skills for teaching agents how to build on Cloudflare."
-    },
-    "google-labs-stitch": {
-      "name": "Google Labs Stitch",
-      "repo": "https://github.com/google-labs-code/stitch-skills",
-      "skills_count": 0,
-      "stars": 18702,
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
-    },
-    "tinybird": {
-      "name": "Tinybird",
-      "repo": "https://github.com/tinybirdco/tinybird-agent-skills",
-      "skills_count": 4,
-      "stars": 20,
-      "description": null
-    },
-    "unslop": {
-      "name": "Unslop",
-      "repo": "https://github.com/avivgerz-hue/unslop",
-      "skills_count": 3,
-      "stars": 86,
-      "description": "UI design linter for React, Next.js and Tailwind. Audit contrast and layout with 72 rules, then apply one of 10 design presets. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
-    },
-    "claude-marketplace-productivity": {
-      "name": "Claude Marketplace (Productivity)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 4,
-      "stars": 702,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
-    },
-    "d3js-skill": {
-      "name": "D3.js Visualization",
-      "repo": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
-      "skills_count": 1,
-      "stars": 125,
-      "description": "A Claude skill for d3.js."
-    },
-    "aiqualitylab": {
-      "name": "AI Quality Lab",
-      "repo": "https://github.com/aiqualitylab/agent-skills",
-      "skills_count": 2,
-      "stars": 1,
-      "description": "AI-powered testing skills for automation frameworks"
-    },
     "trailofbits": {
       "name": "Trail of Bits Security",
       "repo": "https://github.com/trailofbits/skills",
@@ -305,19 +298,19 @@
       "stars": 8758,
       "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
     },
-    "csv-summarizer-skill": {
-      "name": "CSV Data Summarizer",
-      "repo": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
-      "skills_count": 1,
-      "stars": 276,
-      "description": "A Claude Skill that automatically analyzes uploaded CSV files \u2014 generating summary statistics, detecting missing data, and creating quick visualizations using Python and pandas."
+    "claude-marketplace-code": {
+      "name": "Claude Marketplace (Code Ops)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 4,
+      "stars": 702,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
     },
-    "notebooklm-skill": {
-      "name": "NotebookLM Integration",
-      "repo": "https://github.com/PleasePrompto/notebooklm-skill",
+    "stream-coding": {
+      "name": "Stream Coding Methodology",
+      "repo": "https://github.com/frmoretto/stream-coding",
       "skills_count": 1,
-      "stars": 7771,
-      "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base."
+      "stars": 60,
+      "description": "Stop \"vibe coding\" and start Stream Coding, the 10-20x velocity methodology for AI-accelerated development. Includes the official SKILL.md for Claude/Cursor/Windsurf and the complete Manifesto."
     },
     "getsentry": {
       "name": "Sentry",
@@ -326,26 +319,12 @@
       "stars": 1268,
       "description": "Agent Skills used by the Sentry team for development."
     },
-    "visionos-agents": {
-      "name": "visionOS Development",
-      "repo": "https://github.com/tomkrikorian/visionOSAgents",
-      "skills_count": 22,
-      "stars": 56,
-      "description": "AGENTS.MD & SKILLS for vibe coding efficiently for the visionOS platform"
-    },
-    "bilig": {
-      "name": "Bilig WorkPaper",
-      "repo": "https://github.com/proompteng/bilig",
-      "skills_count": 0,
-      "stars": 35,
-      "description": "Formula workbooks for Node services: edit inputs, recalculate formulas, read outputs, persist WorkPaper JSON, and expose MCP tools."
-    },
-    "supabase": {
-      "name": "Supabase",
-      "repo": "https://github.com/supabase/agent-skills",
-      "skills_count": 2,
-      "stars": 2686,
-      "description": "Agent Skills to help developers using AI agents with Supabase"
+    "pypict-skill": {
+      "name": "PICT Test Cases",
+      "repo": "https://github.com/omkamal/pypict-claude-skill",
+      "skills_count": 1,
+      "stars": 57,
+      "description": "A claude skill that generate test cases using N-wise test cases using the pypict library"
     },
     "tapestry": {
       "name": "Tapestry Skills",
@@ -354,18 +333,1558 @@
       "stars": 276,
       "description": "Claude Code skills to download sources (articles, PDFs, YouTube video transcripts)"
     },
-    "github": {
-      "name": "GitHub",
-      "repo": "https://github.com/github/awesome-copilot",
-      "skills_count": 502,
-      "stars": 42382,
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
+    "move-quality-skill": {
+      "name": "Move Code Quality",
+      "repo": "https://github.com/1NickPappas/move-code-quality-skill",
+      "skills_count": 1,
+      "stars": 16,
+      "description": "Claude Code skill for analyzing Move packages against the official Move Book Code Quality Checklist"
+    },
+    "nginity": {
+      "name": "nginity Enterprise",
+      "repo": "https://github.com/alirezarezvani/claude-skills",
+      "skills_count": 435,
+      "stars": 30840,
+      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
+    },
+    "ipsw-skill": {
+      "name": "IPSW iOS Firmware",
+      "repo": "https://github.com/blacktop/ipsw-skill",
+      "skills_count": 0,
+      "stars": 108,
+      "description": "Moved to blacktop/ipsw (skills/ipsw)"
+    },
+    "sanjay-ai-skills": {
+      "name": "Sanjay AI Skills",
+      "repo": "https://github.com/sanjay3290/ai-skills",
+      "skills_count": 25,
+      "stars": 450,
+      "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI \u2014 databases, messaging, research, TTS, DevOps, and Google Workspace"
+    },
+    "remotion": {
+      "name": "Remotion",
+      "repo": "https://github.com/remotion-dev/skills",
+      "skills_count": 14,
+      "stars": 9996,
+      "description": "Agent Skills"
+    },
+    "sematext": {
+      "name": "Sematext",
+      "repo": "https://github.com/sematext/sematext-otel-onboarding",
+      "skills_count": 1,
+      "stars": 0,
+      "description": "OpenTelemetry onboarding for Sematext Cloud \u2014 reference examples shipping traces, metrics, and logs across multiple languages, an end-to-end multi-service tracing demo, and an open-source AI skill that walks engineers through the setup."
+    },
+    "claude-marketplace-engineering": {
+      "name": "Claude Marketplace (Engineering)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 5,
+      "stars": 702,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
+    },
+    "fal-ai": {
+      "name": "fal.ai",
+      "repo": "https://github.com/fal-ai-community/skills",
+      "skills_count": 36,
+      "stars": 298,
+      "description": null
     }
   },
   "categories": [
-    "development"
+    "data",
+    "development",
+    "documents",
+    "enterprise",
+    "ml-ai",
+    "other",
+    "security",
+    "web"
   ],
   "skills": [
+    {
+      "id": "akii-seo-ai-search-optimizer/ai-visibility",
+      "name": "ai-visibility",
+      "description": "Fast-path AI visibility analysis using public web signals, with a per-engine proxy map for ChatGPT, Claude, Gemini, Perplexity, Copilot, and Google AI Overviews. Runs in your Claude Code session without an Akii-hosted score or scoring API. Use when the user asks for \"AI visibility\", \"AI visibility score\", \"free AI visibility check\", \"what's my AI visibility\", \"AI brand audit\", \"AI search baseline\", \"score my brand\", \"AI tracking\", \"how does my brand appear in AI\", \"AI mentions\", \"LLM visibility\", \"AI search optimization\", \"rank in ChatGPT / Gemini / Perplexity / Claude\", \"GEO\", \"generative engine optimization\", or \"AEO\". **Do not invoke the `ai-visibility-analyzer` agent unless** the user explicitly says \"deep AI visibility analysis\", \"agent mode\", \"comprehensive AI brand audit\", or commits to a multi-minute autonomous run.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/ai-visibility",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/ai-visibility/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "api",
+        "brand",
+        "analysis",
+        "visibility"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/broken-links",
+      "name": "broken-links",
+      "description": "Find and fix broken links \u2014 three modes with different scale ceilings. `local` audits any local repo (HTML/MD/MDX, no size limit) via Glob/Grep + per-link verification. `page` checks one live URL deeply (~30-100 outbound links per run). `site` requires the Ahrefs site-audit MCP for true multi-page crawl \u2014 without it, refuses and tells the user how to get there. Use when the user asks to \"check broken links\", \"find dead links\", \"fix 404s\", \"link checker\", \"broken link audit\", \"redirect chains\", \"find dead URLs\", \"link validation\", \"mixed content\". Accepts a mode modifier (`--mode=local|page|site`); auto-detects from the target if unspecified.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/broken-links",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/broken-links/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "mcp",
+        "broken",
+        "links"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/competitor-intel",
+      "name": "competitor-intel",
+      "description": "Compare competitors in a side-by-side SEO, AEO, GEO and AI visibility scorecard with ranked counter-moves. Ask the user to choose, with no default: Quick (~10s, 5 likely competitors from SERPs), Comprehensive (~30-60s, multi-source discovery with Ahrefs MCP if connected, plus homepage analysis), or Custom (user supplies competitors). Use for \"analyze competitors\", \"compare with [competitor]\", \"competitor analysis\", \"competitor gap analysis\", \"what is [competitor] doing\", \"competitive audit\", \"competitor research\", \"side-by-side SEO compare\", \"share of voice vs\", \"competitor backlinks\", \"keyword gap\", \"content gap vs competitor\", or named competitor brands/domains. Do not invoke the `competitor-analyzer` agent unless the user explicitly says \"deep analysis\", \"agent mode\", \"autonomous research\", \"full crawl\", or names 5+ competitors. The agent runs longer. This skill returns in one turn.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-03T00:33:15Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/competitor-intel",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/competitor-intel/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "mcp",
+        "brand",
+        "analysis",
+        "competitor",
+        "intel"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 23,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/content-brief",
+      "name": "content-brief",
+      "description": "Generate a detailed content brief for a specific article or page. Use when the user asks to \"create a content brief\", \"write a brief\", \"article outline\", \"blog brief\", \"writing brief\", \"content outline\", \"SEO brief\", \"AEO brief\", \"GEO brief\", or wants a structured plan before writing.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/content-brief",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/content-brief/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "art",
+        "content",
+        "brief"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/content-strategy",
+      "name": "content-strategy",
+      "description": "Fast-path content strategy \u2014 produce a pillar + cluster topology, 90-day publishing queue, and quick-win refresh list in a single turn. This is the default for any content-planning question. Use when the user asks to \"plan content\", \"content strategy\", \"content calendar\", \"what should I write about\", \"content gap analysis\", \"topic research\", \"editorial plan\", \"content roadmap\", or wants to plan what content to create. **Do not invoke the `content-strategist` agent unless** the user explicitly says \"deep content research\", \"agent mode\", \"autonomous content audit\", \"full site + competitor analysis\", or commits to a multi-minute autonomous run. The agent crawls the site + competitors over multiple passes; this skill returns a working plan in one turn.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/content-strategy",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/content-strategy/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "analysis",
+        "content",
+        "strategy"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/content-translation",
+      "name": "content-translation",
+      "description": "Translate and localize content for international SEO. Use when the user asks to \"translate content\", \"localize my site\", \"multilingual SEO\", \"translate to <language>\", \"international SEO\", \"hreflang\", \"multi-language website\", \"global content strategy\", or wants to expand to new markets.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/content-translation",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/content-translation/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "content",
+        "translation"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/internal-linking",
+      "name": "internal-linking",
+      "description": "Analyze and improve internal linking strategy. Use when the user asks about \"internal links\", \"link structure\", \"site architecture\", \"link strategy\", \"orphan pages\", \"link equity\", \"page authority distribution\", \"anchor text\", \"topical clusters\", \"siloing\", or wants to improve how pages connect.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "security",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/internal-linking",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/internal-linking/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "internal",
+        "linking"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/keyword-clustering",
+      "name": "keyword-clustering",
+      "description": "Cluster and organize keywords into topical groups for SEO. Use when the user asks to \"cluster keywords\", \"group keywords\", \"organize keywords\", \"keyword mapping\", \"topic clusters\", \"keyword grouping\", \"build a content plan\", \"pillar pages\", \"topical authority\", \"semantic clustering\", or pastes a list of keywords.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/keyword-clustering",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/keyword-clustering/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "keyword",
+        "clustering"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/llms-txt",
+      "name": "llms-txt",
+      "description": "Generate and maintain llms.txt and llms-full.txt \u2014 the emerging standard telling LLM-powered crawlers what content matters most on your site. Use when the user asks \"llms.txt\", \"llms-full.txt\", \"LLM-friendly file\", \"tell AI crawlers about my site\", \"AI-readable manifest\", \"site summary for LLMs\", \"llms file\", \"generative AI sitemap\", or wants their site optimized for AI crawler ingestion.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "ml-ai",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/llms-txt",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/llms-txt/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "llms",
+        "txt"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/optimize-page",
+      "name": "optimize-page",
+      "description": "Comprehensive single-page optimization across all three layers \u2014 traditional SEO (title / meta / H1 / internal links), AEO (chunk quality, direct-answer leads, FAQ extraction), and GEO rewrites using the tactics published by the Princeton/IIT Delhi GEO study (citation integration, expert quotes, statistics enrichment, fluency optimization, authoritative tone). Use when the user asks to \"optimize this page\", \"improve SEO for this page\", \"AEO optimize\", \"GEO optimize\", \"apply Princeton GEO method\", \"rewrite for AI search\", \"make this snippet-able\", \"optimize for ChatGPT/Claude/Gemini/Perplexity citations\", \"improve rankings for [keyword]\", \"add direct answers\", \"FAQ optimization\", \"chunk audit\", \"AI content optimization\", or names a page they want fully optimized. Defaults to a full SEO + AEO + GEO pass; accepts a mode modifier (full, seo, aeo, geo) for granular control.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/optimize-page",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/optimize-page/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "extract",
+        "faq",
+        "optimize",
+        "page"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/schema-markup",
+      "name": "schema-markup",
+      "description": "Fast-path schema generator \u2014 produce, audit, and validate JSON-LD structured data for a single page or file in one turn. This is the default for any schema question. Use when the user asks to \"generate schema\", \"add JSON-LD\", \"structured data\", \"schema markup\", \"rich snippets\", \"add schema.org\", \"LocalBusiness schema\", \"FAQ schema\", \"Product schema\", \"Article schema\", \"HowTo schema\", \"Organization schema\", \"BreadcrumbList schema\", \"audit schema\", \"fix schema errors\", \"Recipe schema\". **Do not invoke the `schema-generator` agent unless** the user explicitly says \"bulk schema\", \"across my site\", \"all pages\", \"every page\", or names a path containing 3+ pages to fix. The agent is the autonomous multi-file path that writes into source; this skill is the one-page fast path that proposes JSON-LD inline.",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "data",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-02T06:20:24Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/schema-markup",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/schema-markup/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "json",
+        "pr",
+        "ci",
+        "art",
+        "faq",
+        "schema",
+        "markup"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 24,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer/seo-audit",
+      "name": "seo-audit",
+      "description": "SEO audit. `full` (default) scores all 9 layers: crawlability, indexation, meta tags, headings, images, Core Web Vitals, JS rendering, mobile, security, structured data, internal linking and AEO/GEO readiness, with thresholds and fixes. `quick` gives only the pass/fail scorecard. `technical` is a \"technical SEO audit\" of infrastructure only (Core Web Vitals targets, crawlability, indexation, JS rendering, HTTPS, HSTS and mixed content). Set `--mode=full|quick|technical` or infer mode from intent. Use for \"audit SEO\", \"check my site's SEO\", \"SEO health check\", \"site audit\", \"SEO scorecard\", \"technical SEO\", \"technical SEO review\", \"site speed\", \"core web vitals\", \"crawlability\", \"indexation issues\", \"robots.txt\", \"sitemap check\", \"render blocking\", \"page speed\", \"mobile-friendly check\", \"JavaScript SEO\", \"hreflang\", \"HTTPS / mixed content\", \"AEO readiness\", \"GEO readiness\", or a full audit. NOT for per-page rewrites (`optimize-page`), JSON-LD (`schema-markup`) or internal-link suggestions (`internal-linking`).",
+      "provider": "akii-seo-ai-search-optimizer",
+      "category": "data",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-03T00:33:15Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/seo-audit",
+        "skill_md_url": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/main/skills/seo-audit/SKILL.md",
+        "commit_sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "json",
+        "seo",
+        "audit"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 23,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 87
+    },
+    {
+      "id": "famulor/famulor-skill",
+      "name": "famulor-skill",
+      "description": "Design, configure, test and improve Famulor voice, WhatsApp, webchat and email assistants; work with Famulor workspace resources through MCP, REST, CLI or the TypeScript SDK. Use for Famulor prompting, channel setup, integrations, conversation analysis and API workflows.",
+      "provider": "famulor",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-23T07:14:35Z",
+      "metadata": {
+        "author": "Famulor",
+        "version": "2.8.39",
+        "homepage": "https://github.com/Famulor-SI/Famulor-Skill"
+      },
+      "source": {
+        "repo": "https://github.com/bekservice/Famulor-Skill",
+        "path": "skills/famulor-skill",
+        "skill_md_url": "https://raw.githubusercontent.com/bekservice/Famulor-Skill/main/skills/famulor-skill/SKILL.md",
+        "commit_sha": "131d7ee0cffc2638678e9db36183c1c27c7eb418"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "test",
+        "api",
+        "mcp",
+        "cli",
+        "design",
+        "analysis",
+        "email",
+        "famulor",
+        "skill"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 3,
+      "maintenance_status": "active",
+      "quality_score": 90,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 2
+    },
+    {
+      "id": "justhandledlabs/env-doctor-free",
+      "name": "env-doctor-free",
+      "description": "Diagnose local project environment issues that prevent apps from starting or running. Use when the user says \"why won't this run\", \"check my environment\", \"env doctor\", \"diagnose startup issue\", \"it works on my machine\", or asks for help debugging missing dependencies, runtime versions, port conflicts, .env problems, file permissions, or stopped services.",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-12T17:16:05Z",
+      "metadata": {
+        "version": "1.3.0",
+        "author": "JustHandled Labs",
+        "triggers": "why won't this run; check my environment; env doctor; diagnose startup issue; it works on my machine"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/env-doctor-free",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/env-doctor-free/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "art",
+        "env",
+        "doctor",
+        "free"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 44,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/env-example-generator",
+      "name": "env-example-generator",
+      "description": "Turn a .env into a shareable .env.example with keys preserved and values stripped. Use when the user says \"make an env example\", \"redact my .env\", or \"create .env.example\".",
+      "provider": "justhandledlabs",
+      "category": "other",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-18T06:34:15Z",
+      "metadata": {
+        "author": "JustHandled Labs",
+        "version": "1.0.1",
+        "price": "$0",
+        "credits": "0",
+        "triggers": "make an env example; redact my .env; create .env.example"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/env-example-generator",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/env-example-generator/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "env",
+        "example",
+        "generator"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 38,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/git-commit-writer-free",
+      "name": "git-commit-writer-free",
+      "description": "Generate conventional commit messages from staged git changes. Use when the user asks to write commit message, generate commit, what should my commit say, or after the user runs git add and wants a commit message for staged files.",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-10-27T14:54:47Z",
+      "metadata": {
+        "version": "1.0.0",
+        "author": "JustHandled Labs",
+        "triggers": "write commit message; generate commit; what should my commit say; git add"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/git-commit-writer-free",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/git-commit-writer-free/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "git",
+        "commit",
+        "writer",
+        "free"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 60,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/google-connected-apps-preflight-gate",
+      "name": "google-connected-apps-preflight-gate",
+      "description": "Audit an MCP server and Connected Apps listing for Google's preview submission requirements. Use before entering an app in Connected Console, when diagnosing a rejected or incomplete setup, or when checking endpoint transport, domain verification, OAuth discovery, tool annotations and schemas, listing metadata, legal links, and category capability coverage. This is a read-only pre-flight, not a submission or approval guarantee.",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-03T23:37:18Z",
+      "metadata": {
+        "version": "1.0.1"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/google-connected-apps-preflight-gate",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/google-connected-apps-preflight-gate/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "mcp",
+        "google",
+        "connected",
+        "apps",
+        "preflight",
+        "gate"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 52,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/lead-enricher-free",
+      "name": "lead-enricher-free",
+      "description": "Build enriched B2B lead profiles from a company URL, company name plus domain, or LinkedIn company URL. Use when the user says \"enrich this company\", \"find decision makers at\", \"who works at\", \"build a lead profile\", or asks for company enrichment, decision-maker discovery, estimated business email patterns, recent buying signals, funding stage, company size, industry, or tech stack research. This enriches one company at a time; for batch lists, email verification, scoring, and CRM sync, use lead-enricher-pro.",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-15T21:20:21Z",
+      "metadata": {
+        "version": "1.0.1",
+        "author": "JustHandled Labs",
+        "triggers": "enrich this company; find decision makers at; who works at; build a lead profile"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/lead-enricher-free",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/lead-enricher-free/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "email",
+        "lead",
+        "enricher",
+        "free"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 40,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/license-picker",
+      "name": "license-picker",
+      "description": "Generate a LICENSE file for your repo from a chosen license, name, and year. Use when the user says \"add a license to my project\", \"create a LICENSE file\", or \"which open source license\".",
+      "provider": "justhandledlabs",
+      "category": "other",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-12T17:16:05Z",
+      "metadata": {
+        "author": "JustHandled Labs",
+        "version": "1.0.0",
+        "price": "$0",
+        "credits": "0",
+        "triggers": "add a license to my project; create a LICENSE file; which open source license"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/license-picker",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/license-picker/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "license",
+        "picker"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 44,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/markdown-table-formatter",
+      "name": "markdown-table-formatter",
+      "description": "Align messy Markdown tables and normalize their columns, or build a table from CSV. Use when the user says \"fix my markdown table\", \"align this table\", or \"csv to markdown table\".",
+      "provider": "justhandledlabs",
+      "category": "documents",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-12T17:16:05Z",
+      "metadata": {
+        "author": "JustHandled Labs",
+        "version": "1.0.0",
+        "price": "$0",
+        "credits": "0",
+        "triggers": "fix my markdown table; align this table; csv to markdown table"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/markdown-table-formatter",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/markdown-table-formatter/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "markdown",
+        "table",
+        "formatter"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 44,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/outreach-writer-free",
+      "name": "outreach-writer-free",
+      "description": "Draft one personalized B2B prospecting email using a lead profile, sender identity, supported offer and user-supplied CTA. Use for cold-email or prospecting drafts, not sending or multi-lead campaign execution.",
+      "provider": "justhandledlabs",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-15T21:20:21Z",
+      "metadata": {
+        "version": "1.0.1",
+        "author": "JustHandled Labs",
+        "triggers": "write a cold email; outreach to; generate email; draft prospecting email"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/outreach-writer-free",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/outreach-writer-free/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "email",
+        "outreach",
+        "writer",
+        "free"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 40,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/package-manifest-check",
+      "name": "package-manifest-check",
+      "description": "Compare a downloaded ZIP with a separately trusted SHA-256 file manifest before installation or update. Identify missing, added and changed files without extracting or executing the package.",
+      "provider": "justhandledlabs",
+      "category": "data",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-20T18:34:48Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/package-manifest-check",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/package-manifest-check/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "extract",
+        "package",
+        "manifest",
+        "check"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 96,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/pipeline-reporter-free",
+      "name": "pipeline-reporter-free",
+      "description": "Generate pipeline reports from CRM CSV exports. Use when the user says \"analyze pipeline\", \"generate pipeline report\", \"forecast from CSV\", \"sales report\", or asks for a sales pipeline summary, weighted forecast, stage forecast, rep performance, opportunity analysis, or CRM export review from deal/opportunity CSV data. This is the single-report, no-CRM-connection version; for 12-month forecasting, CRM API connections, PDF export, and scheduled reports, use pipeline-reporter-pro.",
+      "provider": "justhandledlabs",
+      "category": "data",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-10-27T14:54:47Z",
+      "metadata": {
+        "version": "1.0.0",
+        "author": "JustHandled Labs",
+        "triggers": "analyze pipeline; generate pipeline report; forecast from CSV; sales report"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/pipeline-reporter-free",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/pipeline-reporter-free/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pdf",
+        "csv",
+        "pr",
+        "api",
+        "analysis",
+        "pipeline",
+        "reporter",
+        "free"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 60,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/readme-generator-free",
+      "name": "readme-generator-free",
+      "description": "Generate polished README files from project code. Use when the user says \"generate readme\", \"create README\", \"write project documentation\", \"make a readme\", or asks for README generation, project documentation, installation docs, usage docs, API docs, badges, or repository onboarding documentation derived from an existing codebase.",
+      "provider": "justhandledlabs",
+      "category": "documents",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-10-27T14:54:47Z",
+      "metadata": {
+        "version": "1.0.0",
+        "author": "JustHandled Labs",
+        "triggers": "generate readme; create README; write project documentation; make a readme"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/readme-generator-free",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/readme-generator-free/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "api",
+        "document",
+        "readme",
+        "generator",
+        "free"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 60,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/robots-sitemap-validator",
+      "name": "robots-sitemap-validator",
+      "description": "Check robots.txt and sitemap.xml for crawl-blocking mistakes. Use when the user says \"check my robots.txt\", \"validate my sitemap\", or \"is my site crawlable\".",
+      "provider": "justhandledlabs",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-12T17:16:05Z",
+      "metadata": {
+        "author": "JustHandled Labs",
+        "version": "1.0.2",
+        "price": "$0",
+        "credits": "0",
+        "triggers": "check my robots.txt; validate my sitemap; is my site crawlable"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/robots-sitemap-validator",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/robots-sitemap-validator/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "robots",
+        "sitemap",
+        "validator"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 44,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/todo-fixme-extractor",
+      "name": "todo-fixme-extractor",
+      "description": "List every TODO, FIXME, HACK, XXX, and BUG comment in your code with file and line. Use when the user says \"list the TODOs in my repo\", \"find tech debt comments\", or \"where are the FIXMEs\".",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-11-12T17:16:05Z",
+      "metadata": {
+        "author": "JustHandled Labs",
+        "version": "1.0.0",
+        "price": "$0",
+        "credits": "0",
+        "triggers": "list the TODOs in my repo; find tech debt comments; where are the FIXMEs"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/todo-fixme-extractor",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/todo-fixme-extractor/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "extract",
+        "todo",
+        "fixme",
+        "extractor"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 44,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/ubrowser-setup-validator",
+      "name": "ubrowser-setup-validator",
+      "description": "Install, validate, or diagnose the upstream uBrowser MCP runtime and its local Playwright dependencies. Use for missing server files, MCP startup failures, tool-surface checks, or a clean uBrowser setup; do not use for ordinary browser automation.",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-09-01T18:15:28Z",
+      "metadata": {
+        "version": "1.0.0",
+        "author": "JustHandled Labs"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/ubrowser-setup-validator",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/ubrowser-setup-validator/SKILL.md",
+        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "mcp",
+        "art",
+        "ubrowser",
+        "setup",
+        "validator"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 115,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "markstream/markstream-angular",
+      "name": "markstream-angular",
+      "description": "Integrate the alpha markstream-angular package into an Angular 20+ app. Use when Codex needs standalone component imports, signal-based examples, CSS wiring, custom HTML tags or customComponents setup, or optional peer integration in an Angular repository.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-angular",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-angular/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "angular"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-custom-components",
+      "name": "markstream-custom-components",
+      "description": "Override built-in Markstream node renderers and add trusted custom tags across Vue, React, Solid, Svelte, and Angular. Use when Codex needs scoped `setCustomComponents`, renderer-local React `streamingComponents` or `htmlComponents`, Angular/Svelte `customComponents`, Vue app-scoped components, node override keys such as `image`, `code_block`, `mermaid`, or `link`, or nested renderers for tags such as `thinking`.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-10-30T18:58:37Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-custom-components",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-custom-components/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "custom",
+        "components"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 56,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-install",
+      "name": "markstream-install",
+      "description": "Install and wire markstream-vue, markstream-react, markstream-vue2, markstream-angular, markstream-svelte, or markstream-solid into an existing repository. Use when Codex needs to choose the right package, install the smallest framework-specific peer-dependency set, fix CSS/reset order, choose Vue 3 renderer mode and built-in, plain, or custom code-block paths, decide between `content`, `nodes`, and Vue 3 virtual-scroll coordination, or add a minimal working renderer example.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-10-30T18:58:37Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-install",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-install/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "markstream",
+        "install"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 56,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-migration",
+      "name": "markstream-migration",
+      "description": "Audit and migrate existing Markdown rendering to Markstream, or upgrade a markstream-vue 1.x integration to 2.x. Use when Codex needs to replace another renderer, classify direct vs custom vs plugin-heavy adoption, preserve behavior during adoption, migrate custom renderers into scoped Markstream overrides, decide when `nodes` streaming is worth adopting, or replace removed 1.x code-block dependencies, APIs, preview payloads, and parser types.",
+      "provider": "markstream",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-migration",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-migration/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "api",
+        "markstream",
+        "migration"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-nuxt",
+      "name": "markstream-nuxt",
+      "description": "Integrate markstream-vue into a Nuxt 3 or Nuxt 4 app. Use when Codex needs client-only boundaries, SSR-safe setup, browser-only peer gating, worker-aware initialization, renderer `mode` selection, or a safe `MarkdownRender` integration inside pages, components, or Nuxt plugins.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-nuxt",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-nuxt/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "cli",
+        "markstream",
+        "nuxt"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-react",
+      "name": "markstream-react",
+      "description": "Integrate the beta markstream-react package into a React 18+ or Next app. Use when Codex needs to add the React renderer, choose the root, `next`, or `server` entrypoint, import CSS correctly, choose between `content` and `nodes`, keep client boundaries safe, add renderer-local `streamingComponents` or `htmlComponents`, use parser transforms, or prepare a repo for `react-markdown` migration.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-react",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-react/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "cli",
+        "markstream",
+        "react"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-solid",
+      "name": "markstream-solid",
+      "description": "Integrate markstream-solid in SolidJS 1.9 or SolidStart apps. Use for reactive TSX, SSR and hydration, Markdown streaming/restoration, emitted KaTeX/Mermaid workers, scoped components and translations, virtual timelines, or standalone component/API usage.",
+      "provider": "markstream",
+      "category": "documents",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-14T08:21:02Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-solid",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-solid/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "api",
+        "art",
+        "markstream",
+        "solid"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 12,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-svelte",
+      "name": "markstream-svelte",
+      "description": "Integrate the beta markstream-svelte package in Svelte 5 or SvelteKit apps. Use when Codex needs Svelte 5 runes, CSS and optional peers, smooth streaming, worker setup, renderer-local or scoped custom components, or SSR-safe boundaries. Svelte 4 is unsupported.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-svelte",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-svelte/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "svelte"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-vue",
+      "name": "markstream-vue",
+      "description": "Integrate markstream-vue into a Vue 3 app. Use when Codex needs to add the Vue 3 renderer, import CSS in the right order, choose renderer and DOM modes, choose built-in, plain, or custom code-block paths, choose between `content` and `nodes`, coordinate long AI timelines with `MarkstreamVirtualTimeline`, `useMarkstreamVirtualAdapter`, or `vue-virtual-scroller`, enable optional peers such as stream-diffs, Mermaid, KaTeX, D2, or Infographic, or wire scoped custom components in a non-Nuxt Vue repository.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "vue"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-vue2",
+      "name": "markstream-vue2",
+      "description": "Integrate markstream-vue2 into a Vue 2.6 or 2.7 app. Use when Codex needs Vue 2-compatible setup, `@vue/composition-api` decisions, CSS wiring, optional peer setup, or scoped Markstream overrides in a Vue 2 repository that is not specifically Vue CLI / Webpack 4 constrained.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue2",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "api",
+        "cli",
+        "markstream",
+        "vue2"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-vue2-cli",
+      "name": "markstream-vue2-cli",
+      "description": "Integrate markstream-vue2 into a Vue 2 Vue CLI or Webpack 4 app. Use when Codex needs Webpack 4-friendly setup, CDN worker fallbacks for Mermaid or KaTeX, `dist/index.css` imports, Vue 2 composition-api shims, or code block choices limited to `stream-diffs` or plain `<pre>`.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue2-cli",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-cli/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "cd",
+        "api",
+        "cli",
+        "markstream",
+        "vue2"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
+    {
+      "id": "markstream/markstream-vue2-vite",
+      "name": "markstream-vue2-vite",
+      "description": "Integrate markstream-vue2 into a Vue 2 plus Vite app. Use when Codex needs Vite-friendly worker imports, `?worker` or `?worker&inline` setup for Mermaid or KaTeX, modern CSS ordering, or Vue 2 compatibility in a Vite-based repository.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue2-vite",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-vite/SKILL.md",
+        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "vue2",
+        "vite"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 108,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3071
+    },
     {
       "id": "ios-simulator-skill/ios-simulator-skill",
       "name": "ios-simulator-skill",
@@ -56636,16 +58155,16 @@
     "probable_duplicates": 0
   },
   "maintenance_summary": {
-    "active": 0,
-    "maintained": 1,
+    "active": 14,
+    "maintained": 25,
     "stale": 0,
     "abandoned": 0,
     "unknown": 0,
-    "active_percentage": 0.0,
+    "active_percentage": 35.9,
     "maintained_percentage": 100.0
   },
   "skill_type_summary": {
-    "full": 1,
+    "full": 39,
     "integration": 0
   }
 }

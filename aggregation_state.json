@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-26T12:44:13.148398+00:00",
+  "last_run": "2026-12-26T18:04:18.171230+00:00",
   "provider_commits": {
     "anthropics": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
@@ -49,8 +49,12 @@
     "shotglass": "2a75999bd1d754255ef733ceec75296c1c974c76",
     "ghost-qa": "dc728f3d00adf5b54cb3545ad5b830905b330d0a",
     "unslop": "1528b4384b98dd126e54b8a897cda8cdbced2c63",
-    "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43"
+    "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43",
+    "akii-seo-ai-search-optimizer": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
+    "justhandledlabs": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083",
+    "famulor": "131d7ee0cffc2638678e9db36183c1c27c7eb418",
+    "markstream": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
   },
-  "skills_count": 1462,
+  "skills_count": 1501,
   "version": "2026.12.26"
 }

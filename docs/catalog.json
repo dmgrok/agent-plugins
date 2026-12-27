@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/dmgrok/agent-plugins/main/schema/catalog-schema.json",
-  "version": "2026.12.26",
-  "generated_at": "2026-12-26T18:04:17.962506+00:00",
+  "version": "2026.12.27",
+  "generated_at": "2026-12-27T12:56:00.087903+00:00",
   "total_skills": 1501,
   "providers": {
     "emblemcompany": {
@@ -18,299 +18,12 @@
       "stars": null,
       "description": null
     },
-    "akii-seo-ai-search-optimizer": {
-      "name": "Akii SEO & AI Search Optimizer",
-      "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
-      "skills_count": 12,
-      "stars": 87,
-      "description": "Akii: SEO & AI Search Optimizer. Free MIT-licensed Claude Code plugin for SEO, AEO and GEO. Audit websites, plan content, generate schema and check links. Includes 12 skills, 5 agents and 3 commands."
-    },
-    "justhandledlabs": {
-      "name": "JustHandled Labs",
-      "repo": "https://github.com/justhandledlabs/skills",
-      "skills_count": 14,
-      "stars": 1,
-      "description": "Free agent skills for Claude Code and SKILL.md agents. Add with: /plugin marketplace add justhandledlabs/skills. Focused tools by JustHandled Labs; full catalog at justhandledlabs.com."
-    },
-    "famulor": {
-      "name": "Famulor",
-      "repo": "https://github.com/bekservice/Famulor-Skill",
-      "skills_count": 1,
-      "stars": 2,
-      "description": "Agent skill for Famulor voice, WhatsApp and webchat AI assistants. Channel-specific prompting, complete MCP/API guidance, CLI and TypeScript workflows."
-    },
     "markstream": {
       "name": "Markstream",
       "repo": "https://github.com/Simon-He95/markstream-vue",
       "skills_count": 12,
-      "stars": 3071,
+      "stars": 3069,
       "description": "Multi-framework streaming Markdown renderers for AI apps: Vue/Nuxt, React/Next.js, Octane, SolidJS, Svelte, Angular, and Vue 2. Mermaid, KaTeX, streaming code blocks, SSR, and virtualized histories."
-    },
-    "neondatabase": {
-      "name": "Neon Database",
-      "repo": "https://github.com/neondatabase/agent-skills",
-      "skills_count": 7,
-      "stars": 131,
-      "description": "Agent Skills for Neon Severless Postgres"
-    },
-    "d3js-skill": {
-      "name": "D3.js Visualization",
-      "repo": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
-      "skills_count": 1,
-      "stars": 125,
-      "description": "A Claude skill for d3.js."
-    },
-    "accint": {
-      "name": "AccInt",
-      "repo": "https://github.com/maxbaluev/accreted-intelligence",
-      "skills_count": 3,
-      "stars": 4,
-      "description": "AccInt - local-first MCP Work Model for coding agents that learns from real outcomes."
-    },
-    "tinybird": {
-      "name": "Tinybird",
-      "repo": "https://github.com/tinybirdco/tinybird-agent-skills",
-      "skills_count": 4,
-      "stars": 20,
-      "description": null
-    },
-    "skillcreatorai": {
-      "name": "SkillCreator.ai",
-      "repo": "https://github.com/skillcreatorai/Ai-Agent-Skills",
-      "skills_count": 18,
-      "stars": 1174,
-      "description": "Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills"
-    },
-    "aiqualitylab": {
-      "name": "AI Quality Lab",
-      "repo": "https://github.com/aiqualitylab/agent-skills",
-      "skills_count": 2,
-      "stars": 1,
-      "description": "AI-powered testing skills for automation frameworks"
-    },
-    "obra-superpowers": {
-      "name": "Obra Superpowers",
-      "repo": "https://github.com/obra/superpowers",
-      "skills_count": 15,
-      "stars": 336835,
-      "description": "An agentic skills framework & software development methodology that works."
-    },
-    "aws-skills": {
-      "name": "AWS Skills",
-      "repo": "https://github.com/zxkane/aws-skills",
-      "skills_count": 6,
-      "stars": 309,
-      "description": "Claude Code plugins and agent skills for AWS development \u2014 IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore"
-    },
-    "unslop": {
-      "name": "Unslop",
-      "repo": "https://github.com/avivgerz-hue/unslop",
-      "skills_count": 3,
-      "stars": 86,
-      "description": "UI design linter for React, Next.js and Tailwind. Audit contrast and layout with 72 rules, then apply one of 10 design presets. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
-    },
-    "epub-skill": {
-      "name": "EPUB Converter",
-      "repo": "https://github.com/smerchek/claude-epub-skill",
-      "skills_count": 1,
-      "stars": 83,
-      "description": "A Claude Skill for converting markdown documents, chat summaries, or research reports into a downloadable epub file that can be sent to kindle"
-    },
-    "huggingface": {
-      "name": "HuggingFace",
-      "repo": "https://github.com/huggingface/skills",
-      "skills_count": 18,
-      "stars": 11528,
-      "description": "Give your agents the power of the Hugging Face ecosystem"
-    },
-    "bilig": {
-      "name": "Bilig WorkPaper",
-      "repo": "https://github.com/proompteng/bilig",
-      "skills_count": 0,
-      "stars": 35,
-      "description": "Formula workbooks for Node services: edit inputs, recalculate formulas, read outputs, persist WorkPaper JSON, and expose MCP tools."
-    },
-    "better-auth": {
-      "name": "Better Auth",
-      "repo": "https://github.com/better-auth/skills",
-      "skills_count": 5,
-      "stars": 210,
-      "description": null
-    },
-    "github": {
-      "name": "GitHub",
-      "repo": "https://github.com/github/awesome-copilot",
-      "skills_count": 502,
-      "stars": 42382,
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
-    },
-    "csv-summarizer-skill": {
-      "name": "CSV Data Summarizer",
-      "repo": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
-      "skills_count": 1,
-      "stars": 276,
-      "description": "A Claude Skill that automatically analyzes uploaded CSV files \u2014 generating summary statistics, detecting missing data, and creating quick visualizations using Python and pandas."
-    },
-    "supabase": {
-      "name": "Supabase",
-      "repo": "https://github.com/supabase/agent-skills",
-      "skills_count": 2,
-      "stars": 2686,
-      "description": "Agent Skills to help developers using AI agents with Supabase"
-    },
-    "shotglass": {
-      "name": "ShotGlass",
-      "repo": "https://github.com/jakemanger/shotglass-skills",
-      "skills_count": 1,
-      "stars": 3,
-      "description": "Film and edit macOS app demos with AI using ShotGlass. Agent skill for its local MCP tools."
-    },
-    "notebooklm-skill": {
-      "name": "NotebookLM Integration",
-      "repo": "https://github.com/PleasePrompto/notebooklm-skill",
-      "skills_count": 1,
-      "stars": 7771,
-      "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base."
-    },
-    "obsidian-plugin": {
-      "name": "Obsidian Plugin Development",
-      "repo": "https://github.com/gapmiss/obsidian-plugin-skill",
-      "skills_count": 0,
-      "stars": 198,
-      "description": "Agent SKILL for Obsidian.md plugin development"
-    },
-    "playwright-skill": {
-      "name": "Playwright Automation",
-      "repo": "https://github.com/lackeyjb/playwright-skill",
-      "skills_count": 1,
-      "stars": 3030,
-      "description": "General-purpose Playwright automation for coding agents"
-    },
-    "ffuf-skill": {
-      "name": "FFUF Web Fuzzing",
-      "repo": "https://github.com/jthack/ffuf_claude_skill",
-      "skills_count": 1,
-      "stars": 121,
-      "description": "This is a \"skill\" for claude to use FFUF."
-    },
-    "family-history-skill": {
-      "name": "Family History Research",
-      "repo": "https://github.com/emaynard/claude-family-history-research-skill",
-      "skills_count": 1,
-      "stars": 44,
-      "description": "A Claude Skill to assist with family history and genealogy research planning."
-    },
-    "ios-simulator-skill": {
-      "name": "iOS Simulator",
-      "repo": "https://github.com/conorluddy/ios-simulator-skill",
-      "skills_count": 1,
-      "stars": 1377,
-      "description": "XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support."
-    },
-    "claude-marketplace-productivity": {
-      "name": "Claude Marketplace (Productivity)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 4,
-      "stars": 702,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
-    },
-    "vercel": {
-      "name": "Vercel",
-      "repo": "https://github.com/vercel-labs/agent-skills",
-      "skills_count": 9,
-      "stars": 35822,
-      "description": "Vercel's official collection of agent skills"
-    },
-    "visionos-agents": {
-      "name": "visionOS Development",
-      "repo": "https://github.com/tomkrikorian/visionOSAgents",
-      "skills_count": 22,
-      "stars": 56,
-      "description": "AGENTS.MD & SKILLS for vibe coding efficiently for the visionOS platform"
-    },
-    "cloudflare": {
-      "name": "Cloudflare",
-      "repo": "https://github.com/cloudflare/skills",
-      "skills_count": 25,
-      "stars": 3731,
-      "description": "Skills for teaching agents how to build on Cloudflare."
-    },
-    "expo": {
-      "name": "Expo",
-      "repo": "https://github.com/expo/skills",
-      "skills_count": 25,
-      "stars": 4422,
-      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
-    },
-    "google-labs-stitch": {
-      "name": "Google Labs Stitch",
-      "repo": "https://github.com/google-labs-code/stitch-skills",
-      "skills_count": 0,
-      "stars": 18702,
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
-    },
-    "openai": {
-      "name": "OpenAI",
-      "repo": "https://github.com/openai/skills",
-      "skills_count": 44,
-      "stars": 22795,
-      "description": "Skills Catalog for Codex"
-    },
-    "anthropics": {
-      "name": "Anthropic",
-      "repo": "https://github.com/anthropics/skills",
-      "skills_count": 19,
-      "stars": 211147,
-      "description": "Public repository for Agent Skills"
-    },
-    "stripe": {
-      "name": "Stripe",
-      "repo": "https://github.com/stripe/ai",
-      "skills_count": 11,
-      "stars": 2166,
-      "description": "One-stop shop for building AI-powered products and businesses with Stripe."
-    },
-    "ghost-qa": {
-      "name": "Ghost-QA",
-      "repo": "https://github.com/avivgerz-hue/ghost-qa",
-      "skills_count": 1,
-      "stars": 60,
-      "description": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
-    },
-    "claude-marketplace-visual": {
-      "name": "Claude Marketplace (Visual)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 5,
-      "stars": 702,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
-    },
-    "geekist": {
-      "name": "Geekist",
-      "repo": "https://github.com/theGeekist/skills",
-      "skills_count": 40,
-      "stars": 0,
-      "description": "Clear agent prose, shared project terminology and practical architecture workflows from Geekist."
-    },
-    "trailofbits": {
-      "name": "Trail of Bits Security",
-      "repo": "https://github.com/trailofbits/skills",
-      "skills_count": 100,
-      "stars": 8758,
-      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
-    },
-    "claude-marketplace-code": {
-      "name": "Claude Marketplace (Code Ops)",
-      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
-      "skills_count": 4,
-      "stars": 702,
-      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
-    },
-    "stream-coding": {
-      "name": "Stream Coding Methodology",
-      "repo": "https://github.com/frmoretto/stream-coding",
-      "skills_count": 1,
-      "stars": 60,
-      "description": "Stop \"vibe coding\" and start Stream Coding, the 10-20x velocity methodology for AI-accelerated development. Includes the official SKILL.md for Claude/Cursor/Windsurf and the complete Manifesto."
     },
     "getsentry": {
       "name": "Sentry",
@@ -319,47 +32,12 @@
       "stars": 1268,
       "description": "Agent Skills used by the Sentry team for development."
     },
-    "pypict-skill": {
-      "name": "PICT Test Cases",
-      "repo": "https://github.com/omkamal/pypict-claude-skill",
+    "famulor": {
+      "name": "Famulor",
+      "repo": "https://github.com/bekservice/Famulor-Skill",
       "skills_count": 1,
-      "stars": 57,
-      "description": "A claude skill that generate test cases using N-wise test cases using the pypict library"
-    },
-    "tapestry": {
-      "name": "Tapestry Skills",
-      "repo": "https://github.com/michalparkola/tapestry-skills-for-claude-code",
-      "skills_count": 7,
-      "stars": 276,
-      "description": "Claude Code skills to download sources (articles, PDFs, YouTube video transcripts)"
-    },
-    "move-quality-skill": {
-      "name": "Move Code Quality",
-      "repo": "https://github.com/1NickPappas/move-code-quality-skill",
-      "skills_count": 1,
-      "stars": 16,
-      "description": "Claude Code skill for analyzing Move packages against the official Move Book Code Quality Checklist"
-    },
-    "nginity": {
-      "name": "nginity Enterprise",
-      "repo": "https://github.com/alirezarezvani/claude-skills",
-      "skills_count": 435,
-      "stars": 30840,
-      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
-    },
-    "ipsw-skill": {
-      "name": "IPSW iOS Firmware",
-      "repo": "https://github.com/blacktop/ipsw-skill",
-      "skills_count": 0,
-      "stars": 108,
-      "description": "Moved to blacktop/ipsw (skills/ipsw)"
-    },
-    "sanjay-ai-skills": {
-      "name": "Sanjay AI Skills",
-      "repo": "https://github.com/sanjay3290/ai-skills",
-      "skills_count": 25,
-      "stars": 450,
-      "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI \u2014 databases, messaging, research, TTS, DevOps, and Google Workspace"
+      "stars": 2,
+      "description": "Agent skill for Famulor voice, WhatsApp and webchat AI assistants. Channel-specific prompting, complete MCP/API guidance, CLI and TypeScript workflows."
     },
     "remotion": {
       "name": "Remotion",
@@ -368,12 +46,75 @@
       "stars": 9996,
       "description": "Agent Skills"
     },
-    "sematext": {
-      "name": "Sematext",
-      "repo": "https://github.com/sematext/sematext-otel-onboarding",
+    "ghost-qa": {
+      "name": "Ghost-QA",
+      "repo": "https://github.com/avivgerz-hue/ghost-qa",
       "skills_count": 1,
-      "stars": 0,
-      "description": "OpenTelemetry onboarding for Sematext Cloud \u2014 reference examples shipping traces, metrics, and logs across multiple languages, an end-to-end multi-service tracing demo, and an open-source AI skill that walks engineers through the setup."
+      "stars": 60,
+      "description": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
+    },
+    "obra-superpowers": {
+      "name": "Obra Superpowers",
+      "repo": "https://github.com/obra/superpowers",
+      "skills_count": 15,
+      "stars": 336835,
+      "description": "An agentic skills framework & software development methodology that works."
+    },
+    "better-auth": {
+      "name": "Better Auth",
+      "repo": "https://github.com/better-auth/skills",
+      "skills_count": 5,
+      "stars": 210,
+      "description": null
+    },
+    "claude-marketplace-productivity": {
+      "name": "Claude Marketplace (Productivity)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 4,
+      "stars": 702,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
+    },
+    "cloudflare": {
+      "name": "Cloudflare",
+      "repo": "https://github.com/cloudflare/skills",
+      "skills_count": 25,
+      "stars": 3731,
+      "description": "Skills for teaching agents how to build on Cloudflare."
+    },
+    "anthropics": {
+      "name": "Anthropic",
+      "repo": "https://github.com/anthropics/skills",
+      "skills_count": 19,
+      "stars": 211147,
+      "description": "Public repository for Agent Skills"
+    },
+    "huggingface": {
+      "name": "HuggingFace",
+      "repo": "https://github.com/huggingface/skills",
+      "skills_count": 18,
+      "stars": 11528,
+      "description": "Give your agents the power of the Hugging Face ecosystem"
+    },
+    "expo": {
+      "name": "Expo",
+      "repo": "https://github.com/expo/skills",
+      "skills_count": 25,
+      "stars": 4422,
+      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
+    },
+    "claude-marketplace-visual": {
+      "name": "Claude Marketplace (Visual)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 5,
+      "stars": 702,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
+    },
+    "unslop": {
+      "name": "Unslop",
+      "repo": "https://github.com/avivgerz-hue/unslop",
+      "skills_count": 3,
+      "stars": 86,
+      "description": "UI design linter for React, Next.js and Tailwind. Audit contrast and layout with 72 rules, then apply one of 10 design presets. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex."
     },
     "claude-marketplace-engineering": {
       "name": "Claude Marketplace (Engineering)",
@@ -382,25 +123,705 @@
       "stars": 702,
       "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
     },
+    "obsidian-plugin": {
+      "name": "Obsidian Plugin Development",
+      "repo": "https://github.com/gapmiss/obsidian-plugin-skill",
+      "skills_count": 0,
+      "stars": 198,
+      "description": "Agent SKILL for Obsidian.md plugin development"
+    },
+    "d3js-skill": {
+      "name": "D3.js Visualization",
+      "repo": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+      "skills_count": 1,
+      "stars": 125,
+      "description": "A Claude skill for d3.js."
+    },
+    "csv-summarizer-skill": {
+      "name": "CSV Data Summarizer",
+      "repo": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+      "skills_count": 1,
+      "stars": 276,
+      "description": "A Claude Skill that automatically analyzes uploaded CSV files \u2014 generating summary statistics, detecting missing data, and creating quick visualizations using Python and pandas."
+    },
+    "epub-skill": {
+      "name": "EPUB Converter",
+      "repo": "https://github.com/smerchek/claude-epub-skill",
+      "skills_count": 1,
+      "stars": 83,
+      "description": "A Claude Skill for converting markdown documents, chat summaries, or research reports into a downloadable epub file that can be sent to kindle"
+    },
+    "stripe": {
+      "name": "Stripe",
+      "repo": "https://github.com/stripe/ai",
+      "skills_count": 11,
+      "stars": 2166,
+      "description": "One-stop shop for building AI-powered products and businesses with Stripe."
+    },
+    "nginity": {
+      "name": "nginity Enterprise",
+      "repo": "https://github.com/alirezarezvani/claude-skills",
+      "skills_count": 435,
+      "stars": 30840,
+      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
+    },
+    "geekist": {
+      "name": "Geekist",
+      "repo": "https://github.com/theGeekist/skills",
+      "skills_count": 40,
+      "stars": 0,
+      "description": "Clear agent prose, shared project terminology and practical architecture workflows from Geekist."
+    },
+    "supabase": {
+      "name": "Supabase",
+      "repo": "https://github.com/supabase/agent-skills",
+      "skills_count": 2,
+      "stars": 2686,
+      "description": "Agent Skills to help developers using AI agents with Supabase"
+    },
+    "tinybird": {
+      "name": "Tinybird",
+      "repo": "https://github.com/tinybirdco/tinybird-agent-skills",
+      "skills_count": 4,
+      "stars": 20,
+      "description": null
+    },
+    "ios-simulator-skill": {
+      "name": "iOS Simulator",
+      "repo": "https://github.com/conorluddy/ios-simulator-skill",
+      "skills_count": 1,
+      "stars": 1377,
+      "description": "XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support."
+    },
+    "family-history-skill": {
+      "name": "Family History Research",
+      "repo": "https://github.com/emaynard/claude-family-history-research-skill",
+      "skills_count": 1,
+      "stars": 44,
+      "description": "A Claude Skill to assist with family history and genealogy research planning."
+    },
+    "skillcreatorai": {
+      "name": "SkillCreator.ai",
+      "repo": "https://github.com/skillcreatorai/Ai-Agent-Skills",
+      "skills_count": 18,
+      "stars": 1174,
+      "description": "Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills"
+    },
+    "sanjay-ai-skills": {
+      "name": "Sanjay AI Skills",
+      "repo": "https://github.com/sanjay3290/ai-skills",
+      "skills_count": 25,
+      "stars": 450,
+      "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI \u2014 databases, messaging, research, TTS, DevOps, and Google Workspace"
+    },
+    "aiqualitylab": {
+      "name": "AI Quality Lab",
+      "repo": "https://github.com/aiqualitylab/agent-skills",
+      "skills_count": 2,
+      "stars": 1,
+      "description": "AI-powered testing skills for automation frameworks"
+    },
+    "neondatabase": {
+      "name": "Neon Database",
+      "repo": "https://github.com/neondatabase/agent-skills",
+      "skills_count": 7,
+      "stars": 131,
+      "description": "Agent Skills for Neon Severless Postgres"
+    },
+    "bilig": {
+      "name": "Bilig WorkPaper",
+      "repo": "https://github.com/proompteng/bilig",
+      "skills_count": 0,
+      "stars": 35,
+      "description": "Formula workbooks for Node services: edit inputs, recalculate formulas, read outputs, persist WorkPaper JSON, and expose MCP tools."
+    },
+    "ffuf-skill": {
+      "name": "FFUF Web Fuzzing",
+      "repo": "https://github.com/jthack/ffuf_claude_skill",
+      "skills_count": 1,
+      "stars": 121,
+      "description": "This is a \"skill\" for claude to use FFUF."
+    },
+    "pypict-skill": {
+      "name": "PICT Test Cases",
+      "repo": "https://github.com/omkamal/pypict-claude-skill",
+      "skills_count": 1,
+      "stars": 57,
+      "description": "A claude skill that generate test cases using N-wise test cases using the pypict library"
+    },
+    "notebooklm-skill": {
+      "name": "NotebookLM Integration",
+      "repo": "https://github.com/PleasePrompto/notebooklm-skill",
+      "skills_count": 1,
+      "stars": 7771,
+      "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base."
+    },
     "fal-ai": {
       "name": "fal.ai",
       "repo": "https://github.com/fal-ai-community/skills",
       "skills_count": 36,
       "stars": 298,
       "description": null
+    },
+    "vercel": {
+      "name": "Vercel",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "skills_count": 9,
+      "stars": 35822,
+      "description": "Vercel's official collection of agent skills"
+    },
+    "aws-skills": {
+      "name": "AWS Skills",
+      "repo": "https://github.com/zxkane/aws-skills",
+      "skills_count": 6,
+      "stars": 309,
+      "description": "Claude Code plugins and agent skills for AWS development \u2014 IaC(CDK/SST), serverless, cost ops, and Bedrock AgentCore"
+    },
+    "shotglass": {
+      "name": "ShotGlass",
+      "repo": "https://github.com/jakemanger/shotglass-skills",
+      "skills_count": 1,
+      "stars": 3,
+      "description": "Film and edit macOS app demos with AI using ShotGlass. Agent skill for its local MCP tools."
+    },
+    "akii-seo-ai-search-optimizer": {
+      "name": "Akii SEO & AI Search Optimizer",
+      "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "skills_count": 12,
+      "stars": 87,
+      "description": "Akii: SEO & AI Search Optimizer. Free MIT-licensed Claude Code plugin for SEO, AEO and GEO. Audit websites, plan content, generate schema and check links. Includes 12 skills, 5 agents and 3 commands."
+    },
+    "openai": {
+      "name": "OpenAI",
+      "repo": "https://github.com/openai/skills",
+      "skills_count": 44,
+      "stars": 22795,
+      "description": "Skills Catalog for Codex"
+    },
+    "tapestry": {
+      "name": "Tapestry Skills",
+      "repo": "https://github.com/michalparkola/tapestry-skills-for-claude-code",
+      "skills_count": 7,
+      "stars": 276,
+      "description": "Claude Code skills to download sources (articles, PDFs, YouTube video transcripts)"
+    },
+    "accint": {
+      "name": "AccInt",
+      "repo": "https://github.com/maxbaluev/accreted-intelligence",
+      "skills_count": 3,
+      "stars": 4,
+      "description": "AccInt - local-first MCP Work Model for coding agents that learns from real outcomes."
+    },
+    "github": {
+      "name": "GitHub",
+      "repo": "https://github.com/github/awesome-copilot",
+      "skills_count": 502,
+      "stars": 42382,
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
+    },
+    "claude-marketplace-code": {
+      "name": "Claude Marketplace (Code Ops)",
+      "repo": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "skills_count": 4,
+      "stars": 702,
+      "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review"
+    },
+    "trailofbits": {
+      "name": "Trail of Bits Security",
+      "repo": "https://github.com/trailofbits/skills",
+      "skills_count": 100,
+      "stars": 8758,
+      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
+    },
+    "google-labs-stitch": {
+      "name": "Google Labs Stitch",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "skills_count": 0,
+      "stars": 18702,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+    },
+    "visionos-agents": {
+      "name": "visionOS Development",
+      "repo": "https://github.com/tomkrikorian/visionOSAgents",
+      "skills_count": 22,
+      "stars": 56,
+      "description": "AGENTS.MD & SKILLS for vibe coding efficiently for the visionOS platform"
+    },
+    "stream-coding": {
+      "name": "Stream Coding Methodology",
+      "repo": "https://github.com/frmoretto/stream-coding",
+      "skills_count": 1,
+      "stars": 60,
+      "description": "Stop \"vibe coding\" and start Stream Coding, the 10-20x velocity methodology for AI-accelerated development. Includes the official SKILL.md for Claude/Cursor/Windsurf and the complete Manifesto."
+    },
+    "sematext": {
+      "name": "Sematext",
+      "repo": "https://github.com/sematext/sematext-otel-onboarding",
+      "skills_count": 1,
+      "stars": 0,
+      "description": "OpenTelemetry onboarding for Sematext Cloud \u2014 reference examples shipping traces, metrics, and logs across multiple languages, an end-to-end multi-service tracing demo, and an open-source AI skill that walks engineers through the setup."
+    },
+    "playwright-skill": {
+      "name": "Playwright Automation",
+      "repo": "https://github.com/lackeyjb/playwright-skill",
+      "skills_count": 1,
+      "stars": 3030,
+      "description": "General-purpose Playwright automation for coding agents"
+    },
+    "justhandledlabs": {
+      "name": "JustHandled Labs",
+      "repo": "https://github.com/justhandledlabs/skills",
+      "skills_count": 14,
+      "stars": 1,
+      "description": "Free agent skills for Claude Code and SKILL.md agents. Add with: /plugin marketplace add justhandledlabs/skills. Focused tools by JustHandled Labs; full catalog at justhandledlabs.com."
+    },
+    "move-quality-skill": {
+      "name": "Move Code Quality",
+      "repo": "https://github.com/1NickPappas/move-code-quality-skill",
+      "skills_count": 1,
+      "stars": 16,
+      "description": "Claude Code skill for analyzing Move packages against the official Move Book Code Quality Checklist"
+    },
+    "ipsw-skill": {
+      "name": "IPSW iOS Firmware",
+      "repo": "https://github.com/blacktop/ipsw-skill",
+      "skills_count": 0,
+      "stars": 108,
+      "description": "Moved to blacktop/ipsw (skills/ipsw)"
     }
   },
   "categories": [
-    "data",
     "development",
     "documents",
-    "enterprise",
-    "ml-ai",
-    "other",
-    "security",
     "web"
   ],
   "skills": [
+    {
+      "id": "markstream/markstream-angular",
+      "name": "markstream-angular",
+      "description": "Integrate the alpha markstream-angular package into an Angular 20+ app. Use when Codex needs standalone component imports, signal-based examples, CSS wiring, custom HTML tags or customComponents setup, or optional peer integration in an Angular repository.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-angular",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-angular/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "angular"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-custom-components",
+      "name": "markstream-custom-components",
+      "description": "Override built-in Markstream node renderers and add trusted custom tags across Vue, React, Solid, Svelte, and Angular. Use when Codex needs scoped `setCustomComponents`, renderer-local React `streamingComponents` or `htmlComponents`, Angular/Svelte `customComponents`, Vue app-scoped components, node override keys such as `image`, `code_block`, `mermaid`, or `link`, or nested renderers for tags such as `thinking`.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-10-30T18:58:37Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-custom-components",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-custom-components/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "custom",
+        "components"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 57,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-install",
+      "name": "markstream-install",
+      "description": "Install and wire markstream-vue, markstream-react, markstream-vue2, markstream-angular, markstream-svelte, or markstream-solid into an existing repository. Use when Codex needs to choose the right package, install the smallest framework-specific peer-dependency set, fix CSS/reset order, choose Vue 3 renderer mode and built-in, plain, or custom code-block paths, decide between `content`, `nodes`, and Vue 3 virtual-scroll coordination, or add a minimal working renderer example.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-10-30T18:58:37Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-install",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-install/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "markstream",
+        "install"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 57,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-migration",
+      "name": "markstream-migration",
+      "description": "Audit and migrate existing Markdown rendering to Markstream, or upgrade a markstream-vue 1.x integration to 2.x. Use when Codex needs to replace another renderer, classify direct vs custom vs plugin-heavy adoption, preserve behavior during adoption, migrate custom renderers into scoped Markstream overrides, decide when `nodes` streaming is worth adopting, or replace removed 1.x code-block dependencies, APIs, preview payloads, and parser types.",
+      "provider": "markstream",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-migration",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-migration/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "api",
+        "markstream",
+        "migration"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-nuxt",
+      "name": "markstream-nuxt",
+      "description": "Integrate markstream-vue into a Nuxt 3 or Nuxt 4 app. Use when Codex needs client-only boundaries, SSR-safe setup, browser-only peer gating, worker-aware initialization, renderer `mode` selection, or a safe `MarkdownRender` integration inside pages, components, or Nuxt plugins.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-nuxt",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-nuxt/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "cli",
+        "markstream",
+        "nuxt"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-react",
+      "name": "markstream-react",
+      "description": "Integrate the beta markstream-react package into a React 18+ or Next app. Use when Codex needs to add the React renderer, choose the root, `next`, or `server` entrypoint, import CSS correctly, choose between `content` and `nodes`, keep client boundaries safe, add renderer-local `streamingComponents` or `htmlComponents`, use parser transforms, or prepare a repo for `react-markdown` migration.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-react",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-react/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "cli",
+        "markstream",
+        "react"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-solid",
+      "name": "markstream-solid",
+      "description": "Integrate markstream-solid in SolidJS 1.9 or SolidStart apps. Use for reactive TSX, SSR and hydration, Markdown streaming/restoration, emitted KaTeX/Mermaid workers, scoped components and translations, virtual timelines, or standalone component/API usage.",
+      "provider": "markstream",
+      "category": "documents",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-14T08:21:02Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-solid",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-solid/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "api",
+        "art",
+        "markstream",
+        "solid"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 13,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-svelte",
+      "name": "markstream-svelte",
+      "description": "Integrate the beta markstream-svelte package in Svelte 5 or SvelteKit apps. Use when Codex needs Svelte 5 runes, CSS and optional peers, smooth streaming, worker setup, renderer-local or scoped custom components, or SSR-safe boundaries. Svelte 4 is unsupported.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-svelte",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-svelte/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "svelte"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-vue",
+      "name": "markstream-vue",
+      "description": "Integrate markstream-vue into a Vue 3 app. Use when Codex needs to add the Vue 3 renderer, import CSS in the right order, choose renderer and DOM modes, choose built-in, plain, or custom code-block paths, choose between `content` and `nodes`, coordinate long AI timelines with `MarkstreamVirtualTimeline`, `useMarkstreamVirtualAdapter`, or `vue-virtual-scroller`, enable optional peers such as stream-diffs, Mermaid, KaTeX, D2, or Infographic, or wire scoped custom components in a non-Nuxt Vue repository.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "vue"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-vue2",
+      "name": "markstream-vue2",
+      "description": "Integrate markstream-vue2 into a Vue 2.6 or 2.7 app. Use when Codex needs Vue 2-compatible setup, `@vue/composition-api` decisions, CSS wiring, optional peer setup, or scoped Markstream overrides in a Vue 2 repository that is not specifically Vue CLI / Webpack 4 constrained.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue2",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "api",
+        "cli",
+        "markstream",
+        "vue2"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-vue2-cli",
+      "name": "markstream-vue2-cli",
+      "description": "Integrate markstream-vue2 into a Vue 2 Vue CLI or Webpack 4 app. Use when Codex needs Webpack 4-friendly setup, CDN worker fallbacks for Mermaid or KaTeX, `dist/index.css` imports, Vue 2 composition-api shims, or code block choices limited to `stream-diffs` or plain `<pre>`.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue2-cli",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-cli/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "cd",
+        "api",
+        "cli",
+        "markstream",
+        "vue2"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
+    {
+      "id": "markstream/markstream-vue2-vite",
+      "name": "markstream-vue2-vite",
+      "description": "Integrate markstream-vue2 into a Vue 2 plus Vite app. Use when Codex needs Vite-friendly worker imports, `?worker` or `?worker&inline` setup for Mermaid or KaTeX, modern CSS ordering, or Vue 2 compatibility in a Vite-based repository.",
+      "provider": "markstream",
+      "category": "web",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-09-09T05:23:44Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/Simon-He95/markstream-vue",
+        "path": ".agents/skills/markstream-vue2-vite",
+        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-vite/SKILL.md",
+        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "markstream",
+        "vue2",
+        "vite"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 109,
+      "maintenance_status": "maintained",
+      "quality_score": 50,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 3069
+    },
     {
       "id": "akii-seo-ai-search-optimizer/ai-visibility",
       "name": "ai-visibility",
@@ -1458,432 +1879,6 @@
       "skill_type": "full",
       "requires_mcp": true,
       "github_stars": 1
-    },
-    {
-      "id": "markstream/markstream-angular",
-      "name": "markstream-angular",
-      "description": "Integrate the alpha markstream-angular package into an Angular 20+ app. Use when Codex needs standalone component imports, signal-based examples, CSS wiring, custom HTML tags or customComponents setup, or optional peer integration in an Angular repository.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-angular",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-angular/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "markstream",
-        "angular"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-custom-components",
-      "name": "markstream-custom-components",
-      "description": "Override built-in Markstream node renderers and add trusted custom tags across Vue, React, Solid, Svelte, and Angular. Use when Codex needs scoped `setCustomComponents`, renderer-local React `streamingComponents` or `htmlComponents`, Angular/Svelte `customComponents`, Vue app-scoped components, node override keys such as `image`, `code_block`, `mermaid`, or `link`, or nested renderers for tags such as `thinking`.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-10-30T18:58:37Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-custom-components",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-custom-components/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "markstream",
-        "custom",
-        "components"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 56,
-      "maintenance_status": "maintained",
-      "quality_score": 60,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-install",
-      "name": "markstream-install",
-      "description": "Install and wire markstream-vue, markstream-react, markstream-vue2, markstream-angular, markstream-svelte, or markstream-solid into an existing repository. Use when Codex needs to choose the right package, install the smallest framework-specific peer-dependency set, fix CSS/reset order, choose Vue 3 renderer mode and built-in, plain, or custom code-block paths, decide between `content`, `nodes`, and Vue 3 virtual-scroll coordination, or add a minimal working renderer example.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-10-30T18:58:37Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-install",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-install/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "ci",
-        "markstream",
-        "install"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 56,
-      "maintenance_status": "maintained",
-      "quality_score": 60,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-migration",
-      "name": "markstream-migration",
-      "description": "Audit and migrate existing Markdown rendering to Markstream, or upgrade a markstream-vue 1.x integration to 2.x. Use when Codex needs to replace another renderer, classify direct vs custom vs plugin-heavy adoption, preserve behavior during adoption, migrate custom renderers into scoped Markstream overrides, decide when `nodes` streaming is worth adopting, or replace removed 1.x code-block dependencies, APIs, preview payloads, and parser types.",
-      "provider": "markstream",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-migration",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-migration/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "ci",
-        "api",
-        "markstream",
-        "migration"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 60,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-nuxt",
-      "name": "markstream-nuxt",
-      "description": "Integrate markstream-vue into a Nuxt 3 or Nuxt 4 app. Use when Codex needs client-only boundaries, SSR-safe setup, browser-only peer gating, worker-aware initialization, renderer `mode` selection, or a safe `MarkdownRender` integration inside pages, components, or Nuxt plugins.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-nuxt",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-nuxt/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "cli",
-        "markstream",
-        "nuxt"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-react",
-      "name": "markstream-react",
-      "description": "Integrate the beta markstream-react package into a React 18+ or Next app. Use when Codex needs to add the React renderer, choose the root, `next`, or `server` entrypoint, import CSS correctly, choose between `content` and `nodes`, keep client boundaries safe, add renderer-local `streamingComponents` or `htmlComponents`, use parser transforms, or prepare a repo for `react-markdown` migration.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-react",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-react/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "cli",
-        "markstream",
-        "react"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-solid",
-      "name": "markstream-solid",
-      "description": "Integrate markstream-solid in SolidJS 1.9 or SolidStart apps. Use for reactive TSX, SSR and hydration, Markdown streaming/restoration, emitted KaTeX/Mermaid workers, scoped components and translations, virtual timelines, or standalone component/API usage.",
-      "provider": "markstream",
-      "category": "documents",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-14T08:21:02Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-solid",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-solid/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "api",
-        "art",
-        "markstream",
-        "solid"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 12,
-      "maintenance_status": "active",
-      "quality_score": 60,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-svelte",
-      "name": "markstream-svelte",
-      "description": "Integrate the beta markstream-svelte package in Svelte 5 or SvelteKit apps. Use when Codex needs Svelte 5 runes, CSS and optional peers, smooth streaming, worker setup, renderer-local or scoped custom components, or SSR-safe boundaries. Svelte 4 is unsupported.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-svelte",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-svelte/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "markstream",
-        "svelte"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-vue",
-      "name": "markstream-vue",
-      "description": "Integrate markstream-vue into a Vue 3 app. Use when Codex needs to add the Vue 3 renderer, import CSS in the right order, choose renderer and DOM modes, choose built-in, plain, or custom code-block paths, choose between `content` and `nodes`, coordinate long AI timelines with `MarkstreamVirtualTimeline`, `useMarkstreamVirtualAdapter`, or `vue-virtual-scroller`, enable optional peers such as stream-diffs, Mermaid, KaTeX, D2, or Infographic, or wire scoped custom components in a non-Nuxt Vue repository.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-vue",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "markstream",
-        "vue"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-vue2",
-      "name": "markstream-vue2",
-      "description": "Integrate markstream-vue2 into a Vue 2.6 or 2.7 app. Use when Codex needs Vue 2-compatible setup, `@vue/composition-api` decisions, CSS wiring, optional peer setup, or scoped Markstream overrides in a Vue 2 repository that is not specifically Vue CLI / Webpack 4 constrained.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-vue2",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "ci",
-        "api",
-        "cli",
-        "markstream",
-        "vue2"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-vue2-cli",
-      "name": "markstream-vue2-cli",
-      "description": "Integrate markstream-vue2 into a Vue 2 Vue CLI or Webpack 4 app. Use when Codex needs Webpack 4-friendly setup, CDN worker fallbacks for Mermaid or KaTeX, `dist/index.css` imports, Vue 2 composition-api shims, or code block choices limited to `stream-diffs` or plain `<pre>`.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-vue2-cli",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-cli/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "cd",
-        "api",
-        "cli",
-        "markstream",
-        "vue2"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
-    },
-    {
-      "id": "markstream/markstream-vue2-vite",
-      "name": "markstream-vue2-vite",
-      "description": "Integrate markstream-vue2 into a Vue 2 plus Vite app. Use when Codex needs Vite-friendly worker imports, `?worker` or `?worker&inline` setup for Mermaid or KaTeX, modern CSS ordering, or Vue 2 compatibility in a Vite-based repository.",
-      "provider": "markstream",
-      "category": "web",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-09-09T05:23:44Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/Simon-He95/markstream-vue",
-        "path": ".agents/skills/markstream-vue2-vite",
-        "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-vite/SKILL.md",
-        "commit_sha": "eb15ed998cb4e88105b28ca2acca9d1a26d55312"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "markstream",
-        "vue2",
-        "vite"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 108,
-      "maintenance_status": "maintained",
-      "quality_score": 50,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 3071
     },
     {
       "id": "ios-simulator-skill/ios-simulator-skill",
@@ -58154,6 +58149,10 @@
     "mirrors": 0,
     "probable_duplicates": 0
   },
+  "skill_type_summary": {
+    "full": 12,
+    "integration": 0
+  },
   "maintenance_summary": {
     "active": 371,
     "maintained": 724,
@@ -58162,9 +58161,5 @@
     "unknown": 1,
     "active_percentage": 24.7,
     "maintained_percentage": 73.0
-  },
-  "skill_type_summary": {
-    "full": 39,
-    "integration": 0
   }
 }

@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 
@@ -93,3 +94,27 @@ def test_readme_with_empty_catalog_or_missing_markers(tmp_path):
     result = readme.read_text(encoding="utf-8")
     assert "0 skills across 0 providers" in result
     assert "No skills to feature yet." in result
+
+def test_leadsets_template_is_excluded_from_fetched_skills(monkeypatch):
+    config = aggregate.PROVIDERS["leadsets"]
+    paths = [
+        "skills/_template/SKILL.md",
+        "skills/_template-guide/SKILL.md",
+        "skills/icp-builder/SKILL.md",
+    ]
+    fetched = []
+
+    def fake_fetch_url(url):
+        if url == config["api_tree_url"]:
+            return json.dumps({"tree": [{"path": path} for path in paths]})
+        fetched.append(url)
+        name = url.split("/")[-2]
+        return f"---\nname: {name}\ndescription: Example\n---\nBody\n"
+
+    monkeypatch.setattr(aggregate, "fetch_url", fake_fetch_url)
+    monkeypatch.setattr(aggregate, "fetch_last_updated_at", lambda *args: None)
+
+    skills = aggregate.fetch_provider_skills("leadsets", config)
+
+    assert [skill.name for skill in skills] == ["_template-guide", "icp-builder"]
+    assert f"{config['raw_base']}/skills/_template/SKILL.md" not in fetched

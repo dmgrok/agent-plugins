@@ -437,6 +437,14 @@ PROVIDERS = {
         "raw_base": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main",
         "skills_path_prefix": ".agents/skills/",
     },
+    "leadsets": {
+        "name": "Leadsets",
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "api_tree_url": "https://api.github.com/repos/leadsets/leadsets-skills/git/trees/main?recursive=1",
+        "raw_base": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main",
+        "skills_path_prefix": "skills/",
+        "exclude_paths": ["skills/_template/"],
+    },
 }
 
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
@@ -1026,6 +1034,7 @@ def fetch_provider_skills(provider_id: str, config: dict) -> list:
     # Find all SKILL.md files
     skill_files = []
     all_paths = set()
+    exclude_paths = tuple(config.get("exclude_paths", ()))
     
     for item in tree_data.get("tree", []):
         path = item.get("path", "")
@@ -1034,6 +1043,8 @@ def fetch_provider_skills(provider_id: str, config: dict) -> list:
         # Match SKILL.md files under the skills_path_prefix
         # Handle both "skills/name/SKILL.md" and root-level "SKILL.md" (when prefix is "")
         prefix = config["skills_path_prefix"]
+        if path.startswith(exclude_paths):
+            continue
         if path.startswith(prefix) and (path.endswith("/SKILL.md") or path == "SKILL.md"):
             skill_files.append({
                 "path": path,

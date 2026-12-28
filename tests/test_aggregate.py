@@ -95,6 +95,7 @@ def test_readme_with_empty_catalog_or_missing_markers(tmp_path):
     assert "0 skills across 0 providers" in result
     assert "No skills to feature yet." in result
 
+
 def test_leadsets_template_is_excluded_from_fetched_skills(monkeypatch):
     config = aggregate.PROVIDERS["leadsets"]
     paths = [

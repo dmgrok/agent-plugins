@@ -1,13 +1,2402 @@
 {
   "name": "Claude Skills Export",
   "description": "High-quality skills compatible with Claude Code, filtered from Agent Skills Directory. Install with: skillsdir install <skill-id> --project --agent claude",
-  "version": "2026.12.27",
-  "generated_at": "2026-12-27T12:56:00.087903+00:00",
+  "version": "2026.12.28",
+  "generated_at": "2026-12-28T16:02:20.230234+00:00",
   "source": "https://github.com/dmgrok/agent-plugins",
   "catalog_url": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/catalog.json",
   "website": "https://dmgrok.github.io/agent-plugins/",
-  "total_skills": 1205,
+  "total_skills": 1255,
   "skills": [
+    {
+      "id": "leadsets/account-research-brief",
+      "name": "account-research-brief",
+      "description": "Reads a company's public website with scrape_company and adds firmographics with enrich_company, then writes a one-page account brief: what the company sells, who it sells to, proof points and grounded angles to open with. Every claim traces back to a scraped or enriched field. Use when someone asks to research an account, prep for a call, write a company brief or find an angle for a domain.",
+      "provider": "leadsets",
+      "category": "web",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Account research brief",
+        "category": "Company research",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "scrape_company",
+          "enrich_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=account-research-brief"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/account-research-brief",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/account-research-brief/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "account",
+        "research",
+        "brief"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/account-tiering",
+      "name": "account-tiering",
+      "description": "Scores an account list against a user's ICP using enrich_company firmographics and, where needed, scrape_company website profiles, then sorts every account into tiers with written reasons and sourced evidence. Use when someone asks to tier, score, rank or prioritize accounts, check ICP fit for a list of domains, or decide which target accounts to work first.",
+      "provider": "leadsets",
+      "category": "web",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Account tiering",
+        "category": "Company research",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "enrich_company",
+          "scrape_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=account-tiering"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/account-tiering",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/account-tiering/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "account",
+        "tiering"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/attio-record-enrich",
+      "name": "attio-record-enrich",
+      "description": "Fills empty fields on Attio people and company records using Leadsets enrich_person and enrich_company, writing only sourced, dated values and never overwriting data without approval. Checks limits first and labels email status honestly. Use when someone says \"enrich my Attio records\", \"fill missing fields in Attio\", \"backfill emails in Attio\" or \"update Attio companies with firmographics\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Attio record enrichment",
+        "category": "CRM hygiene",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_company",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=attio-record-enrich"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/attio-record-enrich",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/attio-record-enrich/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "email",
+        "attio",
+        "record",
+        "enrich"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/batch-job-runner",
+      "name": "batch-job-runner",
+      "description": "Runs large enrich_person jobs in batches sized to the remaining Leadsets limits, checkpoints progress, pauses on 429s and resumes when windows refill, then returns a segmented result file with a progress report. Use when someone says \"enrich this whole file\", \"run this overnight\", \"resume the batch\", \"don't stall on limits\" or hands over a list larger than one eight-hour window.",
+      "provider": "leadsets",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Batch job runner",
+        "category": "Usage and ops",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=batch-job-runner"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/batch-job-runner",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/batch-job-runner/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "batch",
+        "job",
+        "runner"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/best-work-email",
+      "name": "best-work-email",
+      "description": "Returns the single best work email for one person, using enrich_person for current role, company and an already verified email, and verify_email to check any candidate address the user supplies. Labels the result verified, catch-all or unknown, never serves invalid, and says plainly when no email exists. Use when someone asks for a person's email, the best address to reach someone, or whether an address works.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Best work email for a person",
+        "category": "Enrichment",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "search_companies",
+          "get_usage",
+          "enrich_person",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=best-work-email"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/best-work-email",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/best-work-email/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "best",
+        "work"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/bounce-recovery",
+      "name": "bounce-recovery",
+      "description": "Takes a list of bounced contacts, re-checks the original addresses, finds who changed role or company with enrich_person, and returns a current, verified work email for the ones who moved, with catch-all and unresolved contacts kept separate. Use when someone says \"recover my bounces\", \"find new emails for bounced contacts\", \"who moved after this campaign bounced\" or \"fix hard bounces\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Bounce recovery",
+        "category": "Email verification",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "verify_email",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=bounce-recovery"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/bounce-recovery",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/bounce-recovery/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "bounce",
+        "recovery"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/bulk-enrich-csv",
+      "name": "bulk-enrich-csv",
+      "description": "Enriches every row of a CSV, Excel or Google Sheets file with current role, company and a verified work email using enrich_person, calling get_usage before each batch so the run never stalls on a limit. It splits large files across windows and segments results by email status. Use when someone says \"enrich this CSV\", \"fill in emails for this file\", \"bulk enrich my list\" or \"add roles and emails to this spreadsheet\".",
+      "provider": "leadsets",
+      "category": "documents",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Bulk enrich a CSV",
+        "category": "Enrichment",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=bulk-enrich-csv"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/bulk-enrich-csv",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/bulk-enrich-csv/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "pr",
+        "email",
+        "bulk",
+        "enrich"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/buying-committee-mapper",
+      "name": "buying-committee-mapper",
+      "description": "Maps the buying committee on an open deal: compares the contacts already on the deal with the roles that usually sign off, finds the missing stakeholders at the account with search_people, enriches them with enrich_person, and adds them to the account in the CRM. Use when someone says \"who else should be on this deal\", \"map the buying committee\", \"we're single-threaded\" or \"find the other stakeholders at this account\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Buying committee mapper",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "search_people",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=buying-committee-mapper"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/buying-committee-mapper",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/buying-committee-mapper/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "buying",
+        "committee",
+        "mapper"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/careers-to-jobs",
+      "name": "careers-to-jobs",
+      "description": "Reads public careers pages with scrape_jobs and returns every open role as a structured row: title, team, location and posted date, per company. Checks scrape units first, probes one domain, then batches the rest. Use when someone says \"what roles is this company hiring for\", \"turn these careers pages into a table\", \"list open jobs at these domains\" or \"pull job postings for my accounts\".",
+      "provider": "leadsets",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Careers page to structured jobs",
+        "category": "Web scraping",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "scrape_jobs"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=careers-to-jobs"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/careers-to-jobs",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/careers-to-jobs/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "careers",
+        "jobs"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/catch-all-segmenter",
+      "name": "catch-all-segmenter",
+      "description": "Verifies a contact list with verify_email and splits catch-all domains into their own segment, grouped by domain, so they can be warmed at lower volume instead of dropped. Keeps verified, unknown and invalid separate and never counts catch-all as valid. Use when someone asks to segment catch-alls, split risky emails, handle accept-all domains or prepare a list for a slower warm-up send.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Catch-all segmenter",
+        "category": "Email verification",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=catch-all-segmenter"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/catch-all-segmenter",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/catch-all-segmenter/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "email",
+        "catch",
+        "all",
+        "segmenter"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/champion-tracker",
+      "name": "champion-tracker",
+      "description": "Re-checks a list of past champions with enrich_person, flags everyone who moved to a new company, and returns their new role, new company and verified work email so you can reach them early in the new job. Use when someone asks to track champion job changes, find former customers who switched companies, or check where past buyers work now.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Champion job-change tracker",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=champion-tracker"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/champion-tracker",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/champion-tracker/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "champion",
+        "tracker"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/clay-http-enrich",
+      "name": "clay-http-enrich",
+      "description": "Sets up a Clay HTTP API column that calls the Leadsets REST enrich endpoint to fill current role, company and verified work email for every row in a Clay table, tested on one row and paced against enrichment limits. Use when someone says \"enrich my Clay table with Leadsets\", \"add Leadsets to Clay\", \"fill emails in Clay\" or \"Clay HTTP column for emails\".",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Clay table enrichment",
+        "category": "Outreach handoff",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=clay-http-enrich"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/clay-http-enrich",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/clay-http-enrich/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "test",
+        "api",
+        "email",
+        "clay",
+        "http",
+        "enrich"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/companies-hiring-sdrs",
+      "name": "companies-hiring-sdrs",
+      "description": "Finds companies that posted SDR or BDR roles recently, confirms each opening from the careers page with titles and post dates, and returns the sales leaders at those companies with match reasons and email status. Needs scrape units on a paid plan. Use when someone asks for companies hiring SDRs, accounts building a sales team, BDR hiring signals, or who runs sales at companies hiring reps.",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Companies hiring SDRs",
+        "category": "Hiring signals",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "search_companies",
+          "scrape_jobs",
+          "search_people"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=companies-hiring-sdrs"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/companies-hiring-sdrs",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/companies-hiring-sdrs/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "companies",
+        "hiring",
+        "sdrs"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/competitor-customer-finder",
+      "name": "competitor-customer-finder",
+      "description": "Scrapes a competitor's website for the customer logos and case studies it publishes, resolves each named customer to a domain, then finds the right people at those companies with search_people and returns a ranked contact list with email status. Use when someone asks to find a competitor's customers, prospect into a rival's install base, or get contacts at companies on a competitor's logo wall.",
+      "provider": "leadsets",
+      "category": "web",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Competitor customer finder",
+        "category": "Company research",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "scrape_company",
+          "search_people"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=competitor-customer-finder"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/competitor-customer-finder",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/competitor-customer-finder/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "email",
+        "competitor",
+        "customer",
+        "finder"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/contacts-at-target-accounts",
+      "name": "contacts-at-target-accounts",
+      "description": "Turns a list of target accounts into ranked contacts per account using Leadsets search_people, then optionally enriches the kept contacts with enrich_person for current role and a verified work email. Ranks by seniority, title fit and match reasons. Use when someone says \"find contacts at these accounts\", \"who should we reach at these companies\" or \"map people to my account list\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Contacts at target accounts",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "search_people",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=contacts-at-target-accounts"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/contacts-at-target-accounts",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/contacts-at-target-accounts/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "contacts",
+        "target",
+        "accounts"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/data-quality-check",
+      "name": "data-quality-check",
+      "description": "Audits an existing contact list for duplicates, stale titles and risky emails using Leadsets enrich_person and verify_email, then returns a prioritized fix list without changing the source. Use when someone says \"check this list before I use it\", \"audit my CSV\", \"find duplicates and bad emails\", \"is this list still accurate\" or \"clean up this export\".",
+      "provider": "leadsets",
+      "category": "data",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Data quality check",
+        "category": "List building",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_person",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=data-quality-check"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/data-quality-check",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/data-quality-check/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "pr",
+        "email",
+        "data",
+        "quality",
+        "check"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/decision-makers-at-company",
+      "name": "decision-makers-at-company",
+      "description": "Turns one company domain into a ranked list of the people most likely to buy what you sell. Uses enrich_company to size and classify the account, then search_people filtered to that domain, and ranks each person by role in the deal with match reasons and email status. Use when someone asks \"who should I talk to at this company\", \"find the decision-makers at stackfold.io\" or \"map the buyers at this account\".",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Find decision-makers at a company",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "enrich_company",
+          "search_people"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=decision-makers-at-company"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/decision-makers-at-company",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/decision-makers-at-company/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "email",
+        "decision",
+        "makers",
+        "company"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/dedupe-merge",
+      "name": "dedupe-merge",
+      "description": "Merges several prospect or contact lists into one clean list, resolving duplicates by person and by company. Matches on email, profile URL and name plus domain, then uses enrich_person only on ambiguous rows to confirm current role and company. Use when someone says merge these lists, dedupe my CSVs, combine event and CRM exports, or remove duplicates before sending.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Dedupe and merge lists",
+        "category": "List building",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=dedupe-merge"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/dedupe-merge",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/dedupe-merge/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "pr",
+        "merge",
+        "email",
+        "dedupe"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/enrich-by-name",
+      "name": "enrich-by-name",
+      "description": "Turns a list of names plus companies into current roles and verified work emails, with no LinkedIn URL needed. Finds each person with search_people scoped to the company domain, confirms the name match, then runs enrich_person and labels every email honestly. Use when someone says \"find the email for Maya Chen at Northwind\", \"enrich these names\" or \"I only have name and company\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Find and enrich by name",
+        "category": "Enrichment",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "search_people",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=enrich-by-name"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/enrich-by-name",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/enrich-by-name/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "enrich",
+        "name"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/enrich-company-domains",
+      "name": "enrich-company-domains",
+      "description": "Enriches a list of company domains with firmographics from Leadsets enrich_company: industry, headcount band, location and technology stack, each with its source and last-checked date. Dedupes and normalizes domains, plans the run against remaining limits and reports domains it could not match. Use when someone says \"enrich these domains\", \"add industry and size to my account list\" or \"fill in company data for this CSV\".",
+      "provider": "leadsets",
+      "category": "data",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Enrich companies from domains",
+        "category": "Enrichment",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "enrich_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=enrich-company-domains"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/enrich-company-domains",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/enrich-company-domains/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "enrich",
+        "company",
+        "domains"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/enrich-from-linkedin",
+      "name": "enrich-from-linkedin",
+      "description": "Enriches one LinkedIn profile URL or a batch of them with Leadsets enrich_person, returning current role, company and a work email labelled verified, catch-all or unknown, with confidence and checked dates. Checks limits first and segments uncertain emails. Use when someone says \"enrich this LinkedIn URL\", \"get the email for this profile\" or \"find work emails for these LinkedIn links\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Enrich a contact from a LinkedIn URL",
+        "category": "Enrichment",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=enrich-from-linkedin"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/enrich-from-linkedin",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/enrich-from-linkedin/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "email",
+        "enrich",
+        "from",
+        "linkedin"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/first-line-writer",
+      "name": "first-line-writer",
+      "description": "Writes one specific, true opening line per prospect from facts on their company's homepage and careers page, using Leadsets scrape_company and scrape_jobs. Scrapes each domain once, cites the fact behind every line and leaves a line blank rather than guessing. Use when someone asks for personalized first lines, icebreakers, opening lines or custom intros for a prospect list or campaign.",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Personalized first lines",
+        "category": "Company research",
+        "outcome": "Launch outreach",
+        "tools": [
+          "get_usage",
+          "scrape_company",
+          "scrape_jobs"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=first-line-writer"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/first-line-writer",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/first-line-writer/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "first",
+        "line",
+        "writer"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/hiring-signal-finder",
+      "name": "hiring-signal-finder",
+      "description": "Reads careers pages with scrape_jobs to find companies hiring for roles that signal they need what you sell, then uses search_people to find the right buyers at each hiring account, ranked by signal strength and recency. Use when someone asks \"who is hiring SDRs\", \"find companies hiring RevOps\", \"which of these accounts are hiring\" or wants hiring signals and contacts for timely outreach.",
+      "provider": "leadsets",
+      "category": "web",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Hiring signal finder",
+        "category": "Hiring signals",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "scrape_jobs",
+          "search_people"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=hiring-signal-finder"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/hiring-signal-finder",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/hiring-signal-finder/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "hiring",
+        "signal",
+        "finder"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/hiring-to-pain",
+      "name": "hiring-to-pain",
+      "description": "Reads open roles from company careers pages with scrape_jobs and turns each posting into the likely business pain behind the hire and a matching outreach angle, with the posting evidence attached. Needs scrape units on a paid Leadsets plan. Use when someone asks what a company's job posts say about its problems, wants hiring-based message angles, or says \"map hiring to pain\" or \"why are they hiring\".",
+      "provider": "leadsets",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Hiring-to-pain mapper",
+        "category": "Hiring signals",
+        "outcome": "Launch outreach",
+        "tools": [
+          "get_usage",
+          "scrape_jobs"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=hiring-to-pain"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/hiring-to-pain",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/hiring-to-pain/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "hiring",
+        "pain"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/homepage-to-profile",
+      "name": "homepage-to-profile",
+      "description": "Turns one or more company homepages into structured profiles: what the company sells, who it sells to, positioning, customers named on the site and key links, using Leadsets scrape_company. Checks scrape units first and probes one domain before a batch. Use when someone asks to profile a company website, summarize what a domain sells, or turn a list of homepages into a research sheet.",
+      "provider": "leadsets",
+      "category": "web",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Homepage to company profile",
+        "category": "Web scraping",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "scrape_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=homepage-to-profile"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/homepage-to-profile",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/homepage-to-profile/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "homepage",
+        "profile"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/hubspot-company-enrich",
+      "name": "hubspot-company-enrich",
+      "description": "Finds HubSpot companies with empty industry, size or location fields, looks up each company domain with Leadsets enrich_company, and writes back only the missing values with source and checked date. Never overwrites existing data. Use when someone asks to fill blank company fields in HubSpot, backfill firmographics, fix missing industry or headcount, or clean up company records before routing or reporting.",
+      "provider": "leadsets",
+      "category": "data",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "HubSpot company enrichment",
+        "category": "CRM hygiene",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=hubspot-company-enrich"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/hubspot-company-enrich",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/hubspot-company-enrich/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "hubspot",
+        "company",
+        "enrich"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/hubspot-email-backfill",
+      "name": "hubspot-email-backfill",
+      "description": "Finds HubSpot contacts with a missing or bounced email, runs enrich_person to get a current verified work email, re-checks reused addresses with verify_email, and writes only verified addresses back with a change log. Use when someone asks to backfill missing emails in HubSpot, fix bounced contacts, fill blank email fields, or repair CRM contacts before a sequence.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "HubSpot email backfill",
+        "category": "CRM hygiene",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_person",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=hubspot-email-backfill"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/hubspot-email-backfill",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/hubspot-email-backfill/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "hubspot",
+        "backfill"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/icp-builder",
+      "name": "icp-builder",
+      "description": "Interviews the user for about five minutes about their offer, best customers and buyers, turns the answers into company and people filters, tests them with small search_companies probes, and saves the ICP as a reusable filter file other Leadsets skills can run. Use when someone says \"define my ICP\", \"who should we target\", \"turn my ideal customer into filters\" or \"save my ICP\".",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "ICP builder",
+        "category": "List building",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "search_companies"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=icp-builder"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/icp-builder",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/icp-builder/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "test",
+        "icp",
+        "builder"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/icp-fit-scoring",
+      "name": "icp-fit-scoring",
+      "description": "Scores an account or contact list against a stated ICP using enrich_company firmographics and enrich_person roles, then explains every score with the fields behind it and sorts rows into fit tiers. Use when someone says \"score this list against our ICP\", \"which of these accounts fit\", \"rank these leads by fit\" or \"prioritize this CSV before outreach\".",
+      "provider": "leadsets",
+      "category": "data",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "ICP fit scoring",
+        "category": "List building",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "enrich_company",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=icp-fit-scoring"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/icp-fit-scoring",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/icp-fit-scoring/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "pr",
+        "icp",
+        "fit",
+        "scoring"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/job-change-detector",
+      "name": "job-change-detector",
+      "description": "Re-checks an existing contact list with Leadsets enrich_person and flags everyone who changed role or company, with the new title, new company and a labelled work email when one exists. Plans the run with get_usage so large lists stay inside limits. Use when someone says \"who on this list changed jobs\", \"check for job changes\", \"refresh my contacts\" or \"flag people who left\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Job-change detector",
+        "category": "Enrichment",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=job-change-detector"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/job-change-detector",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/job-change-detector/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "job",
+        "change",
+        "detector"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/list-cleaner",
+      "name": "list-cleaner",
+      "description": "Verifies every address on an email list with Leadsets verify_email and returns four segments: send-safe (verified), catch-all, unknown and invalid, each with a confidence score and checked date. Dedupes first and plans the run against limits. Use when someone says \"clean this list before I send\", \"verify these emails\", \"check this CSV for bounces\" or \"flag catch-alls separately\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Clean a list before sending",
+        "category": "Email verification",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=list-cleaner"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/list-cleaner",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/list-cleaner/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "email",
+        "list",
+        "cleaner"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/lookalike-accounts",
+      "name": "lookalike-accounts",
+      "description": "Starts from a short list of your best customers, enriches each domain with enrich_company, turns their shared firmographics into filters, and finds new companies that look like them with search_companies. Returns a ranked account list with match reasons, existing customers removed. Use when someone asks for lookalike accounts, companies like our best customers, more accounts like these, or an account list from customer domains.",
+      "provider": "leadsets",
+      "category": "creative",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Lookalike accounts",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "enrich_company",
+          "search_companies"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=lookalike-accounts"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/lookalike-accounts",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/lookalike-accounts/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "art",
+        "lookalike",
+        "accounts"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/multi-client-icp-runner",
+      "name": "multi-client-icp-runner",
+      "description": "Runs a saved ICP for each agency client through search_people, enrich_person and verify_email, splits the work across usage windows, and delivers one deduplicated, verified list per client with catch-alls and unknowns segmented. Use when an agency asks to run client ICPs, refresh lists for all clients, build this week's lists per client, or run the multi-client batch.",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Multi-client ICP runner",
+        "category": "Agency workflows",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "search_people",
+          "enrich_person",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=multi-client-icp-runner"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/multi-client-icp-runner",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/multi-client-icp-runner/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "cli",
+        "email",
+        "multi",
+        "client",
+        "icp",
+        "runner"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/n8n-inbound-enrich",
+      "name": "n8n-inbound-enrich",
+      "description": "Enriches every new inbound form fill coming through n8n with Leadsets enrich_person and enrich_company, scores each lead against your ICP with reasons, and routes good-fit leads to sales while holding the rest for nurture. Use when someone says \"enrich our form fills in n8n\", \"route inbound leads to sales\", \"score new demo requests\" or \"add firmographics to new signups\".",
+      "provider": "leadsets",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "n8n inbound lead enrichment",
+        "category": "Outreach handoff",
+        "outcome": "Launch outreach",
+        "tools": [
+          "get_usage",
+          "enrich_person",
+          "enrich_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=n8n-inbound-enrich"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/n8n-inbound-enrich",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/n8n-inbound-enrich/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "n8n",
+        "inbound",
+        "enrich"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/names-to-prospects",
+      "name": "names-to-prospects",
+      "description": "Turns a list of names and companies, such as event attendees, webinar sign-ups or booth scans, into matched and enriched contacts with current role, company and a verified work email when one exists. Flags ambiguous, missing and moved people instead of guessing. Use when someone says \"enrich these attendees\", \"turn this sign-up list into contacts\" or \"find emails for these names\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Names to prospects",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "search_people",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=names-to-prospects"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/names-to-prospects",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/names-to-prospects/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "email",
+        "names",
+        "prospects"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/new-leader-alerts",
+      "name": "new-leader-alerts",
+      "description": "Watches a list of target accounts for new VP and C-level leaders by comparing each run against a saved snapshot, confirms every new name with enrich_person and returns alerts with verified emails. Use when someone asks to track new executives, spot leadership changes, find new VPs at target accounts, or watch accounts for a new buyer.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "New leader alerts",
+        "category": "Hiring signals",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "search_people",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=new-leader-alerts"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/new-leader-alerts",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/new-leader-alerts/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "new",
+        "leader",
+        "alerts"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/outbound-prospect-list",
+      "name": "outbound-prospect-list",
+      "description": "Turns a plain-language ICP into a send-ready B2B prospect list. Confirms the ICP, checks Leadsets limits, finds matching accounts and people with match reasons, enriches each person, verifies emails, and exports verified, catch-all and unconfirmed contacts as separate segments. Use when someone asks to build a prospect list, find leads matching an ICP, or get N contacts with verified emails.",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Build an outbound prospect list",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "search_companies",
+          "search_people",
+          "enrich_person",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=outbound-prospect-list"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/outbound-prospect-list",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/outbound-prospect-list/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "email",
+        "outbound",
+        "prospect",
+        "list"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/partner-directory-accounts",
+      "name": "partner-directory-accounts",
+      "description": "Reads a public partner, integrations or marketplace directory with scrape_company, extracts every listed company and its domain, then fills industry, headcount band, location and stack with enrich_company. Returns a deduplicated, sourced account list. Use when someone says \"turn this partner page into accounts\", \"list every company in this integrations directory\" or \"who is in their app marketplace\".",
+      "provider": "leadsets",
+      "category": "creative",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Partner directory to account list",
+        "category": "Web scraping",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "scrape_company",
+          "enrich_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=partner-directory-accounts"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/partner-directory-accounts",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/partner-directory-accounts/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "art",
+        "extract",
+        "partner",
+        "directory",
+        "accounts"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/pipedrive-lead-enrich",
+      "name": "pipedrive-lead-enrich",
+      "description": "Enriches new Pipedrive leads with current role, company firmographics and a verified work email using Leadsets enrich_person and enrich_company, then writes the results back through the agent's Pipedrive connection with status labels. Use when someone says \"enrich my new Pipedrive leads\", \"fill missing emails in Pipedrive\" or \"add titles and company data to Pipedrive leads\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Pipedrive lead enrichment",
+        "category": "CRM hygiene",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_person",
+          "enrich_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=pipedrive-lead-enrich"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/pipedrive-lead-enrich",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/pipedrive-lead-enrich/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "pipedrive",
+        "lead",
+        "enrich"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/positioning-snapshot",
+      "name": "positioning-snapshot",
+      "description": "Reads a company's own public pages with scrape_company and returns a short positioning snapshot: what it sells, how it prices, who it sells to and how it describes itself, with each claim tied to the page it came from. Use when someone asks what a company does, who it sells to, how it prices, or wants a positioning snapshot or quick read of a domain before outreach.",
+      "provider": "leadsets",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Positioning snapshot",
+        "category": "Company research",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "scrape_company"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=positioning-snapshot"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/positioning-snapshot",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/positioning-snapshot/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "positioning",
+        "snapshot"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/pre-send-check",
+      "name": "pre-send-check",
+      "description": "Runs a final verify_email pass on every contact in a loaded Instantly, Smartlead or LinkedCamp campaign, labels each address verified, catch-all, unknown or invalid, and pauses risky contacts before launch. Use when someone says \"check this campaign before I send\", \"pre-send check\", \"verify my sequence list\" or \"pause bad emails before launch\".",
+      "provider": "leadsets",
+      "category": "creative",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Pre-send campaign check",
+        "category": "Email verification",
+        "outcome": "Launch outreach",
+        "tools": [
+          "get_usage",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=pre-send-check"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/pre-send-check",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/pre-send-check/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "art",
+        "email",
+        "pre",
+        "send",
+        "check"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/push-to-linkedcamp",
+      "name": "push-to-linkedcamp",
+      "description": "Builds or takes a prospect list, confirms each person's current role and verified work email with Leadsets search_people and enrich_person, and loads the send-ready leads into a LinkedCamp campaign with catch-alls held apart. Use when someone asks to push leads to LinkedCamp, load a list into a LinkedCamp campaign, or send prospects to LinkedCamp.",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Push a list to LinkedCamp",
+        "category": "Outreach handoff",
+        "outcome": "Launch outreach",
+        "tools": [
+          "get_usage",
+          "search_people",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=push-to-linkedcamp"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/push-to-linkedcamp",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/push-to-linkedcamp/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "art",
+        "email",
+        "push",
+        "linkedcamp"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/push-to-sequencer",
+      "name": "push-to-sequencer",
+      "description": "Verifies a prospect list with Leadsets verify_email, segments it into verified, catch-all, unknown and invalid, maps custom fields, and loads the send-safe segments into an Instantly or Smartlead campaign or import-ready CSVs. Use when someone says push to Instantly, load into Smartlead, send this list to my sequencer, or import these leads into a campaign.",
+      "provider": "leadsets",
+      "category": "creative",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Push to Instantly or Smartlead",
+        "category": "Outreach handoff",
+        "outcome": "Launch outreach",
+        "tools": [
+          "get_usage",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=push-to-sequencer"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/push-to-sequencer",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/push-to-sequencer/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "pr",
+        "art",
+        "email",
+        "push",
+        "sequencer"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/role-address-filter",
+      "name": "role-address-filter",
+      "description": "Flags role and shared inboxes such as info@, sales@ and support@ in a contact list, verifies every address with verify_email, and uses search_people to find a named person at each company behind those inboxes. Returns a cleaned list with honest email labels. Use when someone asks to remove generic inboxes, replace info@ addresses with real people, or find who sits behind sales@ before a campaign.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Role-address filter",
+        "category": "Email verification",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "verify_email",
+          "search_people"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=role-address-filter"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/role-address-filter",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/role-address-filter/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "role",
+        "address",
+        "filter"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/salesforce-title-refresh",
+      "name": "salesforce-title-refresh",
+      "description": "Refreshes job titles and seniority on Salesforce contacts with Leadsets enrich_person, writes back only confirmed same-company changes, flags people who moved companies, and logs every old and new value with its checked date. Use when someone asks to refresh Salesforce titles, fix stale job titles, update contact seniority, or audit titles before a sequence.",
+      "provider": "leadsets",
+      "category": "devops",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Salesforce title refresh",
+        "category": "CRM hygiene",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=salesforce-title-refresh"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/salesforce-title-refresh",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/salesforce-title-refresh/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "salesforce",
+        "title",
+        "refresh"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/search-b2b-prospects",
+      "name": "search-b2b-prospects",
+      "description": "Finds B2B people by title, function, seniority, country, company size and industry with the Leadsets search_people tool, and returns a ranked table that shows why each person matched. It plans the run against search limits and probes the filters first. Use when someone asks to search prospects, find people matching a persona, pull a list of VPs or heads of a function, or see who fits an ICP before enriching.",
+      "provider": "leadsets",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Search B2B prospects",
+        "category": "Prospecting",
+        "outcome": "Find new prospects",
+        "tools": [
+          "get_usage",
+          "search_people"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=search-b2b-prospects"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/search-b2b-prospects",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/search-b2b-prospects/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "search",
+        "b2b",
+        "prospects"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/signal-slack-alerts",
+      "name": "signal-slack-alerts",
+      "description": "Watches a list of target accounts for new hiring and leadership signals and posts a short, deduplicated alert for each one to a Slack channel. Reads careers pages with scrape_jobs and re-checks tracked leaders with enrich_person. Use when someone asks to get Slack alerts for hiring signals, watch target accounts, or flag new leaders and job changes at named accounts.",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Signal alerts to Slack",
+        "category": "Outreach handoff",
+        "outcome": "Research accounts and timing",
+        "tools": [
+          "get_usage",
+          "scrape_jobs",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=signal-slack-alerts"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/signal-slack-alerts",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/signal-slack-alerts/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "slack",
+        "signal",
+        "alerts"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/stale-record-audit",
+      "name": "stale-record-audit",
+      "description": "Re-checks CRM or CSV contacts with enrich_person and flags everyone whose title or company no longer matches the record, so reps stop sequencing people who moved on. Reports changes with checked dates and leaves write-back for your approval. Use when someone asks to audit stale contacts, find job changes before a sequence, check whether titles are still current, or clean up outdated CRM records.",
+      "provider": "leadsets",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Stale record audit",
+        "category": "CRM hygiene",
+        "outcome": "Keep your CRM clean",
+        "tools": [
+          "get_usage",
+          "enrich_person"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=stale-record-audit"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/stale-record-audit",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/stale-record-audit/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "csv",
+        "pr",
+        "ci",
+        "stale",
+        "record",
+        "audit"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/team-page-to-contacts",
+      "name": "team-page-to-contacts",
+      "description": "Reads a public company team or about page with scrape_company, pulls out the people listed, enriches each one with enrich_person and checks every email's status, returning a contact list segmented by verification label. Use when someone says \"get contacts from this team page\", \"who works at parcelry.co and what are their emails\", or \"turn this about page into a list\".",
+      "provider": "leadsets",
+      "category": "enterprise",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Team page to contacts",
+        "category": "Web scraping",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage",
+          "scrape_company",
+          "enrich_person",
+          "verify_email"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=team-page-to-contacts"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/team-page-to-contacts",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/team-page-to-contacts/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "email",
+        "team",
+        "page",
+        "contacts"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
+    {
+      "id": "leadsets/usage-planner",
+      "name": "usage-planner",
+      "description": "Checks remaining Leadsets limits with get_usage, estimates what a job will spend, and splits big search, enrichment, verification or scrape jobs into batches that fit the eight-hour and weekly windows, so runs never stall halfway. Use when someone says \"plan this run\", \"will this fit my limits\", \"how much do I have left\" or \"split this job\", or before any large list job.",
+      "provider": "leadsets",
+      "category": "ml-ai",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-12-06T15:14:08Z",
+      "metadata": {
+        "title": "Usage planner",
+        "category": "Usage and ops",
+        "outcome": "Get verified contact data",
+        "tools": [
+          "get_usage"
+        ],
+        "version": "1.0",
+        "author": "Leadsets",
+        "homepage": "https://www.leadsets.ai/skills?utm_source=github&utm_medium=leadsets-skills&utm_campaign=usage-planner"
+      },
+      "source": {
+        "repo": "https://github.com/leadsets/leadsets-skills",
+        "path": "skills/usage-planner",
+        "skill_md_url": "https://raw.githubusercontent.com/leadsets/leadsets-skills/main/skills/usage-planner/SKILL.md",
+        "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "usage",
+        "planner"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 22,
+      "maintenance_status": "active",
+      "quality_score": 60,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
     {
       "id": "markstream/markstream-angular",
       "name": "markstream-angular",
@@ -22,7 +2411,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-angular",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-angular/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -35,12 +2424,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-custom-components",
@@ -56,7 +2445,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-custom-components",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-custom-components/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": true,
@@ -70,12 +2459,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 57,
+      "days_since_update": 58,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-install",
@@ -91,7 +2480,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-install",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-install/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": true,
@@ -105,12 +2494,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 57,
+      "days_since_update": 58,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-migration",
@@ -126,7 +2515,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-migration",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-migration/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": true,
@@ -142,12 +2531,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-nuxt",
@@ -163,7 +2552,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-nuxt",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-nuxt/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -177,12 +2566,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-react",
@@ -198,7 +2587,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-react",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-react/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -213,12 +2602,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-solid",
@@ -234,7 +2623,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-solid",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-solid/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -249,12 +2638,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 13,
+      "days_since_update": 14,
       "maintenance_status": "active",
       "quality_score": 60,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-svelte",
@@ -270,7 +2659,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-svelte",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-svelte/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -283,12 +2672,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-vue",
@@ -304,7 +2693,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-vue",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -317,12 +2706,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-vue2",
@@ -338,7 +2727,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-vue2",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -354,12 +2743,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-vue2-cli",
@@ -375,7 +2764,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-vue2-cli",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-cli/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -392,12 +2781,12 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
     },
     {
       "id": "markstream/markstream-vue2-vite",
@@ -413,7 +2802,7 @@
         "repo": "https://github.com/Simon-He95/markstream-vue",
         "path": ".agents/skills/markstream-vue2-vite",
         "skill_md_url": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/.agents/skills/markstream-vue2-vite/SKILL.md",
-        "commit_sha": "81409b8457124713464899121aa02cef8b4acd65"
+        "commit_sha": "b98302c8489b64b1dc188dafdc1487fc68375b9a"
       },
       "has_scripts": false,
       "has_references": false,
@@ -427,12 +2816,775 @@
       "duplicate_annotation": null,
       "duplicate_of": null,
       "duplicate_similarity": null,
-      "days_since_update": 109,
+      "days_since_update": 110,
       "maintenance_status": "maintained",
       "quality_score": 50,
       "skill_type": "full",
       "requires_mcp": false,
-      "github_stars": 3069
+      "github_stars": 3073
+    },
+    {
+      "id": "neondatabase/neon",
+      "name": "neon",
+      "description": "Overview of Neon, a complete set of cloud backend primitives around Lakebase Postgres: Auth, Object Storage, Functions, the AI Gateway, and Realtime. Start here to choose Neon for undecided login, files, APIs, and LLM calls, set up the CLI or MCP server, and follow the branch-first workflow. Use when building an app or backend on Neon, or when \"Neon\" or \"Lakebase Postgres\" is mentioned. Child skill neon-postgres wins for an existing DATABASE_URL, SQL, schema, inspect, or search. Child skill neon-auth wins for login, users, sessions, identity routing, and Managed Better Auth setup. Child skill neon-realtime wins for live queries in reactive apps and agents. Also use for object storage, S3, buckets, serverless functions, function triggers, cron, AI gateway, LLM calls, realtime, logs, Loki, Grafana, observability, postgres, database, backend, Claimable Neon, neon.new, a no-signup database, or pairing Neon with Upstash for cache, Redis, rate limiting, queues, or background jobs. Don't use for non-Neon backends.",
+      "provider": "neondatabase",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-22T21:03:19Z",
+      "metadata": {
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon/SKILL.md",
+        "commit_sha": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "api",
+        "mcp",
+        "cli",
+        "art",
+        "neon"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 5,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 130
+    },
+    {
+      "id": "neondatabase/neon-ai-gateway",
+      "name": "neon-ai-gateway",
+      "description": "One API and one credential for frontier and open-source LLMs and embedding models, built into your Neon branch and powered by Databricks. Use when a user wants to call an LLM, generate embeddings, add AI/chat/an agent to their app, route between model providers (OpenAI, Anthropic, Google/Gemini, Meta, Alibaba, and more), or avoid juggling separate provider API keys and accounts \u2014 especially when they already use Neon and want AI requests to branch with their project. Works with the OpenAI SDK, Anthropic SDK, google-genai, the Vercel AI SDK, and Mastra by changing only the base URL. Triggers include \"call an LLM\", \"add AI to my app\", \"chat completion\", \"model routing\", \"LLM proxy/gateway\", \"one API for all models\", \"use Claude/GPT/Gemini\", \"AI SDK\", \"Mastra agent\", \"Neon AI Gateway\", \"generate embeddings\", \"generate images\", and \"log/rate-limit AI calls\". Don't use for training or hosting models.",
+      "provider": "neondatabase",
+      "category": "ml-ai",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-27T17:26:09Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-ai-gateway"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-ai-gateway",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-ai-gateway/SKILL.md",
+        "commit_sha": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "api",
+        "neon",
+        "gateway"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 130
+    },
+    {
+      "id": "neondatabase/neon-auth",
+      "name": "neon-auth",
+      "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, OAuth server for MCP or third-party OAuth clients, passkeys, MFA, trusted domains, invalid domain, and @neon/auth. No existing identity: default to Managed Better Auth. Keep working Better Auth, Clerk, Supabase Auth, or another IdP. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth on a Neon Function or the existing app host. Also use for auth APIs in @neon/neon-js. Don't use for setting up or debugging non-Neon auth providers.",
+      "provider": "neondatabase",
+      "category": "integrations",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-22T21:03:19Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-auth"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-auth",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-auth/SKILL.md",
+        "commit_sha": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "api",
+        "mcp",
+        "cli",
+        "art",
+        "email",
+        "neon",
+        "auth"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 5,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 130
+    },
+    {
+      "id": "neondatabase/neon-functions",
+      "name": "neon-functions",
+      "description": "Use Neon Functions to build or deploy a JavaScript or TypeScript backend on a Neon branch. Reuse an existing backend unless a separate service is needed. Use for a frontend's first API, CRUD endpoints, webhook handlers, and server-side calls that need a private API key. Also use for long-running Node.js requests, streaming agents, WebSocket and server-sent events (SSE) servers, Discord bots, and MCP servers. Function Triggers run a handler on a cron schedule or an Object Storage upload. Triggers include \"serverless function\", \"deploy an API\", \"scheduled function\", \"on upload\", \"function timeout\", \"function logs\", \"Neon Compute\", \"DDoS protection\", \"rate limiting\", and \"production hardening\". Don't use for live UIs over database rows; use neon-realtime.",
+      "provider": "neondatabase",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-22T21:03:19Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-functions"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-functions",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-functions/SKILL.md",
+        "commit_sha": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "api",
+        "mcp",
+        "neon",
+        "functions"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 5,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 130
+    },
+    {
+      "id": "neondatabase/neon-object-storage",
+      "name": "neon-object-storage",
+      "description": "S3-compatible object storage that branches with your database, so each branch gets its own copy of the files and the rows that point at them. Use when a user wants object storage, a bucket, blob/file storage, or somewhere to put uploads, images, documents, avatars, or user-generated files for their app or agent \u2014 especially when they already use (or are setting up) Lakebase Postgres and don't want to add a separate storage provider like AWS S3, Cloudflare R2, or Supabase Storage. Triggers include \"object storage\", \"bucket\", \"blob storage\", \"file storage\", \"store uploads/images/files\", \"S3-compatible storage\", \"presigned URL\", \"where do I put files\", \"storage logs\", \"bucket logs\", \"CDN in front of object storage\", \"Neon Object Storage\", \"Neon Storage\", and \"storage that branches with my database\". Don't use for storage providers outside Neon.",
+      "provider": "neondatabase",
+      "category": "data",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-22T21:03:19Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-object-storage"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-object-storage",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-object-storage/SKILL.md",
+        "commit_sha": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "ci",
+        "cd",
+        "document",
+        "neon",
+        "object",
+        "storage"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 5,
+      "maintenance_status": "active",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 130
+    },
+    {
+      "id": "neondatabase/neon-postgres",
+      "name": "neon-postgres",
+      "description": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, Postgres roles, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", \"least-privilege role\", \"CREATE ROLE\", high database bills, network transfer or egress, Free plan limits or compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\". Don't use for SQLite or MySQL.",
+      "provider": "neondatabase",
+      "category": "data",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-27T17:26:28Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-postgres"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-postgres",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-postgres/SKILL.md",
+        "commit_sha": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "neon",
+        "postgres"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 130
+    },
+    {
+      "id": "neondatabase/neon-realtime",
+      "name": "neon-realtime",
+      "description": "Neon Realtime makes any SQL query live. Build realtime, reactive apps and agents on Lakebase Postgres with live SQL queries and reactivity primitives. Use when app UI or agent state must update live from database rows (dashboards, feeds, collaboration, multi-user or multi-device sync), for optimistic mutations, or to replace polling or other realtime sync systems. Triggers include \"live query\", \"subscribe\", \"sync engine\", \"useLiveQuery\", \"TanStack DB\", \"optimistic updates\", \"@neon/realtime\". Don't use for push that doesn't come from database rows (presence, typing, LLM streams); use neon-functions.",
+      "provider": "neondatabase",
+      "category": "data",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-22T21:03:19Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-realtime"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-realtime",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-realtime/SKILL.md",
+        "commit_sha": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "neon",
+        "realtime"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 5,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 130
+    },
+    {
+      "id": "remotion/remotion-best-practices",
+      "name": "remotion-best-practices",
+      "description": "Router for all Remotion skills",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-best-practices",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "remotion",
+        "best",
+        "practices"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-captions",
+      "name": "remotion-captions",
+      "description": "Add and style captions",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-captions",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-captions/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "captions"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-create",
+      "name": "remotion-create",
+      "description": "Create a new Remotion video",
+      "provider": "remotion",
+      "category": "creative",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-create",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-create/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "create"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-docs",
+      "name": "remotion-docs",
+      "description": "Search Remotion documentation",
+      "provider": "remotion",
+      "category": "documents",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-docs",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-docs/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "document",
+        "remotion",
+        "docs"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-elements",
+      "name": "remotion-elements",
+      "description": "Find and import elements other people have shared",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-elements",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-elements/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "elements"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-interactivity",
+      "name": "remotion-interactivity",
+      "description": "Structure markup so it becomes editable in Remotion Studio",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-interactivity",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-interactivity/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "interactivity"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-license",
+      "name": "remotion-license",
+      "description": "Learn about Remotion's License and buy a Company License",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-license",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-license/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "license"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-maps",
+      "name": "remotion-maps",
+      "description": "Create map videos",
+      "provider": "remotion",
+      "category": "creative",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-maps",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-maps/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "maps"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-markup",
+      "name": "remotion-markup",
+      "description": "Best practices for writing Remotion markup",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-markup",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-markup/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "remotion",
+        "markup"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-multimedia",
+      "name": "remotion-multimedia",
+      "description": "Interacting with Mediabunny",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-multimedia",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-multimedia/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "multimedia"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-render",
+      "name": "remotion-render",
+      "description": "Export as video, audio or still",
+      "provider": "remotion",
+      "category": "creative",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-render",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-render/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "render"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-saas",
+      "name": "remotion-saas",
+      "description": "Build an app with Remotion",
+      "provider": "remotion",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-saas",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-saas/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "saas"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-studio",
+      "name": "remotion-studio",
+      "description": "Preview and edit your video",
+      "provider": "remotion",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-studio",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-studio/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "pr",
+        "remotion",
+        "studio"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
+    },
+    {
+      "id": "remotion/remotion-upgrade",
+      "name": "remotion-upgrade",
+      "description": "Upgrade Remotion and skills",
+      "provider": "remotion",
+      "category": "other",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-28T09:48:51Z",
+      "metadata": {},
+      "source": {
+        "repo": "https://github.com/remotion-dev/skills",
+        "path": "skills/remotion-upgrade",
+        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-upgrade/SKILL.md",
+        "commit_sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3"
+      },
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": true,
+      "tags": [
+        "remotion",
+        "upgrade"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 10478
     },
     {
       "id": "akii-seo-ai-search-optimizer/ai-visibility",
@@ -1948,288 +5100,6 @@
       "skill_type": "full",
       "requires_mcp": false,
       "github_stars": 2166
-    },
-    {
-      "id": "neondatabase/neon",
-      "name": "neon",
-      "description": "Overview of Neon, a complete set of cloud backend primitives around Lakebase Postgres: Auth, Object Storage, Functions, the AI Gateway, and Realtime. Start here to choose Neon for undecided login, files, APIs, and LLM calls, set up the CLI or MCP server, and follow the branch-first workflow. Use when building an app or backend on Neon, or when \"Neon\" or \"Lakebase Postgres\" is mentioned. Child skill neon-postgres wins for an existing DATABASE_URL, SQL, schema, inspect, or search. Child skill neon-auth wins for login, users, sessions, identity routing, and Managed Better Auth setup. Child skill neon-realtime wins for live queries in reactive apps and agents. Also use for object storage, S3, buckets, serverless functions, function triggers, cron, AI gateway, LLM calls, realtime, logs, Loki, Grafana, observability, postgres, database, backend, Claimable Neon, neon.new, a no-signup database, or pairing Neon with Upstash for cache, Redis, rate limiting, queues, or background jobs. Don't use for non-Neon backends.",
-      "provider": "neondatabase",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-22T21:03:19Z",
-      "metadata": {
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon/SKILL.md",
-        "commit_sha": "5f2ade383126f871c904c69c166b07026709302a"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "ci",
-        "api",
-        "mcp",
-        "cli",
-        "art",
-        "neon"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 1,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 131
-    },
-    {
-      "id": "neondatabase/neon-ai-gateway",
-      "name": "neon-ai-gateway",
-      "description": "One API and one credential for frontier and open-source LLMs and embedding models, built into your Neon branch and powered by Databricks. Use when a user wants to call an LLM, generate embeddings, add AI/chat/an agent to their app, route between model providers (OpenAI, Anthropic, Google/Gemini, Meta, Alibaba, and more), or avoid juggling separate provider API keys and accounts \u2014 especially when they already use Neon and want AI requests to branch with their project. Works with the OpenAI SDK, Anthropic SDK, google-genai, the Vercel AI SDK, and Mastra by changing only the base URL. Triggers include \"call an LLM\", \"add AI to my app\", \"chat completion\", \"model routing\", \"LLM proxy/gateway\", \"one API for all models\", \"use Claude/GPT/Gemini\", \"AI SDK\", \"Mastra agent\", \"Neon AI Gateway\", \"generate embeddings\", \"generate images\", and \"log/rate-limit AI calls\". Don't use for training or hosting models.",
-      "provider": "neondatabase",
-      "category": "ml-ai",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-22T21:03:19Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-ai-gateway"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-ai-gateway",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-ai-gateway/SKILL.md",
-        "commit_sha": "5f2ade383126f871c904c69c166b07026709302a"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "ci",
-        "api",
-        "neon",
-        "gateway"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 1,
-      "maintenance_status": "active",
-      "quality_score": 70,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 131
-    },
-    {
-      "id": "neondatabase/neon-auth",
-      "name": "neon-auth",
-      "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, OAuth server for MCP or third-party OAuth clients, passkeys, MFA, trusted domains, invalid domain, and @neon/auth. No existing identity: default to Managed Better Auth. Keep working Better Auth, Clerk, Supabase Auth, or another IdP. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth on a Neon Function or the existing app host. Also use for auth APIs in @neon/neon-js. Don't use for setting up or debugging non-Neon auth providers.",
-      "provider": "neondatabase",
-      "category": "integrations",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-22T21:03:19Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-auth"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-auth",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-auth/SKILL.md",
-        "commit_sha": "5f2ade383126f871c904c69c166b07026709302a"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "api",
-        "mcp",
-        "cli",
-        "art",
-        "email",
-        "neon",
-        "auth"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 1,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 131
-    },
-    {
-      "id": "neondatabase/neon-functions",
-      "name": "neon-functions",
-      "description": "Use Neon Functions to build or deploy a JavaScript or TypeScript backend on a Neon branch. Reuse an existing backend unless a separate service is needed. Use for a frontend's first API, CRUD endpoints, webhook handlers, and server-side calls that need a private API key. Also use for long-running Node.js requests, streaming agents, WebSocket and server-sent events (SSE) servers, Discord bots, and MCP servers. Function Triggers run a handler on a cron schedule or an Object Storage upload. Triggers include \"serverless function\", \"deploy an API\", \"scheduled function\", \"on upload\", \"function timeout\", \"function logs\", \"Neon Compute\", \"DDoS protection\", \"rate limiting\", and \"production hardening\". Don't use for live UIs over database rows; use neon-realtime.",
-      "provider": "neondatabase",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-22T21:03:19Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-functions"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-functions",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-functions/SKILL.md",
-        "commit_sha": "5f2ade383126f871c904c69c166b07026709302a"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "api",
-        "mcp",
-        "neon",
-        "functions"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 1,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 131
-    },
-    {
-      "id": "neondatabase/neon-object-storage",
-      "name": "neon-object-storage",
-      "description": "S3-compatible object storage that branches with your database, so each branch gets its own copy of the files and the rows that point at them. Use when a user wants object storage, a bucket, blob/file storage, or somewhere to put uploads, images, documents, avatars, or user-generated files for their app or agent \u2014 especially when they already use (or are setting up) Lakebase Postgres and don't want to add a separate storage provider like AWS S3, Cloudflare R2, or Supabase Storage. Triggers include \"object storage\", \"bucket\", \"blob storage\", \"file storage\", \"store uploads/images/files\", \"S3-compatible storage\", \"presigned URL\", \"where do I put files\", \"storage logs\", \"bucket logs\", \"CDN in front of object storage\", \"Neon Object Storage\", \"Neon Storage\", and \"storage that branches with my database\". Don't use for storage providers outside Neon.",
-      "provider": "neondatabase",
-      "category": "data",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-22T21:03:19Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-object-storage"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-object-storage",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-object-storage/SKILL.md",
-        "commit_sha": "5f2ade383126f871c904c69c166b07026709302a"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "ci",
-        "cd",
-        "document",
-        "neon",
-        "object",
-        "storage"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 1,
-      "maintenance_status": "active",
-      "quality_score": 70,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 131
-    },
-    {
-      "id": "neondatabase/neon-postgres",
-      "name": "neon-postgres",
-      "description": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, Postgres roles, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", \"least-privilege role\", \"CREATE ROLE\", high database bills, network transfer or egress, Free plan limits or compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\". Don't use for SQLite or MySQL.",
-      "provider": "neondatabase",
-      "category": "data",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-22T21:03:19Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-postgres"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-postgres",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-postgres/SKILL.md",
-        "commit_sha": "5f2ade383126f871c904c69c166b07026709302a"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "neon",
-        "postgres"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 1,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 131
-    },
-    {
-      "id": "neondatabase/neon-realtime",
-      "name": "neon-realtime",
-      "description": "Neon Realtime makes any SQL query live. Build realtime, reactive apps and agents on Lakebase Postgres with live SQL queries and reactivity primitives. Use when app UI or agent state must update live from database rows (dashboards, feeds, collaboration, multi-user or multi-device sync), for optimistic mutations, or to replace polling or other realtime sync systems. Triggers include \"live query\", \"subscribe\", \"sync engine\", \"useLiveQuery\", \"TanStack DB\", \"optimistic updates\", \"@neon/realtime\". Don't use for push that doesn't come from database rows (presence, typing, LLM streams); use neon-functions.",
-      "provider": "neondatabase",
-      "category": "data",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-22T21:03:19Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-realtime"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-realtime",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-realtime/SKILL.md",
-        "commit_sha": "5f2ade383126f871c904c69c166b07026709302a"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "neon",
-        "realtime"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 1,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 131
     },
     {
       "id": "anthropics/academy-guide",
@@ -14045,487 +16915,6 @@
       "skill_type": "full",
       "requires_mcp": true,
       "github_stars": 1268
-    },
-    {
-      "id": "remotion/remotion-best-practices",
-      "name": "remotion-best-practices",
-      "description": "Router for all Remotion skills",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-best-practices",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "remotion",
-        "best",
-        "practices"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-captions",
-      "name": "remotion-captions",
-      "description": "Add and style captions",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-captions",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-captions/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "captions"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-create",
-      "name": "remotion-create",
-      "description": "Create a new Remotion video",
-      "provider": "remotion",
-      "category": "creative",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-create",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-create/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "create"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-docs",
-      "name": "remotion-docs",
-      "description": "Search Remotion documentation",
-      "provider": "remotion",
-      "category": "documents",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-docs",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-docs/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "document",
-        "remotion",
-        "docs"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-elements",
-      "name": "remotion-elements",
-      "description": "Find and import elements other people have shared",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-elements",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-elements/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "elements"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-interactivity",
-      "name": "remotion-interactivity",
-      "description": "Structure markup so it becomes editable in Remotion Studio",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-interactivity",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-interactivity/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "interactivity"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-license",
-      "name": "remotion-license",
-      "description": "Learn about Remotion's License and buy a Company License",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-license",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-license/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "license"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-maps",
-      "name": "remotion-maps",
-      "description": "Create map videos",
-      "provider": "remotion",
-      "category": "creative",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-maps",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-maps/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "maps"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-markup",
-      "name": "remotion-markup",
-      "description": "Best practices for writing Remotion markup",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-markup",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-markup/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "remotion",
-        "markup"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-multimedia",
-      "name": "remotion-multimedia",
-      "description": "Interacting with Mediabunny",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-multimedia",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-multimedia/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "multimedia"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-render",
-      "name": "remotion-render",
-      "description": "Export as video, audio or still",
-      "provider": "remotion",
-      "category": "creative",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-render",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-render/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "render"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-saas",
-      "name": "remotion-saas",
-      "description": "Build an app with Remotion",
-      "provider": "remotion",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-saas",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-saas/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "saas"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-studio",
-      "name": "remotion-studio",
-      "description": "Preview and edit your video",
-      "provider": "remotion",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-studio",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-studio/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "pr",
-        "remotion",
-        "studio"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
-    },
-    {
-      "id": "remotion/remotion-upgrade",
-      "name": "remotion-upgrade",
-      "description": "Upgrade Remotion and skills",
-      "provider": "remotion",
-      "category": "other",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-21T15:11:14Z",
-      "metadata": {},
-      "source": {
-        "repo": "https://github.com/remotion-dev/skills",
-        "path": "skills/remotion-upgrade",
-        "skill_md_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-upgrade/SKILL.md",
-        "commit_sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
-      },
-      "has_scripts": false,
-      "has_references": false,
-      "has_assets": true,
-      "tags": [
-        "remotion",
-        "upgrade"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 9996
     },
     {
       "id": "skillcreatorai/audit-library-health",

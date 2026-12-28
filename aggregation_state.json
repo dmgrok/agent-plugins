@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T12:56:00.266111+00:00",
+  "last_run": "2026-12-28T16:02:20.451111+00:00",
   "provider_commits": {
     "anthropics": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
@@ -35,9 +35,9 @@
     "google-labs-stitch": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
     "better-auth": "20c9e88a5c007461a703f1c213572b073196113e",
     "tinybird": "19a3ec18b2270fb82cc3489eabf122da0706e6a0",
-    "neondatabase": "5f2ade383126f871c904c69c166b07026709302a",
+    "neondatabase": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb",
     "fal-ai": "d002845b98ab6c19757cab9d73f5865407baa940",
-    "remotion": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+    "remotion": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3",
     "nginity": "40b19f35dbeb989f87fae219f700cbc7af635a61",
     "obsidian-plugin": "1cd4466f9a88d89457a72f136eb77a217bc758f1",
     "stream-coding": "42a7cb5ceec5611040d6f2764ee7943e4984345d",
@@ -53,8 +53,9 @@
     "akii-seo-ai-search-optimizer": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
     "justhandledlabs": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083",
     "famulor": "131d7ee0cffc2638678e9db36183c1c27c7eb418",
-    "markstream": "81409b8457124713464899121aa02cef8b4acd65"
+    "markstream": "b98302c8489b64b1dc188dafdc1487fc68375b9a",
+    "leadsets": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
   },
-  "skills_count": 1501,
-  "version": "2026.12.27"
+  "skills_count": 1551,
+  "version": "2026.12.28"
 }

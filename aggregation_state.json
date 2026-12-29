@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-28T16:02:20.451111+00:00",
+  "last_run": "2026-12-29T14:51:34.627533+00:00",
   "provider_commits": {
     "anthropics": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
-    "github": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "github": "ea868734db309b254d2aad21a2e6bc04b71f2304",
     "vercel": "18e8440f8e9eebe072fe1617bf19af957e942a97",
     "huggingface": "a36995947892afcd42e27f168c9d9962f54ff273",
     "skillcreatorai": "0b44cfed6991e3fc24f3166a5c0b8887a017f7dc",
@@ -52,10 +52,10 @@
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43",
     "akii-seo-ai-search-optimizer": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
     "justhandledlabs": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083",
-    "famulor": "131d7ee0cffc2638678e9db36183c1c27c7eb418",
-    "markstream": "b98302c8489b64b1dc188dafdc1487fc68375b9a",
+    "famulor": "e8ba1064821d614ecdfa56df4e3c94ce2a03a490",
+    "markstream": "95bb25b79f4efa5d8034baa2f42718bcda8fe52b",
     "leadsets": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
   },
   "skills_count": 1551,
-  "version": "2026.12.28"
+  "version": "2026.12.29"
 }

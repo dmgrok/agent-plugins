@@ -138,11 +138,11 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 ## Plugins Listing
 
 <!-- AUTO-GENERATED SKILLS TABLE START -->
-**1551 skills across 56 providers · v2026.12.28**
+**1551 skills across 56 providers · v2026.12.29**
 
 [Browse the full catalog →](https://dmgrok.github.io/agent-plugins/)
 
-**Maintenance:** 421 active · 724 maintained · 388 stale · 17 abandoned · 1 unknown
+**Maintenance:** 416 active · 725 maintained · 392 stale · 17 abandoned · 1 unknown
 
 ### Featured skills (top 30 by quality score)
 
@@ -163,7 +163,6 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 | [coding-agent-rollout](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/coding-agent-rollout/skills/coding-agent-rollout/SKILL.md) | nginity | 90/100 | active |
 | [commit-craft](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/commit-craft/skills/commit-craft/SKILL.md) | nginity | 90/100 | active |
 | [content-production](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/marketing-skill/skills/content-production/SKILL.md) | nginity | 90/100 | active |
-| [copilot-pr-autopilot](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/copilot-pr-autopilot/SKILL.md) | github | 90/100 | maintained |
 | [copilot-studio-agent-review](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/copilot-studio-agent-review/SKILL.md) | github | 90/100 | active |
 | [cra-readiness](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/cra-readiness/skills/cra-readiness/SKILL.md) | nginity | 90/100 | active |
 | [daily-focus-board](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/daily-focus-board/SKILL.md) | github | 90/100 | maintained |
@@ -178,6 +177,7 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 | [figma-create-design-system-rules](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma-create-design-system-rules/SKILL.md) | openai | 90/100 | maintained |
 | [figma-generate-library](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma-generate-library/SKILL.md) | openai | 90/100 | maintained |
 | [figure-view](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/figure-view/SKILL.md) | nginity | 90/100 | active |
+| [financial-analyst](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/finance/skills/financial-analyst/SKILL.md) | nginity | 90/100 | active |
 
 <!-- AUTO-GENERATED SKILLS TABLE END -->
 

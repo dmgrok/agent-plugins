@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Installable agent skills from the Agent Plugins catalog.",
-    "version": "2026.12.29"
+    "version": "2026.12.30"
   },
   "plugins": [
     {
@@ -15641,7 +15641,7 @@
     },
     {
       "name": "justhandledlabs-env-doctor-free",
-      "description": "Diagnose local project environment issues that prevent apps from starting or running. Use when the user says \"why won't this run\", \"check my environment\", \"env doctor\", \"diagnose startup issue\", \"it works on my machine\", or asks for help debugging missing dependencies, runtime versions, port conflicts, .env problems, file permissions, or stopped services.",
+      "description": "Diagnose local project startup problems using runtime, dependency, port, environment-variable and service evidence. Use for environment diagnosis; do not automatically install, start services or modify configuration.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/justhandledlabs/skills.git",
@@ -15651,10 +15651,9 @@
       "skills": [
         "./"
       ],
-      "category": "development",
+      "category": "creative",
       "tags": [
         "pr",
-        "ci",
         "art",
         "env",
         "doctor",
@@ -15748,7 +15747,7 @@
     },
     {
       "name": "justhandledlabs-license-picker",
-      "description": "Generate a LICENSE file for your repo from a chosen license, name, and year. Use when the user says \"add a license to my project\", \"create a LICENSE file\", or \"which open source license\".",
+      "description": "Fill a user-selected bundled license template with holder and year details. Use when the user wants to prepare license text from a chosen option; does not choose a license or provide legal advice.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/justhandledlabs/skills.git",
@@ -15758,7 +15757,7 @@
       "skills": [
         "./"
       ],
-      "category": "other",
+      "category": "ml-ai",
       "tags": [
         "pr",
         "license",
@@ -15767,7 +15766,7 @@
     },
     {
       "name": "justhandledlabs-markdown-table-formatter",
-      "description": "Align messy Markdown tables and normalize their columns, or build a table from CSV. Use when the user says \"fix my markdown table\", \"align this table\", or \"csv to markdown table\".",
+      "description": "Align rectangular Markdown tables with outer pipes, or convert comma/tab-delimited data to a Markdown table. Leaves unsupported table shapes unchanged; review output before writing.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/justhandledlabs/skills.git",
@@ -15779,7 +15778,7 @@
       ],
       "category": "documents",
       "tags": [
-        "csv",
+        "convert",
         "markdown",
         "table",
         "formatter"
@@ -15893,7 +15892,7 @@
     },
     {
       "name": "justhandledlabs-todo-fixme-extractor",
-      "description": "List every TODO, FIXME, HACK, XXX, and BUG comment in your code with file and line. Use when the user says \"list the TODOs in my repo\", \"find tech debt comments\", or \"where are the FIXMEs\".",
+      "description": "Inventory TODO, FIXME, HACK, XXX, BUG and OPTIMIZE markers in parsed comments, with file locations and incomplete-input reporting. Use when the user says \"list the TODOs in my repo\", \"find tech debt comments\", or \"where are the FIXMEs\".",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/justhandledlabs/skills.git",
@@ -15903,7 +15902,7 @@
       "skills": [
         "./"
       ],
-      "category": "development",
+      "category": "data",
       "tags": [
         "extract",
         "todo",

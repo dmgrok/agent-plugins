@@ -1,13 +1,95 @@
 {
   "name": "MCP-Compatible Skills",
   "description": "Skills with MCP integration support, filtered from Agent Skills Directory",
-  "version": "2026.12.29",
-  "generated_at": "2026-12-29T14:51:34.339594+00:00",
+  "version": "2026.12.30",
+  "generated_at": "2026-12-30T13:56:47.197814+00:00",
   "source": "https://github.com/dmgrok/agent-plugins",
   "catalog_url": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/catalog.json",
   "website": "https://dmgrok.github.io/agent-plugins/",
   "total_skills": 90,
   "skills": [
+    {
+      "id": "justhandledlabs/google-connected-apps-preflight-gate",
+      "name": "google-connected-apps-preflight-gate",
+      "description": "Audit an MCP server and Connected Apps listing for Google's preview submission requirements. Use before entering an app in Connected Console, when diagnosing a rejected or incomplete setup, or when checking endpoint transport, domain verification, OAuth discovery, tool annotations and schemas, listing metadata, legal links, and category capability coverage. This is a read-only pre-flight, not a submission or approval guarantee.",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-11-03T23:37:18Z",
+      "metadata": {
+        "version": "1.0.1"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/google-connected-apps-preflight-gate",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/google-connected-apps-preflight-gate/SKILL.md",
+        "commit_sha": "d8fdca741e168e1f7e3d5e7b87cd5c4b7e7ecbf2"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "mcp",
+        "google",
+        "connected",
+        "apps",
+        "preflight",
+        "gate"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 56,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": false,
+      "github_stars": 1
+    },
+    {
+      "id": "justhandledlabs/ubrowser-setup-validator",
+      "name": "ubrowser-setup-validator",
+      "description": "Install, validate, or diagnose the upstream uBrowser MCP runtime and its local Playwright dependencies. Use for missing server files, MCP startup failures, tool-surface checks, or a clean uBrowser setup; do not use for ordinary browser automation.",
+      "provider": "justhandledlabs",
+      "category": "development",
+      "license": "MIT",
+      "compatibility": null,
+      "last_updated_at": "2026-09-01T18:15:28Z",
+      "metadata": {
+        "version": "1.0.0",
+        "author": "JustHandled Labs"
+      },
+      "source": {
+        "repo": "https://github.com/justhandledlabs/skills",
+        "path": "skills/ubrowser-setup-validator",
+        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/ubrowser-setup-validator/SKILL.md",
+        "commit_sha": "d8fdca741e168e1f7e3d5e7b87cd5c4b7e7ecbf2"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "ci",
+        "mcp",
+        "art",
+        "ubrowser",
+        "setup",
+        "validator"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 119,
+      "maintenance_status": "maintained",
+      "quality_score": 70,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 1
+    },
     {
       "id": "famulor/famulor-skill",
       "name": "famulor-skill",
@@ -2282,88 +2364,6 @@
       "skill_type": "full",
       "requires_mcp": false,
       "github_stars": 87
-    },
-    {
-      "id": "justhandledlabs/google-connected-apps-preflight-gate",
-      "name": "google-connected-apps-preflight-gate",
-      "description": "Audit an MCP server and Connected Apps listing for Google's preview submission requirements. Use before entering an app in Connected Console, when diagnosing a rejected or incomplete setup, or when checking endpoint transport, domain verification, OAuth discovery, tool annotations and schemas, listing metadata, legal links, and category capability coverage. This is a read-only pre-flight, not a submission or approval guarantee.",
-      "provider": "justhandledlabs",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-11-03T23:37:18Z",
-      "metadata": {
-        "version": "1.0.1"
-      },
-      "source": {
-        "repo": "https://github.com/justhandledlabs/skills",
-        "path": "skills/google-connected-apps-preflight-gate",
-        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/google-connected-apps-preflight-gate/SKILL.md",
-        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
-      },
-      "has_scripts": true,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "mcp",
-        "google",
-        "connected",
-        "apps",
-        "preflight",
-        "gate"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 52,
-      "maintenance_status": "maintained",
-      "quality_score": 70,
-      "skill_type": "full",
-      "requires_mcp": false,
-      "github_stars": 1
-    },
-    {
-      "id": "justhandledlabs/ubrowser-setup-validator",
-      "name": "ubrowser-setup-validator",
-      "description": "Install, validate, or diagnose the upstream uBrowser MCP runtime and its local Playwright dependencies. Use for missing server files, MCP startup failures, tool-surface checks, or a clean uBrowser setup; do not use for ordinary browser automation.",
-      "provider": "justhandledlabs",
-      "category": "development",
-      "license": "MIT",
-      "compatibility": null,
-      "last_updated_at": "2026-09-01T18:15:28Z",
-      "metadata": {
-        "version": "1.0.0",
-        "author": "JustHandled Labs"
-      },
-      "source": {
-        "repo": "https://github.com/justhandledlabs/skills",
-        "path": "skills/ubrowser-setup-validator",
-        "skill_md_url": "https://raw.githubusercontent.com/justhandledlabs/skills/main/skills/ubrowser-setup-validator/SKILL.md",
-        "commit_sha": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083"
-      },
-      "has_scripts": true,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "ci",
-        "mcp",
-        "art",
-        "ubrowser",
-        "setup",
-        "validator"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 115,
-      "maintenance_status": "maintained",
-      "quality_score": 70,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 1
     },
     {
       "id": "stripe/stripe-bfcm-dashboard",

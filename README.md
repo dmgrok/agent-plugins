@@ -138,11 +138,11 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 ## Plugins Listing
 
 <!-- AUTO-GENERATED SKILLS TABLE START -->
-**1551 skills across 56 providers · v2026.12.29**
+**1551 skills across 56 providers · v2026.12.30**
 
 [Browse the full catalog →](https://dmgrok.github.io/agent-plugins/)
 
-**Maintenance:** 416 active · 725 maintained · 392 stale · 17 abandoned · 1 unknown
+**Maintenance:** 436 active · 718 maintained · 379 stale · 17 abandoned · 1 unknown
 
 ### Featured skills (top 30 by quality score)
 

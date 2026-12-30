@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-29T14:51:34.627533+00:00",
+  "last_run": "2026-12-30T13:56:47.417373+00:00",
   "provider_commits": {
     "anthropics": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
     "github": "ea868734db309b254d2aad21a2e6bc04b71f2304",
     "vercel": "18e8440f8e9eebe072fe1617bf19af957e942a97",
     "huggingface": "a36995947892afcd42e27f168c9d9962f54ff273",
-    "skillcreatorai": "0b44cfed6991e3fc24f3166a5c0b8887a017f7dc",
+    "skillcreatorai": "09738702509ced84add11ce1e56b39c06bb4da50",
     "obra-superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "tapestry": "80e1dc56df74d1cb849ad649c7ead9756e7929bb",
     "sanjay-ai-skills": "c84255839a1bfaa06d681aa528f9b50d70002afb",
@@ -51,11 +51,11 @@
     "unslop": "1528b4384b98dd126e54b8a897cda8cdbced2c63",
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43",
     "akii-seo-ai-search-optimizer": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
-    "justhandledlabs": "1dd713fcb15df3a12a52d5adfb37cc45bf15f083",
+    "justhandledlabs": "d8fdca741e168e1f7e3d5e7b87cd5c4b7e7ecbf2",
     "famulor": "e8ba1064821d614ecdfa56df4e3c94ce2a03a490",
-    "markstream": "95bb25b79f4efa5d8034baa2f42718bcda8fe52b",
+    "markstream": "c79d6cb5b102b045abdaa5f8bb85877b10707bb2",
     "leadsets": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
   },
   "skills_count": 1551,
-  "version": "2026.12.29"
+  "version": "2026.12.30"
 }

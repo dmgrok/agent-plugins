@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Installable agent skills from the Agent Plugins catalog.",
-    "version": "2026.12.30"
+    "version": "2026.12.31"
   },
   "plugins": [
     {
@@ -15827,7 +15827,7 @@
     },
     {
       "name": "justhandledlabs-pipeline-reporter-free",
-      "description": "Generate pipeline reports from CRM CSV exports. Use when the user says \"analyze pipeline\", \"generate pipeline report\", \"forecast from CSV\", \"sales report\", or asks for a sales pipeline summary, weighted forecast, stage forecast, rep performance, opportunity analysis, or CRM export review from deal/opportunity CSV data. This is the single-report, no-CRM-connection version; for 12-month forecasting, CRM API connections, PDF export, and scheduled reports, use pipeline-reporter-pro.",
+      "description": "Turn a CRM CSV into one Markdown pipeline report. Show unassessed deals separately from weighted forecasts. No live CRM connection, PDF service or scheduled delivery is included.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/justhandledlabs/skills.git",
@@ -15837,13 +15837,10 @@
       "skills": [
         "./"
       ],
-      "category": "data",
+      "category": "documents",
       "tags": [
         "pdf",
         "csv",
-        "pr",
-        "api",
-        "analysis",
         "pipeline",
         "reporter",
         "free"
@@ -17194,7 +17191,7 @@
     },
     {
       "name": "neondatabase-neon",
-      "description": "Overview of Neon, a complete set of cloud backend primitives around Lakebase Postgres: Auth, Object Storage, Functions, the AI Gateway, and Realtime. Start here to choose Neon for undecided login, files, APIs, and LLM calls, set up the CLI or MCP server, and follow the branch-first workflow. Use when building an app or backend on Neon, or when \"Neon\" or \"Lakebase Postgres\" is mentioned. Child skill neon-postgres wins for an existing DATABASE_URL, SQL, schema, inspect, or search. Child skill neon-auth wins for login, users, sessions, identity routing, and Managed Better Auth setup. Child skill neon-realtime wins for live queries in reactive apps and agents. Also use for object storage, S3, buckets, serverless functions, function triggers, cron, AI gateway, LLM calls, realtime, logs, Loki, Grafana, observability, postgres, database, backend, Claimable Neon, neon.new, a no-signup database, or pairing Neon with Upstash for cache, Redis, rate limiting, queues, or background jobs. Don't use for non-Neon backends.",
+      "description": "Use for \"Neon\" or \"Lakebase Postgres\", building apps and backends on Neon, choosing services for apps and agents, Neon CLI or MCP server setup, and branch-first development. Prefer neon-postgres for an existing DATABASE_URL, SQL, schema, database inspection or search, neon-auth for login, users, sessions, identity routing and Managed Better Auth, and neon-realtime for live queries in reactive apps and agents. Use neon-functions for application compute, backend development, deploying apps and APIs, server-side logic, serverless functions, hosting MCP servers, WebSockets, SSE, webhooks, function triggers, cron and event-driven work. Use neon-object-storage for files, uploads, Object Storage, S3 and buckets, and neon-ai-gateway for AI Gateway and LLM calls. Also use for logs, Loki, Grafana, observability, Claimable Neon, neon.new, a no-signup database, or pairing Neon with Upstash for cache, Redis, rate limiting, queues, or background jobs. Don't use for non-Neon backends.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/neondatabase/agent-skills.git",
@@ -17204,14 +17201,12 @@
       "skills": [
         "./"
       ],
-      "category": "development",
+      "category": "data",
       "tags": [
         "pr",
-        "ci",
         "api",
         "mcp",
         "cli",
-        "art",
         "neon"
       ]
     },
@@ -17262,7 +17257,7 @@
     },
     {
       "name": "neondatabase-neon-functions",
-      "description": "Use Neon Functions to build or deploy a JavaScript or TypeScript backend on a Neon branch. Reuse an existing backend unless a separate service is needed. Use for a frontend's first API, CRUD endpoints, webhook handlers, and server-side calls that need a private API key. Also use for long-running Node.js requests, streaming agents, WebSocket and server-sent events (SSE) servers, Discord bots, and MCP servers. Function Triggers run a handler on a cron schedule or an Object Storage upload. Triggers include \"serverless function\", \"deploy an API\", \"scheduled function\", \"on upload\", \"function timeout\", \"function logs\", \"Neon Compute\", \"DDoS protection\", \"rate limiting\", and \"production hardening\". Don't use for live UIs over database rows; use neon-realtime.",
+      "description": "General-purpose serverless compute for JavaScript and TypeScript apps on Neon. Use when building, hosting, or deploying an app, full-stack application, backend, REST API, CRUD endpoints, or server-side logic on Node.js, even for a single short request. Functions run alongside Postgres, branch with the database, scale to zero, and support short requests and long-running compute. Also use for server-side rendering (SSR), webhooks, Discord bots, streaming AI agents, MCP servers, WebSockets, server-sent events (SSE), and Function Triggers (cron and Object Storage uploads). Triggers include \"Neon Functions\", \"Neon Compute\", \"serverless function\", \"build a backend\", \"deploy an API\", \"host my app\", \"backend for my frontend\", \"hide an API key\", \"add Stripe\", \"contact form\", \"function timeout\", \"scheduled function\", \"on upload\", \"function logs\", \"rate limiting\", \"DDoS protection\", and \"production hardening\". Don't use for non-Neon backends, or for live UIs over database rows (use neon-realtime).",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/neondatabase/agent-skills.git",
@@ -17283,7 +17278,7 @@
     },
     {
       "name": "neondatabase-neon-object-storage",
-      "description": "S3-compatible object storage that branches with your database, so each branch gets its own copy of the files and the rows that point at them. Use when a user wants object storage, a bucket, blob/file storage, or somewhere to put uploads, images, documents, avatars, or user-generated files for their app or agent — especially when they already use (or are setting up) Lakebase Postgres and don't want to add a separate storage provider like AWS S3, Cloudflare R2, or Supabase Storage. Triggers include \"object storage\", \"bucket\", \"blob storage\", \"file storage\", \"store uploads/images/files\", \"S3-compatible storage\", \"presigned URL\", \"where do I put files\", \"storage logs\", \"bucket logs\", \"CDN in front of object storage\", \"Neon Object Storage\", \"Neon Storage\", and \"storage that branches with my database\". Don't use for storage providers outside Neon.",
+      "description": "S3-compatible object storage that branches with your database, so each branch gets its own copy of the files and the rows that point at them. Use when a user wants object storage, a bucket, blob/file storage, or somewhere to put uploads, images, documents, avatars, or user-generated files for their app or agent — especially when they already use (or are setting up) Lakebase Postgres and don't want to add a separate storage provider like AWS S3, Cloudflare R2, or Supabase Storage. Triggers include \"object storage\", \"bucket\", \"blob storage\", \"file storage\", \"store uploads/images/files\", \"S3-compatible storage\", \"presigned URL\", \"where do I put files\", \"storage logs\", \"bucket logs\", \"CDN in front of object storage\", \"Neon Object Storage\", \"Neon Storage\", \"storage that branches with my database\", \"serve files\", \"static assets\", and \"private downloads\". For \"process uploaded files\" or \"object storage trigger\", also use neon-functions. Don't use for storage providers outside Neon.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/neondatabase/agent-skills.git",
@@ -17712,6 +17707,42 @@
         "git",
         "merge",
         "agenthub"
+      ]
+    },
+    {
+      "name": "nginity-agents-md-audit",
+      "description": "Use when an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works (a moved path, a renamed npm script, the wrong package manager), or before trusting an instruction file in an unfamiliar repo. Checks every file the instructions name against the repo. agents_md_audit.py, stdlib, read-only.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/agents-md-audit/skills/agents-md-audit",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "documents",
+      "tags": [
+        "agents",
+        "audit"
+      ]
+    },
+    {
+      "name": "nginity-agents-md-audit-2",
+      "description": "Use when an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works (a moved path, a renamed npm script, the wrong package manager), or before trusting an instruction file in an unfamiliar repo. Checks every file the instructions name against the repo. agents_md_audit.py, stdlib, read-only.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/skills/agents-md-audit",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "documents",
+      "tags": [
+        "agents",
+        "audit"
       ]
     },
     {
@@ -20071,6 +20102,26 @@
       ]
     },
     {
+      "name": "nginity-data-broker-removal",
+      "description": "Use when a person wants their own listing taken off data broker or people-search sites (Spokeo, Whitepages, 192.com, Ratsit, MrKoll and others), asks how to opt out of or delete such a listing, wants to know why it came back, or a site demands ID before removing it. Covers the US with California (CCPA, DROP), the UK (UK GDPR), the EU/EEA (GDPR) and Sweden. Finds the listings, reports them, then drafts requests the person sends. Two stdlib scripts: a GDPR / UK GDPR / CCPA letter generator and a follow-up log with the legal deadlines. Not for looking up other people.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "ra-qm-team/skills/data-broker-removal",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "data",
+      "tags": [
+        "pr",
+        "data",
+        "broker",
+        "removal"
+      ]
+    },
+    {
       "name": "nginity-data-quality-auditor",
       "description": "Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation plan.",
       "source": {
@@ -21366,6 +21417,44 @@
       ]
     },
     {
+      "name": "nginity-hook-doctor",
+      "description": "Use when a Claude Code hook does not fire, fires on the wrong tool, or its output is ignored: checks every settings.json and plugin hooks.json for the mistakes Claude Code drops silently (wrong event case, list matchers, lowercase tool names, missing nested hooks, bad paths, untrusted folder). hook_doctor.py, stdlib.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/hook-doctor/skills/hook-doctor",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "json",
+        "hook",
+        "doctor"
+      ]
+    },
+    {
+      "name": "nginity-hook-doctor-2",
+      "description": "Use when a Claude Code hook does not fire, fires on the wrong tool, or its output is ignored: checks every settings.json and plugin hooks.json for the mistakes Claude Code drops silently (wrong event case, list matchers, lowercase tool names, missing nested hooks, bad paths, untrusted folder). hook_doctor.py, stdlib.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/skills/hook-doctor",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "json",
+        "hook",
+        "doctor"
+      ]
+    },
+    {
       "name": "nginity-hub-init",
       "description": "Use for /hub-init, or to start an AgentHub competition: task, agent count and evaluation criteria.",
       "source": {
@@ -22142,6 +22231,54 @@
       ]
     },
     {
+      "name": "nginity-log-distill",
+      "description": "Use when a test run, build or CI job failed and its log is too long to read or paste (pytest, jest, vitest, go test, cargo, tsc, eslint, GitHub Actions). Cuts the log to the failures that explain it: deduplicated, grouped by cause, with the failing step and project frames. log_distill.py, stdlib.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/log-distill/skills/log-distill",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "ci",
+        "test",
+        "lint",
+        "log",
+        "distill"
+      ]
+    },
+    {
+      "name": "nginity-log-distill-2",
+      "description": "Use when a test run, build or CI job failed and its log is too long to read or paste (pytest, jest, vitest, go test, cargo, tsc, eslint, GitHub Actions). Cuts the log to the failures that explain it: deduplicated, grouped by cause, with the failing step and project frames. log_distill.py, stdlib.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/skills/log-distill",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "ci",
+        "test",
+        "lint",
+        "log",
+        "distill"
+      ]
+    },
+    {
       "name": "nginity-loop-library",
       "description": "Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping conditions, guardrails, and handoffs. Use when a user asks to analyze a codebase for potential loops, mine coding-thread history for work done more than once, turn repeated engineering work into a loop, find or recommend a published loop, create a recurring agent workflow or automation cadence, turn an outcome into a bounded copy-ready loop, or review an existing loop for weak checks, unsafe authority, unbounded repetition, stale state, or unclear stopping behavior.",
       "source": {
@@ -22654,6 +22791,50 @@
       ]
     },
     {
+      "name": "nginity-metric-contracts",
+      "description": "Use when two dashboards or teams report different numbers for the same metric (revenue, active users, churn, MRR), when a dbt semantic layer or MetricFlow metric changes in a PR and you need to know what it breaks, or when defining metrics with an owner, version and one agreed definition. Lints semantic_manifest.json, diffs metric definitions for breaking changes, reconciles two sources.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/metric-contracts/skills/metric-contracts",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "json",
+        "pr",
+        "ci",
+        "lint",
+        "metric",
+        "contracts"
+      ]
+    },
+    {
+      "name": "nginity-metric-contracts-2",
+      "description": "Use when two dashboards or teams report different numbers for the same metric (revenue, active users, churn, MRR), when a dbt semantic layer or MetricFlow metric changes in a PR and you need to know what it breaks, or when defining metrics with an owner, version and one agreed definition. Lints semantic_manifest.json, diffs metric definitions for breaking changes, reconciles two sources.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/skills/metric-contracts",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "json",
+        "pr",
+        "ci",
+        "lint",
+        "metric",
+        "contracts"
+      ]
+    },
+    {
       "name": "nginity-migrate",
       "description": "Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests', 'replace selenium').",
       "source": {
@@ -22871,6 +23052,50 @@
         "persona",
         "adversarial",
         "review"
+      ]
+    },
+    {
+      "name": "nginity-new-hire-onboarding",
+      "description": "Use when someone new is joining a team and the first day, first week or first 90 days need to go right: a 30/60/90-day onboarding plan for a new hire, a preboarding checklist before the start date (laptop, accounts, signed contract, I-9 or right-to-work check, a named buddy), or a check on how a new employee's ramp-up is going against their plan. Works from a small JSON file with stdlib scripts.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "business-operations/new-hire-onboarding/skills/new-hire-onboarding",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "json",
+        "pr",
+        "art",
+        "new",
+        "hire",
+        "onboarding"
+      ]
+    },
+    {
+      "name": "nginity-new-hire-onboarding-2",
+      "description": "Use when someone new is joining a team and the first day, first week or first 90 days need to go right: a 30/60/90-day onboarding plan for a new hire, a preboarding checklist before the start date (laptop, accounts, signed contract, I-9 or right-to-work check, a named buddy), or a check on how a new employee's ramp-up is going against their plan. Works from a small JSON file with stdlib scripts.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "business-operations/skills/new-hire-onboarding",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "json",
+        "pr",
+        "art",
+        "new",
+        "hire",
+        "onboarding"
       ]
     },
     {
@@ -23740,6 +23965,27 @@
         "design",
         "rag",
         "architect"
+      ]
+    },
+    {
+      "name": "nginity-rds-pg14-audit",
+      "description": "Use when the user asks what Amazon RDS or Aurora PostgreSQL 14 will cost after standard support ends on 28 February 2027, which databases will be charged for RDS Extended Support, or whether to pay or upgrade. Covers a read-only inventory from Terraform, CDK, CloudFormation or describe-db-instances JSON, and the surcharge per instance from regional AWS rates.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/rds-pg14-audit",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "data",
+      "tags": [
+        "json",
+        "cd",
+        "rds",
+        "pg14",
+        "audit"
       ]
     },
     {
@@ -25425,6 +25671,42 @@
         "pr",
         "terraform",
         "patterns"
+      ]
+    },
+    {
+      "name": "nginity-test-impact",
+      "description": "Use before running tests on a change, or when the full suite is too slow to run after every edit: picks the test files that can reach the changed code through imports (Python, JS/TS, Go), with the import chain for each and the command to run them. Says run-all when it can't be sure. test_impact.py, stdlib.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/skills/test-impact",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "test",
+        "impact"
+      ]
+    },
+    {
+      "name": "nginity-test-impact-2",
+      "description": "Use before running tests on a change, or when the full suite is too slow to run after every edit: picks the test files that can reach the changed code through imports (Python, JS/TS, Go), with the import chain for each and the command to run them. Says run-all when it can't be sure. test_impact.py, stdlib.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "engineering/test-impact/skills/test-impact",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "test",
+        "impact"
       ]
     },
     {
@@ -27908,12 +28190,12 @@
       ]
     },
     {
-      "name": "skillcreatorai-ask-questions-if-underspecified",
-      "description": "Clarify requirements before implementing. Do not use automatically, only when invoked explicitly.",
+      "name": "skillcreatorai-architect",
+      "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/ask-questions-if-underspecified",
+        "path": "skills/architect",
         "ref": "main"
       },
       "skills": [
@@ -27921,19 +28203,35 @@
       ],
       "category": "development",
       "tags": [
-        "ci",
-        "ask",
-        "questions",
-        "underspecified"
+        "design",
+        "architect"
       ]
     },
     {
-      "name": "skillcreatorai-audit-library-health",
-      "description": "Use when checking the overall health of a skills library. Run doctor, validate, check for stale skills, and verify generated docs are in sync.",
+      "name": "skillcreatorai-arena",
+      "description": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/audit-library-health",
+        "path": "skills/arena",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "art",
+        "arena"
+      ]
+    },
+    {
+      "name": "skillcreatorai-ask",
+      "description": "Picks the right skill for a task, among the installed ones and the whole library. Use when the user asks which skill to use, or when several skills could fit and it is unclear which one does.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/ask",
         "ref": "main"
       },
       "skills": [
@@ -27941,39 +28239,162 @@
       ],
       "category": "other",
       "tags": [
-        "audit",
-        "library",
-        "health"
+        "ask"
       ]
     },
     {
-      "name": "skillcreatorai-backend-development",
-      "description": "Backend API design, database architecture, microservices patterns, and test-driven development. Use for designing APIs, database schemas, or backend system architecture.",
+      "name": "skillcreatorai-benchmark-checklist",
+      "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/backend-development",
+        "path": "skills/benchmark-checklist",
         "ref": "main"
       },
       "skills": [
         "./"
       ],
-      "category": "data",
+      "category": "other",
       "tags": [
-        "test",
-        "api",
-        "design",
-        "backend",
-        "development"
+        "benchmark",
+        "checklist"
       ]
     },
     {
-      "name": "skillcreatorai-best-practices",
-      "description": "Transforms vague prompts into optimized Claude Code prompts. Adds verification, specific context, constraints, and proper phasing. Invoke with /best-practices.",
+      "name": "skillcreatorai-better-accessibility",
+      "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/best-practices",
+        "path": "skills/better-accessibility",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "better",
+        "accessibility"
+      ]
+    },
+    {
+      "name": "skillcreatorai-better-colors",
+      "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/better-colors",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "convert",
+        "better",
+        "colors"
+      ]
+    },
+    {
+      "name": "skillcreatorai-better-interface",
+      "description": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/better-interface",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "better",
+        "interface"
+      ]
+    },
+    {
+      "name": "skillcreatorai-better-layout",
+      "description": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/better-layout",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "better",
+        "layout"
+      ]
+    },
+    {
+      "name": "skillcreatorai-better-motion",
+      "description": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/better-motion",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "better",
+        "motion"
+      ]
+    },
+    {
+      "name": "skillcreatorai-better-typography",
+      "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/better-typography",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "better",
+        "typography"
+      ]
+    },
+    {
+      "name": "skillcreatorai-better-ui",
+      "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/better-ui",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "better"
+      ]
+    },
+    {
+      "name": "skillcreatorai-better-writing",
+      "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/better-writing",
         "ref": "main"
       },
       "skills": [
@@ -27982,18 +28403,36 @@
       "category": "development",
       "tags": [
         "pr",
-        "ci",
-        "best",
-        "practices"
+        "better",
+        "writing"
       ]
     },
     {
-      "name": "skillcreatorai-browse-and-evaluate",
-      "description": "Use when exploring the ai-agent-skills catalog to find, compare, and evaluate skills before installing. Always use --fields to limit output size and --dry-run before committing to an install.",
+      "name": "skillcreatorai-blast-radius",
+      "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/browse-and-evaluate",
+        "path": "skills/blast-radius",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "blast",
+        "radius"
+      ]
+    },
+    {
+      "name": "skillcreatorai-bro",
+      "description": "Restate the last message in plain human language, with no jargon.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/bro",
         "ref": "main"
       },
       "skills": [
@@ -28001,18 +28440,35 @@
       ],
       "category": "ml-ai",
       "tags": [
-        "browse",
-        "and",
-        "evaluate"
+        "bro"
       ]
     },
     {
-      "name": "skillcreatorai-build-workspace-docs",
-      "description": "Use when regenerating README.md and WORK_AREAS.md in a managed library workspace. Always dry-run first to preview changes.",
+      "name": "skillcreatorai-build-design",
+      "description": "Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/build-workspace-docs",
+        "path": "skills/build-design",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "pr",
+        "design",
+        "build"
+      ]
+    },
+    {
+      "name": "skillcreatorai-code-review",
+      "description": "Review a branch, PR or work-in-progress changes since a fixed point (commit, tag, merge-base) on two axes: Standards (does it follow this repo's documented coding standards?) and Spec (does it match the originating issue or spec?). Also for \"review since X\". Not a general bug hunt; use the host's built-in review for that.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/code-review",
         "ref": "main"
       },
       "skills": [
@@ -28021,18 +28477,19 @@
       "category": "development",
       "tags": [
         "pr",
-        "build",
-        "workspace",
-        "docs"
+        "document",
+        "merge",
+        "code",
+        "review"
       ]
     },
     {
-      "name": "skillcreatorai-changelog-generator",
-      "description": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation.",
+      "name": "skillcreatorai-codebase-design",
+      "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/changelog-generator",
+        "path": "skills/codebase-design",
         "ref": "main"
       },
       "skills": [
@@ -28040,19 +28497,300 @@
       ],
       "category": "development",
       "tags": [
-        "git",
+        "pr",
         "ci",
-        "changelog",
-        "generator"
+        "test",
+        "design",
+        "codebase"
       ]
     },
     {
-      "name": "skillcreatorai-code-documentation",
-      "description": "Writing effective code documentation - API docs, README files, inline comments, and technical guides. Use for documenting codebases, APIs, or writing developer guides.",
+      "name": "skillcreatorai-correct",
+      "description": "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/code-documentation",
+        "path": "skills/correct",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "test",
+        "lint",
+        "correct"
+      ]
+    },
+    {
+      "name": "skillcreatorai-create-formal-verification-skill",
+      "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \"model-check this race\", \"prove this invariant\", or when concurrency, retries, state machines, parsers, or unsafe code need more than tests.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/create-formal-verification-skill",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "test",
+        "create",
+        "formal",
+        "verification",
+        "skill"
+      ]
+    },
+    {
+      "name": "skillcreatorai-create-verification-skill",
+      "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/create-verification-skill",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "pr",
+        "cli",
+        "create",
+        "verification",
+        "skill"
+      ]
+    },
+    {
+      "name": "skillcreatorai-deep-research",
+      "description": "Research a complex topic broadly with parallel subagents that search, analyze and synthesize independently. Use for broad surveys, multi-angle investigations or exhaustive comparisons. Not for simple factual lookups, or for one question that a single reader can settle from primary sources (use research).",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/deep-research",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "pr",
+        "deep",
+        "research"
+      ]
+    },
+    {
+      "name": "skillcreatorai-diagnosing-bugs",
+      "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/diagnosing-bugs",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "diagnosing",
+        "bugs"
+      ]
+    },
+    {
+      "name": "skillcreatorai-domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/domain-modeling",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "domain",
+        "modeling"
+      ]
+    },
+    {
+      "name": "skillcreatorai-empirical-research",
+      "description": "Vet whether a new ask, feature, tool or architectural idea is worth doing in an existing project, using primary sources and a falsifying prototype. Checks it against project principles and goals, then returns adopt, reshape, defer or reject with evidence. For doc lookup alone use `research`; for broad surveys use `deep-research`; to settle open choices with the user use `grilling`; for UI feel use `prototype`.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/empirical-research",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "ci",
+        "empirical",
+        "research"
+      ]
+    },
+    {
+      "name": "skillcreatorai-explain-interface",
+      "description": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/explain-interface",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "visual",
+        "explain",
+        "interface"
+      ]
+    },
+    {
+      "name": "skillcreatorai-extract-taste",
+      "description": "Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build \"in the style of\" something, or when building with a canvas already in taste/.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/extract-taste",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "visual",
+        "extract",
+        "taste"
+      ]
+    },
+    {
+      "name": "skillcreatorai-figure-it-out",
+      "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/figure-it-out",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "design",
+        "art",
+        "figure",
+        "out"
+      ]
+    },
+    {
+      "name": "skillcreatorai-find-references",
+      "description": "Find visual references for anything someone shares (an image, a site, a quote, a song, a logo, an object, a place, an idea), each linked to its source, on a canvas. Use when asked to find references, inspiration, a moodboard or \"more like this\", including references for a quote or a song, unless they ask for citations.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/find-references",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "ci",
+        "visual",
+        "find",
+        "references"
+      ]
+    },
+    {
+      "name": "skillcreatorai-frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/frontend-design",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "api",
+        "design",
+        "visual",
+        "frontend"
+      ]
+    },
+    {
+      "name": "skillcreatorai-gh-pr-artifact",
+      "description": "Publish, edit, restore, view, list, or delete generic Markdown and embedded HTML pull request artifacts using the gh-pr-artifact GitHub CLI extension, optionally uploading local screenshots, images, or videos for Markdown artifacts. Use for managing PR reports, visual comparisons, or recordings, not Actions workflow artifacts, PR comments, or PR descriptions.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/gh-pr-artifact",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "cli",
+        "art",
+        "visual",
+        "artifact"
+      ]
+    },
+    {
+      "name": "skillcreatorai-grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/grilling",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "test",
+        "grilling"
+      ]
+    },
+    {
+      "name": "skillcreatorai-handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/handoff",
         "ref": "main"
       },
       "skills": [
@@ -28060,19 +28798,34 @@
       ],
       "category": "documents",
       "tags": [
-        "api",
         "document",
-        "code",
-        "documentation"
+        "handoff"
       ]
     },
     {
-      "name": "skillcreatorai-content-research-writer",
-      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership.",
+      "name": "skillcreatorai-how",
+      "description": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/content-research-writer",
+        "path": "skills/how",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "ml-ai",
+      "tags": [
+        "how"
+      ]
+    },
+    {
+      "name": "skillcreatorai-improve-codebase-architecture",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/improve-codebase-architecture",
         "ref": "main"
       },
       "skills": [
@@ -28081,20 +28834,39 @@
       "category": "development",
       "tags": [
         "pr",
-        "ci",
-        "art",
-        "content",
-        "research",
-        "writer"
+        "visual",
+        "improve",
+        "codebase",
+        "architecture"
       ]
     },
     {
-      "name": "skillcreatorai-curate-a-team-library",
-      "description": "Use when building a managed team skills library for a real stack. Map work to shelves, browse before curating, write meaningful `whyHere` notes, and create a starter pack once the first pass is solid.",
+      "name": "skillcreatorai-in-your-own-words",
+      "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/curate-a-team-library",
+        "path": "skills/in-your-own-words",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "pr",
+        "your",
+        "own",
+        "words"
+      ]
+    },
+    {
+      "name": "skillcreatorai-interface-review",
+      "description": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/interface-review",
         "ref": "main"
       },
       "skills": [
@@ -28102,37 +28874,39 @@
       ],
       "category": "development",
       "tags": [
-        "art",
-        "curate",
-        "team",
-        "library"
+        "pr",
+        "interface",
+        "review"
       ]
     },
     {
-      "name": "skillcreatorai-database-design",
-      "description": "Database schema design, optimization, and migration patterns for PostgreSQL, MySQL, and NoSQL databases. Use for designing schemas, writing migrations, or optimizing queries.",
+      "name": "skillcreatorai-interrogate",
+      "description": "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\". Adversaries try to break a change or design, and only findings proven by a run survive.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/database-design",
+        "path": "skills/interrogate",
         "ref": "main"
       },
       "skills": [
         "./"
       ],
-      "category": "data",
+      "category": "development",
       "tags": [
+        "pr",
+        "test",
         "design",
-        "database"
+        "art",
+        "interrogate"
       ]
     },
     {
-      "name": "skillcreatorai-install-from-remote-library",
-      "description": "Use when installing skills from a shared ai-agent-skills library repo. Inspect with `--list` first, prefer `--collection`, and preview with `--dry-run` before installing.",
+      "name": "skillcreatorai-ketchup",
+      "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/install-from-remote-library",
+        "path": "skills/ketchup",
         "ref": "main"
       },
       "skills": [
@@ -28140,20 +28914,36 @@
       ],
       "category": "development",
       "tags": [
-        "pr",
-        "install",
-        "from",
-        "remote",
-        "library"
+        "ci",
+        "visual",
+        "ketchup"
       ]
     },
     {
-      "name": "skillcreatorai-llm-application-dev",
-      "description": "Building applications with Large Language Models - prompt engineering, RAG patterns, and LLM integration. Use for AI-powered features, chatbots, or LLM-based automation.",
+      "name": "skillcreatorai-ketchup-video",
+      "description": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/llm-application-dev",
+        "path": "skills/ketchup-video",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "creative",
+      "tags": [
+        "ketchup",
+        "video"
+      ]
+    },
+    {
+      "name": "skillcreatorai-maintain-verification-skill",
+      "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \"audit the verify skill\".",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/maintain-verification-skill",
         "ref": "main"
       },
       "skills": [
@@ -28162,78 +28952,53 @@
       "category": "ml-ai",
       "tags": [
         "pr",
-        "llm",
-        "application",
-        "dev"
-      ]
-    },
-    {
-      "name": "skillcreatorai-migrate-skills-between-libraries",
-      "description": "Use when moving skills between library workspaces or upgrading from a personal library to a team library. Export from one workspace, import into another.",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/migrate-skills-between-libraries",
-        "ref": "main"
-      },
-      "skills": [
-        "./"
-      ],
-      "category": "mobile",
-      "tags": [
-        "migrate",
-        "skills",
-        "between",
-        "libraries"
-      ]
-    },
-    {
-      "name": "skillcreatorai-review-a-skill",
-      "description": "Use when evaluating whether a skill belongs in a library. Preview content, check frontmatter, validate structure, and decide whether to keep, curate, or remove.",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/review-a-skill",
-        "ref": "main"
-      },
-      "skills": [
-        "./"
-      ],
-      "category": "development",
-      "tags": [
-        "pr",
-        "ci",
-        "review",
+        "maintain",
+        "verification",
         "skill"
       ]
     },
     {
-      "name": "skillcreatorai-share-a-library",
-      "description": "Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. Run the GitHub publishing steps, then return the exact shareable install command.",
+      "name": "skillcreatorai-meta",
+      "description": "Write or revise an agent prompt, reprompt this session, or scaffold a project for a future agent. Use for /meta, a self-contained handoff, the next message after a first version, moving a prompt or CLAUDE.md to a newer model such as Claude Opus 5.6 or GPT-6.3 Astra, or a workspace for comparing variants.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/share-a-library",
+        "path": "skills/meta",
         "ref": "main"
       },
       "skills": [
         "./"
       ],
-      "category": "development",
+      "category": "ml-ai",
       "tags": [
-        "github",
-        "git",
-        "share",
-        "library"
+        "pr",
+        "meta"
       ]
     },
     {
-      "name": "skillcreatorai-update-installed-skills",
-      "description": "Use when syncing or updating previously installed skills to their latest version. Always dry-run updates before applying, and check for breaking changes.",
+      "name": "skillcreatorai-no-comments",
+      "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/update-installed-skills",
+        "path": "skills/no-comments",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "ml-ai",
+      "tags": [
+        "comments"
+      ]
+    },
+    {
+      "name": "skillcreatorai-no-prose",
+      "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/no-prose",
         "ref": "main"
       },
       "skills": [
@@ -28244,18 +29009,280 @@
         "pr",
         "ci",
         "test",
-        "update",
-        "installed",
-        "skills"
+        "lint",
+        "prose"
       ]
     },
     {
-      "name": "skillcreatorai-verification-agent",
-      "description": "Verify claims, quotations, citations and references against live primary sources, and produce a reproducible audit record instead of an assertion. Use when asked to: check whether a quotation, verse, statistic, date, attribution or citation is accurate; verify references before publishing a report, thesis, article, slide deck or legal filing; confirm a text against an authoritative database; cross-check a claim across independent sources; build a citation register or verification appendix; find out whether two datasets agree; detect a misattributed or fabricated quotation; or audit a document's existing citations. Source-agnostic by design, with working providers for REST/JSON APIs, scraped HTML, bulk corpora, bibliographic catalogues (OpenLibrary), DOI resolution (Crossref) and reference works (Wikipedia) -- including scriptural tiers (Qur'an.com, sunnah.com and an independent hadith corpus) with full diacritic handling for Arabic, Hebrew, Greek and any script with optional marks. Covers content-addressed matching when sources disagree on numbering, graded match verdicts, byte-level integrity checks, published-string verification, and a catalogue of silent failure modes (identifier divergence, mojibake, scraper blocking, false-positive keyword rules, missing glyphs, unreliable PDF text layers).\n",
+      "name": "skillcreatorai-pr",
+      "description": "Write a concise PR body and publish supporting evidence (demos, screenshots, verification reports, and review summaries) to the PR's Artifacts tab with gh pr-artifact. Use when opening, updating, or documenting a pull request.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
-        "path": "skills/verification-agent",
+        "path": "skills/pr",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "ci",
+        "art",
+        "document"
+      ]
+    },
+    {
+      "name": "skillcreatorai-prototype",
+      "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/prototype",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "design",
+        "prototype"
+      ]
+    },
+    {
+      "name": "skillcreatorai-prune-tests",
+      "description": "Prune tests that guard no behavior.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/prune-tests",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "test",
+        "prune",
+        "tests"
+      ]
+    },
+    {
+      "name": "skillcreatorai-readme",
+      "description": "Write or rewrite a project's README.md so it is absurdly thorough: local setup from a fresh machine, how the system works, and how it is deployed and operated. Use when the user asks for a README, project documentation, setup or onboarding docs, or says the README is missing, thin or out of date.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/readme",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "documents",
+      "tags": [
+        "pr",
+        "document",
+        "readme"
+      ]
+    },
+    {
+      "name": "skillcreatorai-recall",
+      "description": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before starting or resuming work.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/recall",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "ci",
+        "art",
+        "recall"
+      ]
+    },
+    {
+      "name": "skillcreatorai-recap",
+      "description": "Recap in plain language what a piece of work got us and what still needs doing: a branch or worktree, this session, the subagents, or what landed in this repo. Use for \"recap\", \"what did we do\", \"what were we working on\", \"what did the agents do\", \"what changed\", \"what landed\", \"what did I miss\" in a repo, \"3-sentence summary\", \"anything I need to do to deploy this\", or a summary right before committing, merging, closing the laptop or handing off. Not for missed mail, meetings or chat, and not a code review.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/recap",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "meeting",
+        "recap"
+      ]
+    },
+    {
+      "name": "skillcreatorai-reflect",
+      "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/reflect",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "reflect"
+      ]
+    },
+    {
+      "name": "skillcreatorai-reframe",
+      "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/reframe",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "reframe"
+      ]
+    },
+    {
+      "name": "skillcreatorai-research",
+      "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/research",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "documents",
+      "tags": [
+        "pr",
+        "api",
+        "research"
+      ]
+    },
+    {
+      "name": "skillcreatorai-retro",
+      "description": "Conduct a retrospective on a coding session.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/retro",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "testing",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "name": "skillcreatorai-sharpen",
+      "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/sharpen",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "pr",
+        "sharpen"
+      ]
+    },
+    {
+      "name": "skillcreatorai-show-me-your-work",
+      "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human reviews after stepping away.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/show-me-your-work",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "show",
+        "your",
+        "work"
+      ]
+    },
+    {
+      "name": "skillcreatorai-skill-library",
+      "description": "Find, install, update and remove agent skills with the ai-agent-skills program, and build, check and share a skills library of your own. Use when the user wants to look for skills, install or sync them, or keep a library for a team. Not for writing what a skill says.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/skill-library",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "skill",
+        "library"
+      ]
+    },
+    {
+      "name": "skillcreatorai-socratic-tutor",
+      "description": "Structured Socratic tutoring when the user explicitly asks to be taught, quizzed, or drilled to mastery on a topic: diagnostic placement, a skill map with levels 0-5, spaced review, and a final assessment. Trigger phrases: 'teach me', 'tutor me', 'quiz me', 'drill me', 'help me master'. Not for one-off 'explain X' or 'what is X' questions.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/socratic-tutor",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "socratic",
+        "tutor"
+      ]
+    },
+    {
+      "name": "skillcreatorai-state-machine",
+      "description": "Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/state-machine",
         "ref": "main"
       },
       "skills": [
@@ -28263,16 +29290,291 @@
       ],
       "category": "data",
       "tags": [
-        "pdf",
-        "json",
+        "state",
+        "machine"
+      ]
+    },
+    {
+      "name": "skillcreatorai-statechart",
+      "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/statechart",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "test",
+        "art",
+        "statechart"
+      ]
+    },
+    {
+      "name": "skillcreatorai-tdd",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/tdd",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "test",
+        "tdd"
+      ]
+    },
+    {
+      "name": "skillcreatorai-teach",
+      "description": "Teach the user a new skill or concept, within this workspace.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/teach",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "teach"
+      ]
+    },
+    {
+      "name": "skillcreatorai-technical-writing",
+      "description": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/technical-writing",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "pr",
+        "technical",
+        "writing"
+      ]
+    },
+    {
+      "name": "skillcreatorai-thermo-nuclear-code-quality-review",
+      "description": "Run an extremely strict maintainability review for abstraction quality, giant files, and spaghetti-condition growth. Use for a thermo-nuclear code quality review, thermonuclear review, deep code quality audit, or especially harsh maintainability review.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/thermo-nuclear-code-quality-review",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "thermo",
+        "nuclear",
+        "code",
+        "quality",
+        "review"
+      ]
+    },
+    {
+      "name": "skillcreatorai-typescript-best-practices",
+      "description": "TypeScript best practices. Use when reading or editing any .ts or .tsx file.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/typescript-best-practices",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "pr",
+        "typescript",
+        "best",
+        "practices"
+      ]
+    },
+    {
+      "name": "skillcreatorai-unslop",
+      "description": "Cut AI tells from any writing.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/unslop",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "ml-ai",
+      "tags": [
+        "unslop"
+      ]
+    },
+    {
+      "name": "skillcreatorai-untangle-codebase",
+      "description": "Refactor a codebase or a named area so related changes stay together, dependencies are explicit, and behavior is easier to verify. Run only when the user explicitly requests an untangling pass.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/untangle-codebase",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "untangle",
+        "codebase"
+      ]
+    },
+    {
+      "name": "skillcreatorai-variant",
+      "description": "Builds variants of a component for you to compare and refine. Once you choose one, it removes the picker and the other variants.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/variant",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "variant"
+      ]
+    },
+    {
+      "name": "skillcreatorai-viewport-audit",
+      "description": "Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/viewport-audit",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "other",
+      "tags": [
+        "viewport",
+        "audit"
+      ]
+    },
+    {
+      "name": "skillcreatorai-vision",
+      "description": "Draft and stress-test a repository's vision - in an existing VISION.md, or otherwise as the Vision section of STRATEGY.md - then iterate with the author one hypothetical at a time until approved. Use on /vision or when asked to create or refine a project vision.\n",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/vision",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "documents",
+      "tags": [
+        "pr",
+        "test",
+        "vision"
+      ]
+    },
+    {
+      "name": "skillcreatorai-wayfinder",
+      "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/wayfinder",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "wayfinder"
+      ]
+    },
+    {
+      "name": "skillcreatorai-why",
+      "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/why",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
+        "ci",
+        "design",
+        "why"
+      ]
+    },
+    {
+      "name": "skillcreatorai-wizard",
+      "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/wizard",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "development",
+      "tags": [
         "pr",
         "ci",
-        "api",
-        "design",
         "art",
+        "wizard"
+      ]
+    },
+    {
+      "name": "skillcreatorai-writing-for-agents",
+      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/skillcreatorai/Ai-Agent-Skills.git",
+        "path": "skills/writing-for-agents",
+        "ref": "main"
+      },
+      "skills": [
+        "./"
+      ],
+      "category": "documents",
+      "tags": [
         "document",
-        "wiki",
-        "verification"
+        "writing",
+        "for",
+        "agents"
       ]
     },
     {

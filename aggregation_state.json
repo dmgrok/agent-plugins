@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-30T13:56:47.417373+00:00",
+  "last_run": "2026-12-31T14:20:59.348787+00:00",
   "provider_commits": {
     "anthropics": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
-    "github": "ea868734db309b254d2aad21a2e6bc04b71f2304",
+    "github": "a76e5d427864407dd014a49602153da65083da3e",
     "vercel": "18e8440f8e9eebe072fe1617bf19af957e942a97",
-    "huggingface": "a36995947892afcd42e27f168c9d9962f54ff273",
-    "skillcreatorai": "09738702509ced84add11ce1e56b39c06bb4da50",
+    "huggingface": "a59341a672191f53d63157755606af3c3c3b2194",
+    "skillcreatorai": "fab159cead2f1033cacfc85517592ab2f6a13dc5",
     "obra-superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "tapestry": "80e1dc56df74d1cb849ad649c7ead9756e7929bb",
     "sanjay-ai-skills": "c84255839a1bfaa06d681aa528f9b50d70002afb",
@@ -35,10 +35,10 @@
     "google-labs-stitch": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
     "better-auth": "20c9e88a5c007461a703f1c213572b073196113e",
     "tinybird": "19a3ec18b2270fb82cc3489eabf122da0706e6a0",
-    "neondatabase": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb",
+    "neondatabase": "9c0961b7dfac3754e731f23316cc7dea3d21ff81",
     "fal-ai": "d002845b98ab6c19757cab9d73f5865407baa940",
-    "remotion": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3",
-    "nginity": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "remotion": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
+    "nginity": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
     "obsidian-plugin": "1cd4466f9a88d89457a72f136eb77a217bc758f1",
     "stream-coding": "42a7cb5ceec5611040d6f2764ee7943e4984345d",
     "ipsw-skill": "360889c17184d2ad7bd2a70d6bf05f524f333d38",
@@ -51,11 +51,11 @@
     "unslop": "1528b4384b98dd126e54b8a897cda8cdbced2c63",
     "geekist": "49b36fd91156fb3fdf54143505d146021c4cbb43",
     "akii-seo-ai-search-optimizer": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
-    "justhandledlabs": "d8fdca741e168e1f7e3d5e7b87cd5c4b7e7ecbf2",
+    "justhandledlabs": "e31125382b4b941e4419c0fcb9b08988a0913c43",
     "famulor": "e8ba1064821d614ecdfa56df4e3c94ce2a03a490",
-    "markstream": "c79d6cb5b102b045abdaa5f8bb85877b10707bb2",
+    "markstream": "24f27bb43ae483c49a61e4e1fe158cad8a37f8d1",
     "leadsets": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
   },
-  "skills_count": 1551,
-  "version": "2026.12.30"
+  "skills_count": 1620,
+  "version": "2026.12.31"
 }

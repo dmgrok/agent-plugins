@@ -138,11 +138,11 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 ## Plugins Listing
 
 <!-- AUTO-GENERATED SKILLS TABLE START -->
-**1551 skills across 56 providers · v2026.12.30**
+**1620 skills across 56 providers · v2026.12.31**
 
 [Browse the full catalog →](https://dmgrok.github.io/agent-plugins/)
 
-**Maintenance:** 436 active · 718 maintained · 379 stale · 17 abandoned · 1 unknown
+**Maintenance:** 376 active · 846 maintained · 380 stale · 17 abandoned · 1 unknown
 
 ### Featured skills (top 30 by quality score)
 
@@ -151,23 +151,13 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 | [3d-printing](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/3d-printing/SKILL.md) | github | 100/100 | active |
 | [acquire-codebase-knowledge](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/acquire-codebase-knowledge/SKILL.md) | github | 100/100 | active |
 | [openai-docs](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/openai-docs/SKILL.md) | openai | 100/100 | active |
-| [agent-harness](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/agent-harness/skills/agent-harness/SKILL.md) | nginity | 90/100 | active |
-| [andreessen](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/productivity/andreessen/skills/andreessen/SKILL.md) | nginity | 90/100 | active |
-| [app-store-optimization](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/marketing-skill/skills/app-store-optimization/SKILL.md) | nginity | 90/100 | active |
+| [atlassian-admin](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/project-management/skills/atlassian-admin/SKILL.md) | nginity | 90/100 | active |
 | [azure-architecture-autopilot](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/azure-architecture-autopilot/SKILL.md) | github | 90/100 | maintained |
 | [bug-receipt](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/bug-receipt/SKILL.md) | github | 90/100 | maintained |
-| [campaign-analytics](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/marketing-skill/skills/campaign-analytics/SKILL.md) | nginity | 90/100 | active |
-| [capacity-planner](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/business-operations/skills/capacity-planner/SKILL.md) | nginity | 90/100 | active |
-| [changelog-generator](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/skills/changelog-generator/SKILL.md) | nginity | 90/100 | active |
-| [cloud-finops](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/cloud-finops/skills/cloud-finops/SKILL.md) | nginity | 90/100 | active |
-| [coding-agent-rollout](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/coding-agent-rollout/skills/coding-agent-rollout/SKILL.md) | nginity | 90/100 | active |
-| [commit-craft](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/commit-craft/skills/commit-craft/SKILL.md) | nginity | 90/100 | active |
-| [content-production](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/marketing-skill/skills/content-production/SKILL.md) | nginity | 90/100 | active |
+| [code-tour](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/code-tour/SKILL.md) | github | 90/100 | active |
 | [copilot-studio-agent-review](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/copilot-studio-agent-review/SKILL.md) | github | 90/100 | active |
-| [cra-readiness](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/cra-readiness/skills/cra-readiness/SKILL.md) | nginity | 90/100 | active |
 | [daily-focus-board](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/daily-focus-board/SKILL.md) | github | 90/100 | maintained |
-| [dependency-auditor](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/skills/dependency-auditor/SKILL.md) | nginity | 90/100 | active |
-| [dora-readiness](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/dora-readiness/skills/dora-readiness/SKILL.md) | nginity | 90/100 | active |
+| [data-broker-removal](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/skills/data-broker-removal/SKILL.md) | nginity | 90/100 | active |
 | [eas-app-stores](https://raw.githubusercontent.com/expo/skills/main/plugins/expo/skills/eas-app-stores/SKILL.md) | expo | 90/100 | active |
 | [ecosystem-inclusion-operator](https://raw.githubusercontent.com/theGeekist/skills/main/skills/ecosystem-inclusion-operator/SKILL.md) | geekist | 90/100 | active |
 | [excalidraw-diagram-generator](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/excalidraw-diagram-generator/SKILL.md) | github | 90/100 | maintained |
@@ -177,7 +167,17 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 | [figma-create-design-system-rules](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma-create-design-system-rules/SKILL.md) | openai | 90/100 | maintained |
 | [figma-generate-library](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma-generate-library/SKILL.md) | openai | 90/100 | maintained |
 | [figure-view](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/figure-view/SKILL.md) | nginity | 90/100 | active |
-| [financial-analyst](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/finance/skills/financial-analyst/SKILL.md) | nginity | 90/100 | active |
+| [foundry-agentic-loop](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/foundry-agentic-loop/SKILL.md) | github | 90/100 | maintained |
+| [geofeed-tuner](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/geofeed-tuner/SKILL.md) | github | 90/100 | maintained |
+| [github-launch-studio](https://raw.githubusercontent.com/theGeekist/skills/main/skills/github-launch-studio/SKILL.md) | geekist | 90/100 | active |
+| [huggingface-vision-trainer](https://raw.githubusercontent.com/huggingface/skills/main/skills/huggingface-vision-trainer/SKILL.md) | huggingface | 90/100 | active |
+| [humanizer](https://raw.githubusercontent.com/theGeekist/skills/main/skills/humanizer/SKILL.md) | geekist | 90/100 | active |
+| [imagegen](https://raw.githubusercontent.com/openai/skills/main/skills/.system/imagegen/SKILL.md) | openai | 90/100 | maintained |
+| [jupyter-notebook](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/jupyter-notebook/SKILL.md) | openai | 90/100 | maintained |
+| [log-distill](https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering/log-distill/skills/log-distill/SKILL.md) | nginity | 90/100 | active |
+| [markdown-to-word-mermaid](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/markdown-to-word-mermaid/SKILL.md) | github | 90/100 | maintained |
+| [microsoft-store-publisher](https://raw.githubusercontent.com/github/awesome-copilot/main/skills/microsoft-store-publisher/SKILL.md) | github | 90/100 | maintained |
+| [playwright](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/playwright/SKILL.md) | openai | 90/100 | maintained |
 
 <!-- AUTO-GENERATED SKILLS TABLE END -->
 

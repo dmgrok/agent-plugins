@@ -138,7 +138,7 @@ quality_skills = [s for s in catalog["skills"] if s["quality_score"] >= 80]
 ## Plugins Listing
 
 <!-- AUTO-GENERATED SKILLS TABLE START -->
-**1620 skills across 56 providers · v2026.12.31**
+**1620 skills across 56 providers · v2027.01.01**
 
 [Browse the full catalog →](https://dmgrok.github.io/agent-plugins/)
 

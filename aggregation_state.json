@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31T14:20:59.348787+00:00",
+  "last_run": "2027-01-01T14:46:21.874861+00:00",
   "provider_commits": {
     "anthropics": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "openai": "49f948faa9258a0c61caceaf225e179651397431",
@@ -35,7 +35,7 @@
     "google-labs-stitch": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
     "better-auth": "20c9e88a5c007461a703f1c213572b073196113e",
     "tinybird": "19a3ec18b2270fb82cc3489eabf122da0706e6a0",
-    "neondatabase": "9c0961b7dfac3754e731f23316cc7dea3d21ff81",
+    "neondatabase": "b12c0ff610d2112cb26543952fdf2f7a41cfb082",
     "fal-ai": "d002845b98ab6c19757cab9d73f5865407baa940",
     "remotion": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
     "nginity": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
@@ -53,9 +53,9 @@
     "akii-seo-ai-search-optimizer": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
     "justhandledlabs": "e31125382b4b941e4419c0fcb9b08988a0913c43",
     "famulor": "e8ba1064821d614ecdfa56df4e3c94ce2a03a490",
-    "markstream": "24f27bb43ae483c49a61e4e1fe158cad8a37f8d1",
+    "markstream": "f0369f30cf09c249d89b21a7cff399d8970b5bbb",
     "leadsets": "cc01ac40ba69ec0b19852bf938195ab4c41200ed"
   },
   "skills_count": 1620,
-  "version": "2026.12.31"
+  "version": "2027.01.01"
 }

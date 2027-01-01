@@ -1,13 +1,136 @@
 {
   "name": "MCP-Compatible Skills",
   "description": "Skills with MCP integration support, filtered from Agent Skills Directory",
-  "version": "2026.12.31",
-  "generated_at": "2026-12-31T14:20:59.141682+00:00",
+  "version": "2027.01.01",
+  "generated_at": "2027-01-01T14:46:21.609409+00:00",
   "source": "https://github.com/dmgrok/agent-plugins",
   "catalog_url": "https://cdn.jsdelivr.net/gh/dmgrok/agent-plugins@main/catalog.json",
   "website": "https://dmgrok.github.io/agent-plugins/",
   "total_skills": 90,
   "skills": [
+    {
+      "id": "neondatabase/neon",
+      "name": "neon",
+      "description": "Start here to build an app or backend on Neon. Use for \"Neon\", \"Lakebase Postgres\", \"build a backend\", choosing services for an app or agent, where code runs, setting up the Neon CLI or MCP server, linking a project, neon.ts, branch-first development, logs, Loki, Grafana, and a database without a signup (Claimable Neon, neon.new). Then open the skill for the service: neon-functions for APIs, backend code, webhooks, cron, WebSockets, streaming, agents and MCP servers; neon-postgres for an existing DATABASE_URL, SQL, schema and search; neon-auth for login, users and sessions; neon-object-storage for files, uploads and buckets; neon-realtime for live queries; neon-ai-gateway for LLM calls. Don't use for non-Neon backends.",
+      "provider": "neondatabase",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-31T20:14:17Z",
+      "metadata": {
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon/SKILL.md",
+        "commit_sha": "b12c0ff610d2112cb26543952fdf2f7a41cfb082"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "api",
+        "mcp",
+        "cli",
+        "art",
+        "neon"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 133
+    },
+    {
+      "id": "neondatabase/neon-auth",
+      "name": "neon-auth",
+      "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, an OAuth server for MCP or third-party clients, passkeys, MFA, trusted domains, \"invalid domain\", and @neon/auth. No existing identity: default to Managed Better Auth. Keep a working Better Auth, Clerk, Supabase Auth, or other provider. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth. Also use for auth APIs in @neon/neon-js. Don't use for setting up or debugging non-Neon auth providers.",
+      "provider": "neondatabase",
+      "category": "integrations",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-31T20:14:17Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-auth"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-auth",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-auth/SKILL.md",
+        "commit_sha": "b12c0ff610d2112cb26543952fdf2f7a41cfb082"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "api",
+        "mcp",
+        "cli",
+        "art",
+        "email",
+        "neon",
+        "auth"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 133
+    },
+    {
+      "id": "neondatabase/neon-functions",
+      "name": "neon-functions",
+      "description": "Build and deploy a JavaScript or TypeScript backend on Neon. Use for \"build a backend\", \"deploy an API\", REST API, CRUD endpoints, server-side logic, webhooks (\"add Stripe\"), cron and scheduled jobs, \"on upload\" processing, streaming AI agents, MCP servers, WebSockets, server-sent events (SSE), Discord bots, server-side rendering (SSR), \"backend for my frontend\", \"hide an API key\", and \"contact form\", even for a single short request. Also use for \"Neon Functions\", \"Neon Compute\", \"serverless function\", \"host my app\", Function Triggers, \"function timeout\", \"function logs\", \"rate limiting\", \"DDoS protection\", and \"production hardening\". Functions run next to Postgres and branch with the database. Don't use for non-Neon backends, or for live UIs over database rows (use neon-realtime).",
+      "provider": "neondatabase",
+      "category": "development",
+      "license": null,
+      "compatibility": null,
+      "last_updated_at": "2026-12-31T20:14:17Z",
+      "metadata": {
+        "parent": "neon",
+        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-functions"
+      },
+      "source": {
+        "repo": "https://github.com/neondatabase/agent-skills",
+        "path": "skills/neon-functions",
+        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-functions/SKILL.md",
+        "commit_sha": "b12c0ff610d2112cb26543952fdf2f7a41cfb082"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "tags": [
+        "pr",
+        "api",
+        "mcp",
+        "neon",
+        "functions"
+      ],
+      "duplicate_status": null,
+      "duplicate_annotation": null,
+      "duplicate_of": null,
+      "duplicate_similarity": null,
+      "days_since_update": 0,
+      "maintenance_status": "active",
+      "quality_score": 80,
+      "skill_type": "full",
+      "requires_mcp": true,
+      "github_stars": 133
+    },
     {
       "id": "github/adobe-after-effects-integrations",
       "name": "adobe-after-effects-integrations",
@@ -2119,128 +2242,6 @@
       "skill_type": "full",
       "requires_mcp": true,
       "github_stars": 1
-    },
-    {
-      "id": "neondatabase/neon",
-      "name": "neon",
-      "description": "Use for \"Neon\" or \"Lakebase Postgres\", building apps and backends on Neon, choosing services for apps and agents, Neon CLI or MCP server setup, and branch-first development. Prefer neon-postgres for an existing DATABASE_URL, SQL, schema, database inspection or search, neon-auth for login, users, sessions, identity routing and Managed Better Auth, and neon-realtime for live queries in reactive apps and agents. Use neon-functions for application compute, backend development, deploying apps and APIs, server-side logic, serverless functions, hosting MCP servers, WebSockets, SSE, webhooks, function triggers, cron and event-driven work. Use neon-object-storage for files, uploads, Object Storage, S3 and buckets, and neon-ai-gateway for AI Gateway and LLM calls. Also use for logs, Loki, Grafana, observability, Claimable Neon, neon.new, a no-signup database, or pairing Neon with Upstash for cache, Redis, rate limiting, queues, or background jobs. Don't use for non-Neon backends.",
-      "provider": "neondatabase",
-      "category": "data",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-30T21:06:31Z",
-      "metadata": {
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon/SKILL.md",
-        "commit_sha": "9c0961b7dfac3754e731f23316cc7dea3d21ff81"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "api",
-        "mcp",
-        "cli",
-        "neon"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 133
-    },
-    {
-      "id": "neondatabase/neon-auth",
-      "name": "neon-auth",
-      "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, OAuth server for MCP or third-party OAuth clients, passkeys, MFA, trusted domains, invalid domain, and @neon/auth. No existing identity: default to Managed Better Auth. Keep working Better Auth, Clerk, Supabase Auth, or another IdP. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth on a Neon Function or the existing app host. Also use for auth APIs in @neon/neon-js. Don't use for setting up or debugging non-Neon auth providers.",
-      "provider": "neondatabase",
-      "category": "integrations",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-30T21:06:19Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-auth"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-auth",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-auth/SKILL.md",
-        "commit_sha": "9c0961b7dfac3754e731f23316cc7dea3d21ff81"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "api",
-        "mcp",
-        "cli",
-        "art",
-        "email",
-        "neon",
-        "auth"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 133
-    },
-    {
-      "id": "neondatabase/neon-functions",
-      "name": "neon-functions",
-      "description": "General-purpose serverless compute for JavaScript and TypeScript apps on Neon. Use when building, hosting, or deploying an app, full-stack application, backend, REST API, CRUD endpoints, or server-side logic on Node.js, even for a single short request. Functions run alongside Postgres, branch with the database, scale to zero, and support short requests and long-running compute. Also use for server-side rendering (SSR), webhooks, Discord bots, streaming AI agents, MCP servers, WebSockets, server-sent events (SSE), and Function Triggers (cron and Object Storage uploads). Triggers include \"Neon Functions\", \"Neon Compute\", \"serverless function\", \"build a backend\", \"deploy an API\", \"host my app\", \"backend for my frontend\", \"hide an API key\", \"add Stripe\", \"contact form\", \"function timeout\", \"scheduled function\", \"on upload\", \"function logs\", \"rate limiting\", \"DDoS protection\", and \"production hardening\". Don't use for non-Neon backends, or for live UIs over database rows (use neon-realtime).",
-      "provider": "neondatabase",
-      "category": "development",
-      "license": null,
-      "compatibility": null,
-      "last_updated_at": "2026-12-30T21:06:31Z",
-      "metadata": {
-        "parent": "neon",
-        "source": "https://github.com/neondatabase/agent-skills/tree/main/skills/neon-functions"
-      },
-      "source": {
-        "repo": "https://github.com/neondatabase/agent-skills",
-        "path": "skills/neon-functions",
-        "skill_md_url": "https://raw.githubusercontent.com/neondatabase/agent-skills/main/skills/neon-functions/SKILL.md",
-        "commit_sha": "9c0961b7dfac3754e731f23316cc7dea3d21ff81"
-      },
-      "has_scripts": false,
-      "has_references": true,
-      "has_assets": false,
-      "tags": [
-        "pr",
-        "api",
-        "mcp",
-        "neon",
-        "functions"
-      ],
-      "duplicate_status": null,
-      "duplicate_annotation": null,
-      "duplicate_of": null,
-      "duplicate_similarity": null,
-      "days_since_update": 0,
-      "maintenance_status": "active",
-      "quality_score": 80,
-      "skill_type": "full",
-      "requires_mcp": true,
-      "github_stars": 133
     },
     {
       "id": "nginity/coding-agent-rollout",
